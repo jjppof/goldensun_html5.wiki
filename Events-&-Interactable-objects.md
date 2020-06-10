@@ -14,10 +14,10 @@ Description.
 * **`initially_active`** `[bool]`: if it's initially active or not.
 * **`is_set`** `[bool]`: It overlaps this event activation. It's like a master active.
 
-## Psynergy items
+## Interactable objects
 
 #### Properties
-* **`key_name`** `[string]`: the psynergy item key name.
+* **`key_name`** `[string]`: the interactable object key name.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
 * **`base_collider_layer`** `[number]`: the collision layer index where the item is.
