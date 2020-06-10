@@ -1,8 +1,10 @@
-## Jump
+## Events
+
+### Jump
 
 Description.
 
-### Properties
+#### Properties
 * **`type`** `[string]`: always `"jump"`.
 * **`dynamic`** `[bool]`: if `true`, colliding blocks will be created arround its position.
 * **`x`** `[number]`: the tile x position.
@@ -11,3 +13,14 @@ Description.
 * **`activation_collision_layers`** `[number|array]`: the collision layer(s) index which this event can be activated.
 * **`initially_active`** `[bool]`: if it's initially active or not.
 * **`is_set`** `[bool]`: It overlaps this event activation. It's like a master active.
+
+## Psynergy items
+
+#### Properties
+* **`key_name`** `[string]`: the psynergy item key name.
+* **`x`** `[number]`: the tile x position.
+* **`y`** `[number]`: the tile y position.
+* **`base_collider_layer`** `[number]`: the collision layer index where the item is.
+* **`allowed_tiles`** `[array]`: array of allowed tiles to the item be in:
+  * **`x`** `[number]`: the tile x position.
+  * **`y`** `[number]`: the tile y position.
