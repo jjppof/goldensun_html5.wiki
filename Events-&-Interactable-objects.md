@@ -6,7 +6,7 @@ Description.
 
 #### Properties
 * **`type`** `[string]`: always `"jump"`.
-* **`dynamic`** `[bool]`: if `true`, colliding blocks will be created arround its position.
+* **`dynamic`** `[bool]`: if `true`, colliding blocks will be created arround its position. Use this for interactable objects.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
 * **`activation_direction`** `[string|array]`: directions which are possible to jump. It can be `"up"`, `"down"`, `"left"`, `"right"` or a mix of them.
