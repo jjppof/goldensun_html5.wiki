@@ -1,0 +1,11 @@
+## Texture Packer configs
+- Use *Phaser (JSONHash)* as *Data Format*.
+- Check *Trim sprite names*.
+- Check *Prepend folder names*.
+- Folder organization to generate the sheet (ex.: `felix/idle/down/03.png`):
+  - `[sprite name (ex.: felix)]`:
+    - `[action type (ex.: idle)]`
+      - `[direction (ex.: down)]`
+        - `[files: frame_index.ext (ex.: 03.png)]`.
+- Move the action folder into the Texture Packer.
+- The sheets are per action.
