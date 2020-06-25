@@ -26,5 +26,5 @@ Description.
   * **`collide_layer_shift`** `[number]`: the resulting event collision layer activation will be the sum of this property with the object collision layer.
   * **`x_shift`** `[number]`: x tile shift in the event.
   * **`y_shift`** `[number]`: y tile shift in the event.
-  * **`dynamic`** `[bool]`: the [jump](https://github.com/jjppof/goldensun_html5/wiki/Events#jump) `dynamic` property.
-  * **`is_set`** `[bool]`: the [jump](https://github.com/jjppof/goldensun_html5/wiki/Events#jump) `is_set` property.
+  * **`dynamic`** `[bool]`: collision blocks will be created on demand.
+  * **`is_set`** `[bool]`: it overlaps this event activation. It's like a master active.
