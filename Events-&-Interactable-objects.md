@@ -1,3 +1,5 @@
+The properties below must be set in the map properties.
+
 ## Events
 
 ### Jump
