@@ -21,7 +21,7 @@ Description.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
 * **`base_collider_layer`** `[number]`: the collision layer index where the item is.
-* **`allowed_tiles`** `[array]`: array of allowed tiles to the item be positioned in:
+* **`allowed_tiles`** `[array]`: array of allowed tiles that the object can be positioned in:
   * **`x`** `[number]`: the tile x position.
   * **`y`** `[number]`: the tile y position.
 * **`not_allowed_tiles`** `[array]`: array of tiles where related events won't be created:
