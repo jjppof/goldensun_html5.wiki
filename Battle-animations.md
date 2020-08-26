@@ -16,13 +16,23 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 ### Properties
 
+[Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/ice_db.json) for Ice psynergy.
+
 * **`key_name`** `[string]`: animation unique key_name.
 * **`sprites`** `[array]`:
   * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name.
   * **`per_target`** `[boolean]`: if it's going to be one sprite per battle target.
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
-  * **`count`** `[number]`: set a specific number of copies for this sprite to be created.
+  * **`count`** `[number]`: set a specific number of copies for this sprite to be created. Each copy has a different index that will be increment up to the count number.
   * **`trails`** `[boolean]`: set to true if you want this sprite to have trails.
   * **`trails_mode`** `[string]`: the blend mode for the trails. It can be "normal" or "screen".
   * **`trail_frame_diff`** `[number]`: the frames number difference between the trails sprites.
-
+* **`x_sequence`** `[array]`: controlling the `x` property of a sprite in pixels.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the previous action for the current sprite. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`to`** `[string|number|array]`: the value you're targeting. The value can be `"target"` or an actual value. In the case of "target" is the the corresponding property value of the central target. In the case of using `"target"`, a `"shift"` property is available to be added to the resulting value. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`shift`** `[number|array]`: the value to be added to the resulting value from `to` property. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
+  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
+  * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's instantly change, set it to `"instantly"`.
+  * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to it initial value.
