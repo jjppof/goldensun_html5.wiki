@@ -43,3 +43,13 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 * **`y_anchor_sequence`** `[array]`: controlling the `anchor.y` property of a sprite. 0 is the top, 1 is the bottom side of the sprite. Same properties as `x_sequence`.
 * **`alpha_sequence`** `[array]`: controlling the `alpha` property of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
 * **`grayscale_sequence`** `[array]`: controlling the saturation of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
+
+The characters are placed along an ellipse. For the following properties, consider this image:
+
+![goldedn_sun_html5_ellipse_axes](https://i.ibb.co/sq8DP8Z/ellipse.png)
+
+* **`x_ellipse_axis_factor_sequence`** `[array]`: this property controls the major axis of the ellipses (green line in the picture). Default value: 70. Same properties as `x_sequence` plus the one below.
+  * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
+* **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture). Default value: 3.2. Same properties as `x_sequence` plus the one below.
+  * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
+
