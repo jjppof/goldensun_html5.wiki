@@ -19,7 +19,7 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 [Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/ice_db.json) for Ice psynergy.
 
 * **`key_name`** `[string]`: animation unique key_name.
-* **`sprites`** `[array]`:
+* **`sprites`** `[array]`: the indexes of this array can be used on `sprite_index` property. See below.
   * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name.
   * **`per_target`** `[boolean]`: if it's going to be one sprite per battle target.
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
