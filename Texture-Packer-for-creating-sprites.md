@@ -1,3 +1,5 @@
+You can use Atrius [Golden Sun Editor](http://forum.goldensunhacking.net/index.php?action=downloads;sa=view;down=124) to export sprites or your own ones and then build a spritesheet that Phaser understands using Texture Packer. Use the config below.
+
 ## Texture Packer configs
 - Use *Phaser (JSONHash)* as *Data Format*.
 - Check *Trim sprite names*.
