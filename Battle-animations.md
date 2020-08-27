@@ -36,3 +36,10 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
   * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's instantly change, set it to `"instantly"`.
   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to it initial value.
+* **`y_sequence`** `[array]`: controlling the `y` property of a sprite in pixels. Same properties as `x_sequence`.
+* **`x_scale_sequence`** `[array]`: controlling the `scale.x` property of a sprite. 100% is 1. Same properties as `x_sequence`.
+* **`y_scale_sequence`** `[array]`: controlling the `scale.y` property of a sprite. 100% is 1. Same properties as `x_sequence`.
+* **`x_anchor_sequence`** `[array]`: controlling the `anchor.x` property of a sprite. 0 is the left, 1 is the right side of the sprite. Same properties as `x_sequence`.
+* **`y_anchor_sequence`** `[array]`: controlling the `anchor.y` property of a sprite. 0 is the top, 1 is the bottom side of the sprite. Same properties as `x_sequence`.
+* **`alpha_sequence`** `[array]`: controlling the `alpha` property of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
+* **`grayscale_sequence`** `[array]`: controlling the saturation of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
