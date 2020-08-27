@@ -54,5 +54,5 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
 * **`rotation_sequence`** `[array]`: controlling the `rotation` property of a sprite in rad. Same properties as `x_sequence` plus the one below.
   * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
-* **`rotation_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
+* **`hue_angle_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
 
