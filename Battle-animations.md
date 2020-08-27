@@ -48,8 +48,11 @@ The characters are placed along an ellipse. For the following properties, consid
 
 ![goldedn_sun_html5_ellipse_axes](https://i.ibb.co/sq8DP8Z/ellipse.png)
 
-* **`x_ellipse_axis_factor_sequence`** `[array]`: this property controls the major axis of the ellipses (green line in the picture). Default value: 70. Same properties as `x_sequence` plus the one below.
+* **`x_ellipse_axis_factor_sequence`** `[array]`: this property controls the major axis of the ellipses (green line in the picture) of a sprite that have its movement binded to this ellipse. Default value: 70. Same properties as `x_sequence` plus the one below.
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
-* **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture). Default value: 3.2. Same properties as `x_sequence` plus the one below.
+* **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture) of a sprite that have its movement binded to this ellipse. Default value: 3.2. Same properties as `x_sequence` plus the one below.
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
+* **`rotation_sequence`** `[array]`: controlling the `rotation` property of a sprite in rad. Same properties as `x_sequence` plus the one below.
+  * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
+* **`rotation_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
 
