@@ -18,9 +18,9 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 [Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/ice_db.json) for Ice psynergy.
 
-* **`key_name`** `[string]`: animation unique key_name.
+* **`key_name`** `[string]`: battle animation unique key_name.
 * **`sprites`** `[array]`: the indexes of this array can be used on `sprite_index` property. See below.
-  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name.
+  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `play_sequence` property below.
   * **`per_target`** `[boolean]`: if it's going to be one sprite per battle target.
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
   * **`count`** `[number]`: set a specific number of copies for this sprite to be created. Each copy has a different index that will be increment up to the count number.
@@ -63,3 +63,25 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
   * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's instantly change, set it to `"instantly"`.
+* **`play_sequence`** `[array]`: plays a sprite animation.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`reverse`** `[boolean]`: if true, reverses the animation direction.
+  * **`frame_rate`** `[number]`: animation frame rate.
+  * **`repeat`** `[boolean]`: if true, the animation will keep repeating.
+  * **`hide_on_complete`** `[boolean]`: if true, the sprite will be hidden after animation end.
+  * **`wait`** `[boolean]`: if true, waits this animation end before unset the current battle animation.
+  * **`animation_key`** `[string]`: the sprite `key_name` that wat set in the `sprite` property. In the case `sprite_index` is `"caster"` or `"targets"`, you can use the following keys:
+    * `"attack_back"`
+    * `"attack_front"`
+    * `"back"`
+    * `"cast_back"`
+    * `"cast_front"`
+    * `"cast_init_back"`
+    * `"cast_init_front"`
+    * `"damage_back"`
+    * `"damage_front"`
+    * `"downed_back"`
+    * `"downed_front"`
+    * `"front"`
+
