@@ -91,9 +91,19 @@ The characters are placed along an ellipse. For the following properties, consid
 * **`tint_sequence`** `[array]`: tint a sprite.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
-   * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.
+   * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
 * **`colorize_sequence`** `[array]`: colorize a sprite.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
-   * **`value`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting on blue.
+   * **`value`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting on blue.  -1 values disable it.
    * **`colorize_intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
+* **`custom_filter_sequence`** `[array]`: any custom filter that you may want to apply for a sprite.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+   * **`filter`** `[string]`: The key name of the your custom filter.
+   * **`value`** `[?]`: The custom value.
+
+Some builtin custom filters:
+* `flame`: flame colloring the sprite. Value is boolean. True if you want to activate.
+* `levels`: [levels of a image](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch22.html). Value is an array of `[min, max, gamma]`. -1 values disable it.
+* `color_blend`: blend a given color with the current one in the sprite. Value is an array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
