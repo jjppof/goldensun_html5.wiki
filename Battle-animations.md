@@ -43,6 +43,9 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 * **`y_anchor_sequence`** `[array]`: controlling the `anchor.y` property of a sprite. 0 is the top, 1 is the bottom side of the sprite. Same properties as `x_sequence`.
 * **`alpha_sequence`** `[array]`: controlling the `alpha` property of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
 * **`grayscale_sequence`** `[array]`: controlling the saturation of a sprite. Values between 0 and 1. Same properties as `x_sequence`.
+* **`rotation_sequence`** `[array]`: controlling the `rotation` property of a sprite in rad. Same properties as `x_sequence` plus the one below.
+  * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
+* **`hue_angle_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
 
 The characters are placed along an ellipse. For the following properties, consider this image:
 
@@ -52,7 +55,11 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
 * **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture) of a sprite that have its movement binded to this ellipse. Default value: 3.2. Same properties as `x_sequence` plus the one below.
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
-* **`rotation_sequence`** `[array]`: controlling the `rotation` property of a sprite in rad. Same properties as `x_sequence` plus the one below.
-  * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
-* **`hue_angle_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
 
+* **`stage_angle_sequence`** `[array]`: controls the rotation of the stage in rad. Default position value is 0.7551327.
+  * **`start_delay`** `[number]`: the initial delay in ms to this action take place. The delay is always relative to the previous action.
+  * **`to`** `[number|string]`: the value you're targeting. It can also be `"default"` to return to default position.
+  * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
+  * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
+  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
+  * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's instantly change, set it to `"instantly"`.
