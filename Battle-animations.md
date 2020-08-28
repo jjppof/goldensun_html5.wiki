@@ -84,4 +84,7 @@ The characters are placed along an ellipse. For the following properties, consid
     * `"downed_back"`
     * `"downed_front"`
     * `"front"`
-
+* **`blend_mode_sequence`** `[array]`: controls a sprite blend mode.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action take place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+   * **`mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
