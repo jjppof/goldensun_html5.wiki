@@ -27,3 +27,10 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
 * **`rare_item`** `[boolean]`: if true, the item is rare.
 * **`imporant_item`** `[boolean]`: if true, the item is important.
 * **`carry_up_to_30`** `[boolean]`: if true, this item can be aggregated up to 30.
+* **`attribute`** `[string]`: can be `"no_element"` (default), `"venus"`, `"mercury"`, `"mars"` or `"jupiter"`.
+* **`unleash_ability`** `[string]`: if this item unleashes an ability, set its key name.
+* **`unleash_rate`** `[number]`: the unleash rate, values between 0 and 1.
+* **`use_ability`** `[string]`: if this item can be used, set the ability key name that's is going to be used.
+* **`equipable_chars`** `[array]`: array of main chars key names which this item can equip.
+* **`price`** `[number]`: this item price in coins, value must be an integer.
+* **`granted_ability`** `[string]`: the ability that is granted when you equip this item.
