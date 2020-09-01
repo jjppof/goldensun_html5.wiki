@@ -1,4 +1,4 @@
-Database file for the djinni. See a [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/djinni_db.json). This json file is an array of objects, each object corresponds to a djinn.
+Database file for the djinni. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/djinni_db.json). This json file is an array of objects, each object corresponds to a djinn.
 
 ### Properties
 
