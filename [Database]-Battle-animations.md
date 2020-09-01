@@ -105,5 +105,5 @@ The characters are placed along an ellipse. For the following properties, consid
 
 Some builtin custom filters:
 * `flame`: flame colloring the sprite. Value is boolean. True if you want to activate.
-* `levels`: [levels of a image](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch22.html). Value is an array of `[min, max, gamma]`. -1 values disable it.
+* `levels`: [levels of an image](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch22.html). Value is an array of `[min, max, gamma]`. -1 values disable it.
 * `color_blend`: blend a given color with the current one in the sprite. Value is an array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
