@@ -20,7 +20,7 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 * **`key_name`** `[string]`: battle animation unique key_name.
 * **`sprites`** `[array]`: the indexes of this array can be used on `sprite_index` property. See below.
-  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `play_sequence` property below.
+  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `animation_key` property under `play_sequence` property below.
   * **`per_target`** `[boolean]`: if it's going to be one sprite per battle target.
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
   * **`count`** `[number]`: set a specific number of copies for this sprite to be created. Each copy has a different index that will be increment up to the count number.
