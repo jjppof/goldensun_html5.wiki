@@ -115,3 +115,15 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
     * `"player_turn_start"`
     * `"player_turn_end"`
   * **`on_caster`** `[boolean]`: if true, the effect will be applied on the caster.
+  * **`relative_to_property`** `[string]`: apply a quantity relative to another chart stat different from the one specified in the type. It can be:
+    * `"max_hp"`
+    * `"max_pp"`
+    * `"attack"`
+    * `"defense"`
+    * `"agility"`
+    * `"luck"`
+    * Or any other char stat/property.
+  * **`effect_msg`** `[string]`: show a specific log message when the effect is successful. It can be:
+    * `"aura"`: _A protective aura encircles {target}_
+    * `"double"`: _And it got doubled!_
+  * **`show_msg`** `[boolean]`: if false, there won't be a battle log message.
