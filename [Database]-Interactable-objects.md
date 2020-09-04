@@ -1,19 +1,25 @@
-### Interactable object
+Database file for interactable objects. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/interactable_objects_db.json). This json file is an array of objects, each object corresponds to an interactable object.
 
-* **`type`** `[string]`: the type of the object. Available options: `"move"` and `"frost"`.
+### Properties
+
+* **`key_name`** `[string]`: the interactable object key name.
 * **`shift_x`** `[number]`: x shift in px in the sprite.
 * **`shift_y`** `[number]`: y shift in px in the sprite.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`body_radius`** `[number]`: the radius of the colliding body.
 * **`send_to_back`** `[bool]`: if true, this sprite will always be positioned behind the hero.
-* **`psynergy_keys`** `[array]`: array of psynergy keys that this object interacts with.
+* **`psynergy_keys`** `[array]`: array of psynergy keys that this object interacts with and the type of the interation.
+  * **`[ability key name]`** `[object]`: ability key name as the object key
+      * **`interaction_type`** `[string]`: the type of interation between the interactable object and the psynergy, it can be:
+        * `"once"`: can interact only once.
+        * `"infinite"`: can interact multiple times.
 * **`pushable`** `[array]`: if true, this object can be pushed.
 * **`initial_animation`** `[string]`: initial animation key name.
 * **`actions`** `[array]`: array of objects describing the animations of this object:
-  * **`frame_rate`** `[number]`: frame rate of the animations.
   * **`animations`** `[array]`: array of animations key name.
-  * **`frames_count`** `[array]`: number of frames for each animation. Array size must match with previous property.
+  * **`frame_rate`** `[number|array|array of array]`: the animations frame rate. If all animations has the same frame rate, just set a number for it. If each animation has a different frame rate, set it as an array with the animations property array length indicating a frame rate for each animation. If each frame of an animation has a different frame rate, but all the animations follow the same pattern, set it as an array of array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all animations have different patterns of frame rate, set it as an array with animations property array length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 animations of 3 frames).
+  * **`frames_count`** `[number|array]`: if it's an array, it has to have the same length as `animations` property array, for each animation specify the number of frames it has. But, if all animations have the same number of frames, just specify a number for it.
 * **`events`** `[array]`: array of objects describing the events that this object creates:
   * **`type`** `[string]`:
     * `"jump"`: creates a single jump event. 
@@ -24,3 +30,6 @@
   * **`y_shift`** `[number]`: y tile shift in the event.
   * **`dynamic`** `[bool]`: collision blocks will be created on demand.
   * **`is_set`** `[bool]`: it overlaps this event activation. It's like a master active.
+* **`spritesheet`** `[object]`: the spritesheet paths:
+  * **`image`** `[string]`: the spritesheet image relative path.
+  * **`json`** `[string]`: the spritesheet json relative path.
