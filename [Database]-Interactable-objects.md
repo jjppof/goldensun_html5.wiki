@@ -2,7 +2,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 
 ### Properties
 
-* **`key_name`** `[string]`: the interactable object key name.
+* **`key_name`** `[string]`: the interactable object unique key name.
 * **`shift_x`** `[number]`: x shift in px in the sprite.
 * **`shift_y`** `[number]`: y shift in px in the sprite.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
