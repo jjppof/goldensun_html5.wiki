@@ -1,0 +1,76 @@
+Database file for enemies. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/enemies_db.json). This json file is an array of objects, each object corresponds to an enemy.
+
+### Properties
+
+* **`key_name`** `[string]`: enemy unique key_name.
+* **`name`** `[string]`: enemy name.
+* **`battle_spritesheet`** `[object]`: battle spritesheet/animation info.
+  * **`spritesheet`** `[string]`: relative path to the spritesheet json file.
+  * **`spritesheet_img`** `[string]`: relative path to the spritesheet image file.
+  * **`positions`** `[array]`: all the available battle positions that this spritesheet covers, it can be:
+    * `"attack_back"`
+    * `"attack_front"`
+    * `"back"`
+    * `"front"`
+    * `"cast_back"`
+    * `"cast_front"`
+    * `"cast_init_back"`
+    * `"cast_init_front"`
+    * `"damage_back"`
+    * `"damage_front"`
+    * `"downed_back"`
+    * `"downed_front"`
+    * For more directions types, check the Isaac example.
+  * **`frames_number`** `[number|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify the number of frames it has. But, if all positions have the same number of frames, just specify a number for it.
+  * **`frame_rate`** `[number|array|array of array]`: the positions frame rate. If all positions animations has the same frame rate, just set a number for it. If each position has a different frame rate, set it as an array with the position property array length indicating a frame rate for each position. If each frame of a position animation has a different frame rate, but all the positions follow the same pattern, set it as an array of array containing the a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all positions have different patterns of frame rate, set it as an array with positions length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 positions of 3 frames).
+  * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
+* **`level`** `[number]`: starting level of the char.
+* **`turns`** `[number]`: enemy battle turns count.
+* **`max_hp`** `[number]`: enemy max HP value.
+* **`max_pp`** `[number]`: enemy max PP value.
+* **`atk`** `[number]`: enemy attack value.
+* **`def`** `[number]`: enemy defensevalue.
+* **`agi`** `[number]`: enemy agility value.
+* **`luk`** `[number]`: enemy luck value.
+* **`hp_recovery`** `[number]`: HP recovery value.
+* **`pp_recovery`** `[number]`: PP recovery value.
+* **`venus_level`** `[number]`: base venus level of the enemy.
+* **`mercury_level`** `[number]`: base mercury level of the enemy.
+* **`mars_level`** `[number]`: base mars level of the enemy.
+* **`jupiter_level`** `[number]`: base jupiter level of the enemy.
+* **`venus_power`** `[number]`: base venus power of the enemy.
+* **`mercury_power`** `[number]`: base mercury power of the enemy.
+* **`mars_power`** `[number]`: base mars power of the enemy.
+* **`jupiter_power`** `[number]`: base jupiter power of the enemy.
+* **`venus_resist`** `[number]`: base venus resistance of the enemy.
+* **`mercury_resist`** `[number]`: base mercury resistance of the enemy.
+* **`mars_resist`** `[number]`: base mars resistance of the enemy.
+* **`jupiter_resist`** `[number]`: base jupiter resistance of the enemy.
+* **`coins_reward`** `[number]`: number of coins rewarded after battle.
+* **`item_reward`** `[string]`: item key name that is given as reward.
+* **`item_reward_chance`** `[number]`: chance of receiving an item as reward, values between 0 and 1.
+* **`exp_reward`** `[number]`: experience given as reward after the battle.
+* **`battle_scale`** `[number]`: this enemy battle sprite scale factor, 0 is 0%, 1 is 100%.
+* **`battle_animations_variations`** `[object]`: whether this enemy has a battle animation variation for an ability.
+  * **`{[ability key name]`** : **`[battle animation key name]}`**: create one of this pair for each variation.
+* **`items`** `[array]`: items that this enemy has.
+  * **`key_name`** `[string]`: the item key name.
+  * **`quantity`** `[number]`: the quantity of this item.
+  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this item. This is a free value which is going to be normalized with the other `use_weight`s.
+* **`abilities`** `[array]`: abilities that this enemy has.
+  * **`key_name`** `[string]`: the ability key name.
+  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this ability. This is a free value which is going to be normalized with the other `use_weight`s.
+* **`vulnerabilities`** `[array]`: the vulnerabilities that this enemy has.
+  * **`type`** `[string]`: if its a temporary status or a permanent status, it can be `"temporary_status"` or `"permanent_status"`.
+  * **`chance`** `[number]`: this value will be used in the final chance of ailment success formula.
+  * **`status_key_name`** `[string]`: the status key name, it can be:
+    * `"delusion"`
+    * `"stun"`
+    * `"sleep"`
+    * `"seal"`
+    * `"death_curse`
+    * `"downed"`
+    * `"poison"`
+    * `"venom"`
+    * `"equip_curse"`
+    * `"haunt"`
