@@ -9,4 +9,4 @@ In the following images, we will show the basic layout in the currently implemen
 [[assets/menu_all.png]]
 [[assets/psynergy_all.png]]
 [[assets/djinn_all.png]]
-[[assets/items_all.png]]
+[[assets/item_all.png]]
