@@ -5,8 +5,17 @@ Any extra sprites used in these windows will be added to a `Phaser:Group` object
 
 In the following images, we will show the basic layout in the currently implemented menus.
 
+## Battle Menu
 [[assets/battle_all.png]]
+
+## Field Menu
 [[assets/menu_all.png]]
+
+## Psynergy Menu
 [[assets/psynergy_all.png]]
+
+## Djinn Menu
 [[assets/djinn_all.png]]
+
+## Items Menu
 [[assets/item_all.png]]
