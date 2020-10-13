@@ -25,7 +25,7 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
 * **`curses_when_equipped`** `[boolean]`: if true, the item curses when equipped.
 * **`cant_be_removed`** `[boolean]`: if true, when equipped, can't be removed.
 * **`rare_item`** `[boolean]`: if true, the item is rare.
-* **`imporant_item`** `[boolean]`: if true, the item is important.
+* **`important_item`** `[boolean]`: if true, the item is important.
 * **`carry_up_to_30`** `[boolean]`: if true, this item can be aggregated up to 30.
 * **`attribute`** `[string]`: can be `"no_element"` (default), `"venus"`, `"mercury"`, `"mars"` or `"jupiter"`.
 * **`unleash_ability`** `[string]`: if this item unleashes an ability, set its key name.
