@@ -1,4 +1,4 @@
-You can create a battle animation without programming, you just need to set up a json file with the animation recipe and a spritesheet for the graphics. Each animation has one json file and one spritesheet. The json file contains one object with the following properties.
+You can create a battle animation **WITHOUT PROGRAMMING KNOWLEDGE**, you just need to set up a **JSON file** (JSON is not a programming language, it's a data file just like CSV or XML are) with the animation recipe and a spritesheet for the graphics. Each animation has one json file and one spritesheet. The json file contains one object with the following properties.
 
 ### Files names pattern
 
