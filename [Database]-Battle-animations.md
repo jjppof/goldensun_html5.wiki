@@ -119,38 +119,6 @@ The characters are placed along an ellipse. For the following properties, consid
    * **`filter`** `[string]`: The key name of your custom filter.
    * **`value`** `[?]`: The custom value.
 
-* **`particles_sequence`** `[array]`: create particles in the animation.
-   * **`start_delay`** `[number]`: Initial delay before emitting the particles.
-   * **`emission_duration`** `[number]`: The total duration of your emission animation.
-   * **`x`** `[number|string]`: The `x` position of the emitter. Can also be `"caster"` or `"targets"`.
-   * **`y`** `[number|string]`: The `y` position of the emitter. Can also be `"caster"` or `"targets"`.
-   * **`emit_x`** `[number]`: `x` controls the containers location, which updates all current particles. `emit_x` control the emission location relative to the `x` position.
-   * **`emit_y`** `[number]`: `y` controls the container's location, which updates all current particles. `emit_y` control the emission location relative to the `y` position.
-   * **`shift_x`** `[number]`: Adds a value to the final `x` position.
-   * **`shift_y`** `[number]`: Adds a value to the final `y` position.
-   * **`max_particles`** `[number]`: The max number of particles.
-   * **`particle_key`** `[string]`: The particle sprite key. Must be set on `misc_animations_db.json`.
-   * **`alpha`** `[number]`: Particles alpha value.
-   * **`blend_mode`** `[string]`: Particles blend mode. Can be `"normal"` or `"screen"`.
-   * **`frequency`** `[number]`: How often a particle is emitted in ms (if the emitter is started with explode = false).
-   * **`explode`** `[boolean]`: Emitts all particles at once. If true, `frequency` will be ignored.
-   * **`gravity`** `[number]`: Particles gravity value.
-   * **`lifespan`** `[number]`: How long each particle lives once it is emitted in ms. Set lifespan to 0 for particles to live forever.
-   * **`width`** `[number]`: Width of the Emitter. This is the region in which a particle can be emitted.
-   * **`height`** `[number]`: Height of the Emitter. This is the region in which a particle can be emitted.
-   * **`min_particle_speed`** `[object]`: The min particle speed.
-     * **`x`** `[number]`: x speed.
-     * **`y`** `[number]`: y speed.
-   * **`max_particle_speed`** `[object]`: The max particle speed.
-     * **`x`** `[number]`: x speed.
-     * **`y`** `[number]`: y speed.
-   * **`min_particle_scale`** `[number]`: The min particle scale for both `x` and `y`.
-   * **`max_particle_scale`** `[number]`: The max particle scale for both `x` and `y`.
-   * **`animation`** `[object]`: Defines how your particles should animate.
-     * **`animation_key`** `[string]`: The animation key defined in `misc_animations_db.json`.
-     * **`frame_rate`** `[number]`: The animation frame rate.
-     * **`loop`** `[boolean]`: Whether the animation should loop or not.
-
 #### Some builtin custom filters:
 * `flame`: flame coloring the sprite. Value is boolean. True if you want to activate.
 * `levels`: [levels of an image](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch22.html). Value is an array of `[min, max, gamma]`. -1 values disable it.
