@@ -20,7 +20,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * `"ally"`
   * `"enemy"`
   * `"user"` (the one who is casting)
-* **`range`** `[number|string]`: the targets count. It can be 1, 3, 5, 7, 9, 11 or "all".
+* **`range`** `[number|string]`: the targets count. It can be 1, 3, 5, 7, 9, 11 or `"all"`.
 * **`pp_cost`** `[number]`: the PP cost to use this ability.
 * **`ability_power`** `[number]`: the power of this ability used in the battle formulas.
 * **`effects_outside_battle`** `[boolean]`: if true, this ability can also be used outside battle.
@@ -33,8 +33,8 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * `"item"`
   * `"weapon_unleash"`
   * `"normal"`
-* **`battle_animation_key`** `[string]`: the battle animation key name.
-* **`has_animation_variation`** `[boolean]`: if this ability has battle animation variations which depends on the caster, this property must be set to true.
+* **`battle_animation_key`** `[string]`: the battle animation key name. If no animation, set `"no_animation"`.
+* **`has_animation_variation`** `[boolean]`: if this ability has battle animation variations that depend on the caster, this property must be set to true.
 * **`has_critical`** `[boolean]`: if this ability produces critical, this property must be set to true.
 * **`crit_mult_factor`** `[number]`: the critical multiplication factor to be used in the battle formulas if this ability produces critical.
 * **`can_switch_to_unleash`** `[boolean]`: if true, this ability can be switched to an item unleash ability.
@@ -78,15 +78,15 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
     * `"damage_modifier"`: effect for modifying the damage dealt.
     * `"damage_input"`: effect that uses damage as input.
   * **`quantity`** `[number]`: the base value for applying the effect when relevant.
-  * **`operator`** `[string]`: the operator type when have `quantity` set. It can be:
+  * **`operator`** `[string]`: the operator type when having `quantity` set. It can be:
     * `"plus"`
     * `"minus"`
     * `"times"`
     * `"divide"`
   * **`quantity_is_absolute`** `[boolean]`: if you have `quantity` set, set this property to true to make the `quantity` value absolute.
   * **`rate`** `[number]`: the rate to be applied to the quantity.
-  * **`chance`** `[number]`: the chance to this effect take place. Values between 0 and 1.
-  * **`attribute`** `[string]`: if this effect is of a type that depends on a element, use this property to indicate it, it can be:
+  * **`chance`** `[number]`: the chance to this effect takes place. Values between 0 and 1.
+  * **`attribute`** `[string]`: if this effect is of a type that depends on an element, use this property to indicate it, it can be:
     * `"no_element"`
     * `"venus"`
     * `"mercury"`
@@ -114,7 +114,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
     * `"battle_round_end"`
     * `"player_turn_start"`
     * `"player_turn_end"`
-  * **`on_caster`** `[boolean]`: if true, the effect will be applied on the caster.
+  * **`on_caster`** `[boolean]`: if true, the effect will be applied to the caster.
   * **`relative_to_property`** `[string]`: apply a quantity relative to another chart stat different from the one specified in the type. It can be:
     * `"max_hp"`
     * `"max_pp"`
