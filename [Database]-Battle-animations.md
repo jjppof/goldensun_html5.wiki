@@ -84,18 +84,12 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`hide_on_complete`** `[boolean]`: if true, the sprite will be hidden after animation end.
   * **`wait`** `[boolean]`: if true, waits for this animation end before unsetting the current battle animation.
   * **`animation_key`** `[string]`: the sprite `key_name` that wat set in the `sprite` property. In the case `sprite_index` is `"caster"` or `"targets"`, you can use the following keys:
-    * `"attack_back"`
-    * `"attack_front"`
-    * `"back"`
-    * `"cast_back"`
-    * `"cast_front"`
-    * `"cast_init_back"`
-    * `"cast_init_front"`
-    * `"damage_back"`
-    * `"damage_front"`
-    * `"downed_back"`
-    * `"downed_front"`
-    * `"front"`
+    * `"attack"`
+    * `"cast"`
+    * `"cast_init"`
+    * `"damage"`
+    * `"downed"`
+    * `"idle"`
 
 * **`blend_mode_sequence`** `[array]`: controls a sprite blend mode.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
