@@ -4,6 +4,7 @@ Database file for enemies parties. See an [example](https://github.com/jjppof/go
 
 * **`key_name`** `[string]`: party unique key_name.
 * **`name`** `[string]`: the party name.
+* **`can_escape`** `[boolean]`: whether it can escape or not.
 * **`members`** `[array]`: the members of the party.
   * **`key`** `[string]`: the enemy key name.
   * **`min`** `[string]`: the min number of this enemy in the party.
