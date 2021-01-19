@@ -51,6 +51,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * `"set_djinn"`
   * `"no_msg"`
 * **`affects_pp`** `[boolean]`: if true, this ability will affect PP instead of HP.
+* **`can_be_mirrored`** `[boolean]`: if true, this ability battle animation will be mirrored when caster by the opponent.
 * **`effects`** `[array]`: the effects caused by the usage of this ability
   * **`type`** `[string]`: the type of the effect, it can be:
     * `"max_hp"`: affects the max HP.
