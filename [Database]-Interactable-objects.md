@@ -28,6 +28,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`type`** `[string]`:
     * `"jump"`: creates a single jump event. 
     * `"jump_around"`: create a series of jump events around the object.
+    * `"climb"`: create climb events with top bottom entrance/exit.
   * **`active`** `[bool]`: if it's initially active or not.
   * **`collide_layer_shift`** `[number]`: the resulting event collision layer activation will be the sum of this property with the object collision layer.
   * **`x_shift`** `[number]`: x tile shift in the event.
