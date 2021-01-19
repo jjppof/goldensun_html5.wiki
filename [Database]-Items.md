@@ -34,6 +34,7 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
 * **`equipable_chars`** `[array]`: array of main chars key names which this item can equip.
 * **`price`** `[number]`: this item price in coins, value must be an integer.
 * **`granted_ability`** `[string]`: the ability that is granted when you equip this item.
+* **`granted_class_type`** `[number]`: specify the class type designating the class family that the char that's going to equip this item will have.
 * **`effects`** `[array]`: the effects caused by this item is equipped
   * **`type`** `[string]`: the type of the effect, it can be:
     * `"max_hp"`: affects the max HP.
