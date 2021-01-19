@@ -10,6 +10,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`body_radius`** `[number]`: the radius of the colliding body.
+* **`collision_body_bevel`** `[number]`: collision bodies of interactable objects are not a circle by default. Use this property to set the bevel of the edges of the collision body.
 * **`send_to_back`** `[bool]`: if true, this sprite will always be positioned behind the hero.
 * **`psynergy_keys`** `[array]`: array of psynergy keys that this object interacts with and the type of the interaction.
   * **`[ability key name]`** `[object]`: ability key name as the object key
