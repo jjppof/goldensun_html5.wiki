@@ -28,13 +28,16 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`type`** `[string]`:
     * `"jump"`: creates a single jump event. 
     * `"jump_around"`: create a series of jump events around the object.
-    * `"climb"`: create climb events with top bottom entrance/exit.
+    * `"climb"`: create four climb events corresponding to top/bottom entrance/exit.
   * **`active`** `[bool]`: if it's initially active or not.
-  * **`collide_layer_shift`** `[number]`: the resulting event collision layer activation will be the sum of this property with the object collision layer.
   * **`x_shift`** `[number]`: x tile shift in the event.
   * **`y_shift`** `[number]`: y tile shift in the event.
   * **`dynamic`** `[bool]`: collision blocks will be created on demand.
   * **`is_set`** `[bool]`: it overlaps this event activation. It's like a master active.
+  * **`last_y_shift`** `[number]`: property only for `"climb"` type. The relative y position of the last climb event.
+  * **`collision_tiles_relative_pos`** `[array]`: property only for `"climb"` type. If necessary, create collision bodies around the stair. Positions are relative.
+    * **`x`** `[number]`: x relative position.
+    * **`y`** `[number]`: y relative position.
 * **`spritesheet`** `[object]`: the spritesheet paths:
   * **`image`** `[string]`: the spritesheet image relative path.
   * **`json`** `[string]`: the spritesheet json relative path.
