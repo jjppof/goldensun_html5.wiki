@@ -13,6 +13,7 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
     * `"jump"`
     * `"push"`
     * `"cast"`
+    * `"grant"`
     * `"battle"`
   * **`spritesheet`** `[string]`: relative path to the spritesheet json file.
   * **`spritesheet_img`** `[string]`: relative path to the spritesheet image file.
@@ -41,18 +42,21 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
 * **`luk_curve`** `[array]`: array of luck values for each level.
 * **`exp_curve`** `[array]`: array of required experience for each level.
 * **`starting_level`** `[number]`: starting level of the char.
-* **`venus_level_base`** `[number]`: base venus level of the char.
-* **`mercury_level_base`** `[number]`: base mercury level of the char.
-* **`mars_level_base`** `[number]`: base mars level of the char.
-* **`jupiter_level_base`** `[number]`: base jupiter level of the char.
-* **`venus_power_base`** `[number]`: base venus power of the char.
-* **`mercury_power_base`** `[number]`: base mercury power of the char.
-* **`mars_power_base`** `[number]`: base mars power of the char.
-* **`jupiter_power_base`** `[number]`: base jupiter power of the char.
-* **`venus_resist_base`** `[number]`: base venus resistance of the char.
-* **`mercury_resist_base`** `[number]`: base mercury resistance of the char.
-* **`mars_resist_base`** `[number]`: base mars resistance of the char.
-* **`jupiter_resist_base`** `[number]`: base jupiter resistance of the char.
+* **`base_level`** `[object]`:
+    * **`venus`** `[number]`: base venus level of the char.
+    * **`mercury`** `[number]`: base mercury level of the char.
+    * **`mars`** `[number]`: base mars level of the char.
+    * **`jupiter`** `[number]`: base jupiter level of the char.
+* **`base_power`** `[object]`:
+    * **`venus`** `[number]`: base venus power of the char.
+    * **`mercury`** `[number]`: base mercury power of the char.
+    * **`mars`** `[number]`: base mars power of the char.
+    * **`jupiter`** `[number]`: base jupiter power of the char.
+* **`base_resist`** `[object]`:
+    * **`venus`** `[number]`: base venus resistance of the char.
+    * **`mercury`** `[number]`: base mercury resistance of the char.
+    * **`mars`** `[number]`: base mars resistance of the char.
+    * **`jupiter`** `[number]`: base jupiter resistance of the char.
 * **`innate_abilities`** `[array]`: array of innate abilities key names.
 * **`in_party`** `[boolean]`: if true, this char is in the party.
 * **`battle_scale`** `[number]`: this char battle sprite scale factor, 0 is 0%, 1 is 100%.
