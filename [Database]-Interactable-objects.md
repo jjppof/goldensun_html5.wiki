@@ -34,7 +34,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`y_shift`** `[number]`: y tile shift in the event.
   * **`dynamic`** `[bool]`: collision blocks will be created on demand.
   * **`is_set`** `[bool]`: it overlaps this event activation. It's like a master active.
-  * **`last_y_shift`** `[number]`: property only for `"climb"` type. The relative y position of the last climb event.
+  * **`top_event_y_shift`** `[number]`: property only for `"climb"` type. The relative y position of the last climb event.
   * **`collision_tiles_relative_pos`** `[array]`: property only for `"climb"` type. If necessary, create collision bodies around the stair. Positions are relative.
     * **`x`** `[number]`: x relative position.
     * **`y`** `[number]`: y relative position.
