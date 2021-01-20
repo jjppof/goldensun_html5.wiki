@@ -3,6 +3,7 @@ Database file for summons. See an [example](https://github.com/jjppof/goldensun_
 ### Properties
 
 * **`key_name`** `[string]`: summon unique key_name. This key name must match with the corresponding ability key_name.
+* **`available`** `[boolean]`: `true` if this summon is natively available.
 * **`requirements`** `[object]`: the requirements to unleash the summon.
   * **`venus`** `[number]`: number of venus djinni.
   * **`mercury`** `[number]`: number of mercury djinni.
