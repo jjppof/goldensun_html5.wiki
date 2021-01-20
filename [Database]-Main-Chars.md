@@ -60,6 +60,8 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
 * **`innate_abilities`** `[array]`: array of innate abilities key names.
 * **`in_party`** `[boolean]`: if true, this char is in the party.
 * **`battle_scale`** `[number]`: this char battle sprite scale factor, 0 is 0%, 1 is 100%.
+* **`battle_shadow_key`** `[string]`: the shadow key in `assets\images\spritesheets\battle\battle_shadows.json`.
+* **`status_sprite_shift`** `[number]`: the shift from the char battle sprite top that will be applied to the status sprite.
 * **`djinni`** `[array]`: array of the initial djinni key names.
 * **`items`** `[array]`: array of the initial items.
   * **`key_name`** `[string]`: item key name.
