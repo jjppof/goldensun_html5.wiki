@@ -11,10 +11,9 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
   * `"head_protector"`
   * `"leg_protector"`
   * `"ability_grantor"`
-  * `"lucky_charm"`
+  * `"class_changer"`
   * `"ring"`
   * `"underwear"`
-  * `"shirt`
   * `"general_item"`
 * **`description`** `[string]`: item description.
 * **`use_type`** `[string]`: sets how the item is used. It can be:
