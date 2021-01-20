@@ -1,4 +1,4 @@
-Database file for interactable objects. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/interactable_objects_db.json). This json file is an array of objects, each object corresponds to an interactable object.
+Database file for interactable objects. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/interactable_objects_db.json). This json file is an array of objects, each object corresponds to an interactable object. Interactable object properties set in the map will override these ones.
 
 ### Properties
 
