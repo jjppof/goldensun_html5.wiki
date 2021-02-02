@@ -87,7 +87,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * **`quantity_is_absolute`** `[boolean]`: if you have `quantity` set, set this property to true to make the `quantity` value absolute.
   * **`rate`** `[number]`: the rate to be applied to the quantity.
   * **`chance`** `[number]`: the chance to this effect takes place. Values between 0 and 1.
-  * **`attribute`** `[string]`: if this effect is of a type that depends on an element, use this property to indicate it, it can be:
+  * **`element`** `[string]`: if this effect is of a type that depends on an element, use this property to indicate it, it can be:
     * `"no_element"`
     * `"venus"`
     * `"mercury"`
