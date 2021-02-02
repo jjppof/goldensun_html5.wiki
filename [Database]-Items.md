@@ -26,7 +26,7 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
 * **`rare_item`** `[boolean]`: if true, the item is rare.
 * **`important_item`** `[boolean]`: if true, the item is important.
 * **`carry_up_to_30`** `[boolean]`: if true, this item can be aggregated up to 30.
-* **`attribute`** `[string]`: can be `"no_element"` (default), `"venus"`, `"mercury"`, `"mars"` or `"jupiter"`.
+* **`element`** `[string]`: can be `"no_element"` (default), `"venus"`, `"mercury"`, `"mars"` or `"jupiter"`.
 * **`unleash_ability`** `[string]`: if this item unleashes an ability, set its key name.
 * **`unleash_rate`** `[number]`: the unleash rate, values between 0 and 1.
 * **`use_ability`** `[string]`: if this item can be used, set the ability key name that's is going to be used.
@@ -53,15 +53,15 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
     * `"encounters"`: affects battle encounters rate.
     * `"flee"`: affects flee chance.
   * **`quantity`** `[number]`: the base value for applying the effect when relevant.
-  * **`operator`** `[string]`: the operator type when have `quantity` set. It can be:
+  * **`operator`** `[string]`: the operator type when having `quantity` set. It can be:
     * `"plus"`
     * `"minus"`
     * `"times"`
     * `"divide"`
   * **`quantity_is_absolute`** `[boolean]`: if you have `quantity` set, set this property to true to make the `quantity` value absolute.
   * **`rate`** `[number]`: the rate to be applied to the quantity.
-  * **`chance`** `[number]`: the chance to this effect take place. Values between 0 and 1.
-  * **`attribute`** `[string]`: if this effect is of a type that depends on a element, use this property to indicate it, it can be:
+  * **`chance`** `[number]`: the chance to this effect takes place. Values between 0 and 1.
+  * **`element`** `[string]`: if this effect is of a type that depends on an element, use this property to indicate it, it can be:
     * `"no_element"`
     * `"venus"`
     * `"mercury"`
@@ -80,7 +80,7 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
     * `"equip_curse"`
     * `"haunt"`
   * **`variation_on_final_result`** `[boolean]`: if true, adds variation between 0-3 to the effect final result value.
-  * **`on_caster`** `[boolean]`: if true, the effect will be applied on the caster.
+  * **`on_caster`** `[boolean]`: if true, the effect will be applied to the caster.
   * **`relative_to_property`** `[string]`: apply a quantity relative to another chart stat different from the one specified in the type. It can be:
     * `"max_hp"`
     * `"max_pp"`
