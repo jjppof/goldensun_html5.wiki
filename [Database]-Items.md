@@ -67,6 +67,7 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
     * `"mercury"`
     * `"mars"`
     * `"jupiter"`
+    * `"all_elements"`
   * **`add_status`** `[boolean]`: if this effect is status related, set this property to true if this effect will add a status.
   * **`status_key_name`** `[string]`: if this effect is status related, set this property to indicate the status, it can be:
     * `"delusion"`
