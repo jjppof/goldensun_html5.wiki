@@ -25,10 +25,11 @@ The `"classes"` section is an array of objects with the class info.
 
 * **`key_name`** `[string]`: class unique key_name.
 * **`name`** `[string]`: the class name.
-* **`required_venus_level`** `[number]`: venus required level to be in this class.
-* **`required_mercury_level`** `[number]`: mercury required level to be in this class.
-* **`required_mars_level`** `[number]`: mars required level to be in this class.
-* **`required_jupiter_level`** `[number]`: jupiter required level to be in this class.
+* **`required_level`** `[object]`: the required level to be in this class per element.
+  * **`venus`** `[number]`: venus required level to be in this class.
+  * **`mercury`** `[number]`: mercury required level to be in this class.
+  * **`mars`** `[number]`: mars required level to be in this class.
+  * **`jupiter`** `[number]`: jupiter required level to be in this class.
 * **`hp_boost`** `[number]`: the boost that this class brings to hp stat.
 * **`pp_boost`** `[number]`: the boost that this class brings to pp stat.
 * **`atk_boost`** `[number]`: the boost that this class brings to atk stat.
