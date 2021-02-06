@@ -14,6 +14,7 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 * **`ignore_world_map_scale`** `[boolean]`: if true, this NPC in world map won't have its scale changed.
 * **`walk_speed`** `[number]`: the NPC walk speed.
 * **`dash_speed`** `[number]`: the NPC dash speed.
+* **`climb_speed`** `[number]`: the NPC climb speed.
 * **`initial_action`** `[string]`: initial action key name.
 * **`actions`** `[object]`: an object of objects describing the animations of this NPC. The key of each internal object should be the action key:
   * **`directions`** `[array]`: array of animations or directions key name (e.g. `"up"`, `"down"`...).
