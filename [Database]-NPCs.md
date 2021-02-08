@@ -17,10 +17,10 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 * **`climb_speed`** `[number]`: the NPC climb speed.
 * **`initial_action`** `[string]`: initial action key name.
 * **`actions`** `[object]`: an object of objects describing the animations of this NPC. The key of each internal object should be the action key:
-  * **`directions`** `[array]`: array of animations or directions key name (e.g. `"up"`, `"down"`...).
+  * **`animations`** `[array]`: array of animations or directions key name (e.g. `"up"`, `"down"`...).
   * **`frame_rate`** `[number|array|array of array]`: the animations frame rate. If all animations have the same frame rate, just set a number for it. If each animation has a different frame rate, set it as an array with the animations property array length indicating a frame rate for each animation. If each frame of an animation has a different frame rate, but all the animations follow the same pattern, set it as an array of an array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all animations have different patterns of frame rate, set it as an array with animations property array length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 animations of 3 frames).
-  * **`frames_count`** `[number|array]`: if it's an array, it has to have the same length as `directions` property array, for each animation specify the number of frames it has. But, if all animations have the same number of frames, just specify a number for it.
-  * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `directions` property array, for each animation specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
+  * **`frames_count`** `[number|array]`: if it's an array, it has to have the same length as `animations` property array, for each animation specify the number of frames it has. But, if all animations have the same number of frames, just specify a number for it.
+  * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `animations` property array, for each animation specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
   * **`spritesheet`** `[object]`: the spritesheet paths:
     * **`image`** `[string]`: the spritesheet image relative path.
     * **`json`** `[string]`: the spritesheet json relative path.
