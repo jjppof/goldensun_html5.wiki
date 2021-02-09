@@ -15,6 +15,13 @@ Database file for items. See an [example](https://github.com/jjppof/goldensun_ht
   * `"ring"`
   * `"underwear"`
   * `"general_item"`
+* **`weapon_type`** `[string]`: weapon type, it can be:
+  * `"not_a_weapon"`
+  * `"sword"`
+  * `"light_blade"`
+  * `"axe"`
+  * `"mace"`
+  * `"staff"`
 * **`description`** `[string]`: item description.
 * **`use_type`** `[string]`: sets how the item is used. It can be:
   * `"multiple_uses"`
