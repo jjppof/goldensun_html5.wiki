@@ -25,3 +25,11 @@ Here is an overview of the engine (open the image in a new tab):
  - The browser should open. Please wait.
  - Now change anything you want in the `assets` folder or change the code in the `base` folder.
 
+### Some coding guidelines
+
+- I strongly recommend using [Visual Studio Code](https://code.visualstudio.com/download) to develop.
+- Use `npm run format` to format your code before your last commit when opening a PR.
+- I use camel case to define types. For all the other names I use snake case.
+- Avoid as much as possible using literals. Whenever you have internal states, please create a `enum` for holding them.
+- Now the engine supports TS, so make sure you type variables as much as you can.
+- Whenever creating a new class, is not a problem to pass `game: Phaser.Game` and/or `data: GoldenSun` to it in order to have easier access to game data and functionalities.
