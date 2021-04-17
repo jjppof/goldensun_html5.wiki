@@ -1,4 +1,4 @@
-Welcome to the goldensun_html5 wiki!
+Welcome to the **Golden Sun HTML5** wiki!
 
 **Under construction! Things here may change!**
 
