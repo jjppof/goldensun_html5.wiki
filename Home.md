@@ -33,3 +33,4 @@ Here is an overview of the engine (open the image in a new tab):
 - Avoid as much as possible using literals. Whenever you have internal states, please create a `enum` for holding them.
 - Now the engine supports TS, so make sure you type variables as much as you can.
 - Whenever creating a new class, is not a problem to pass `game: Phaser.Game` and/or `data: GoldenSun` to it in order to have easier access to game data and functionalities.
+- I don't have any branching or commit comments guidelines.
