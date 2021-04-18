@@ -4,7 +4,7 @@ Welcome to the **Golden Sun HTML5** wiki!
 
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
-The project has basically two important folders: `assets` and `base`. All the source code is located inside `base` folder. All the game assets are located inside `assets` folder. An engine user will only modify the `assets` folder for instance. Any modification in `assets` folder files will automatically be reflected in the game.
+The project has basically two important folders: `assets` and `base`. All the source code is located inside `base` folder. All the game assets (images, database files, sounds, etc) are located inside `assets` folder. An engine user will only modify the `assets` folder for instance. Any modification in `assets` folder files will automatically be reflected in the game.
 
 In order to bootstrap the game, GSHTML5 uses the [Phaser](https://phaser.io/) [methods that control the game state](https://phaser.io/docs/2.6.2/Phaser.State.html#methods).
 
