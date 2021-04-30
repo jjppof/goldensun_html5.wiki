@@ -43,7 +43,8 @@ Here is an overview of the engine (open the image in a new tab):
 - I strongly recommend using [Visual Studio Code](https://code.visualstudio.com/download) to develop.
 - Use `npm run format` to format your code before your last commit when opening a PR.
 - I use camel case to define types. For all the other names I use snake case.
-- Avoid as much as possible using literals. Whenever you have internal states, please create a `enum` for holding them.
+- Avoid as much as possible using literals. Whenever you have internal states, please create an `enum` for holding them.
 - Now the engine supports TS, so make sure you type variables as much as you can.
 - Whenever creating a new class, is not a problem to pass `game: Phaser.Game` and/or `data: GoldenSun` to it in order to have easier access to game data and functionalities.
 - I don't have any branching or commit comments guidelines.
+- I really enjoy being verbose when giving names to variables. Please avoid using abbreviations.
