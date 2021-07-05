@@ -48,3 +48,4 @@ Here is an overview of the engine (open the image in a new tab):
 - Whenever creating a new class, is not a problem to pass `game: Phaser.Game` and/or `data: GoldenSun` to it in order to have easier access to game data and functionalities.
 - I don't have any branching or commit comments guidelines.
 - I really enjoy being verbose when giving names to variables. Please avoid using abbreviations.
+- Please avoid using third-party packages with few stars in github.
