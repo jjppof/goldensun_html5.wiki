@@ -12,6 +12,10 @@ In order to bootstrap the game, GSHTML5 uses the [Phaser](https://phaser.io/) [m
 
 For API reference, check the [docs](https://gshtml5.org/docs/).
 
+General class overview in game:
+
+[[assets/class_reference.png]]
+
 Here is an overview of the engine (open the image in a new tab):
 
 [[assets/general_diagram.png]]
