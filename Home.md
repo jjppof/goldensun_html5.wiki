@@ -12,7 +12,7 @@ In order to bootstrap the game, GSHTML5 uses the [Phaser](https://phaser.io/) [m
 
 [GoldenSun.ts](https://github.com/jjppof/goldensun_html5/blob/master/base/GoldenSun.ts) is the **starting point to understand how the code works**. It's the engine's main class. When the game starts, it will load database files in [assets/dbs](https://github.com/jjppof/goldensun_html5/tree/master/assets/dbs) folder in order to instantiate the main classes of the game like [Hero](https://github.com/jjppof/goldensun_html5/blob/master/base/Hero.ts), [Collision](https://github.com/jjppof/goldensun_html5/blob/master/base/Collision.ts), [Map](https://github.com/jjppof/goldensun_html5/blob/master/base/Map.ts), [MainMenu](https://github.com/jjppof/goldensun_html5/blob/master/base/main_menus/MainMenu.ts), [Audio](https://github.com/jjppof/goldensun_html5/blob/master/base/Audio.ts), [CursorManager](https://github.com/jjppof/goldensun_html5/blob/master/base/utils/CursorManager.ts) etc.
 
-For API reference, check the [docs](https://gshtml5.org/docs/).
+**For API reference, check the [docs](https://gshtml5.org/docs/).**
 
 General class overview in game:
 
