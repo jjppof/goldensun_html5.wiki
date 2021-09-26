@@ -4,7 +4,7 @@ Welcome to the **Golden Sun HTML5** wiki!
 
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
-### Introduction:
+### Introduction
 
 The project has basically two important folders: `assets` and `base`. All the source code is located inside `base` folder. All the game assets (images, database files, sounds, etc) are located inside `assets` folder. An engine user will only modify the `assets` folder. Any modification in `assets` folder files will automatically be reflected in the game.
 
@@ -22,14 +22,14 @@ Here is an overview of the engine (open the image in a new tab):
 
 [[assets/general_diagram.png]]
 
-### What you need to know to contribute:
+### What you need to know to contribute
 
  - Have some knowledge of JavaScript or TypeScript.
  - Understand minimally how [Phaser 2](http://phaser.io/docs/2.6.2/index) works.
  - Played at least one time the original Golden Sun games.
  - Regarding the engine, you can check the docs or ask me anything in order to make your understanding faster.
 
-### Running GS-HTML5 in your machine:
+### Running GS-HTML5 in your machine
 
  - Download nodejs [here](https://nodejs.org/en/download/)
  - Install it using the default configurations (if not already checked, add node.js to the system path).
