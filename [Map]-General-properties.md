@@ -16,3 +16,9 @@ Here are the dedscription of general prooperties of maps, layers, objects and ti
 * **`tile_event/[key_name]`** `[object]`: an object containing info about a Tile Event. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [TileEvents] section to see how to fill this property.
 * **`npc/[key_name]`** `[object]`: an object containing info about a NPC. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [NPCs] section to see how to fill this property.
 * **`interactable_object/[key_name]`** `[object]`: an object containing info about an Interactable Object. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [InteractableObjects] section to see how to fill this property.
+
+## Tiled Tile Layer properties
+
+* **`over`** `[boolean|number|array]`: if it's a boolean and it's true, will set this layer over npc group. If it's a number, it represents a collision layer index, it will set this layer over npc group in this specified collision layer. If it's an array, it represents a list of collision layer indexes, it will set this layer over npc group in all collision layer indexes specified in this array.
+* **`blend_mode`** `[string]`: specifies the blend mode of this layer. It can be `SCREEN` or `NORMAL`.
+* **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
