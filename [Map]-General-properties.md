@@ -1,10 +1,12 @@
 ## Map general properties
 
-Here are the dedscription of general properties of maps, layers, objects and tiles to be used in Tiled.
+Here are the dedscription of general properties of maps, layers, objects and tiles to be used in Tiled. All properties in this doc are **OPTIONAL**.
 ### Tiled Map properties
 
 * **`world_map`** `[boolean]`: if true, will set this map as a World Map style. It basically activates mode7 and revelant scale factors.
 * **`footprint`** `[boolean]`: if true, the hero will leave footprints on the floor.
+* **`background_key`** `[string]`: the battle background key name in the case of a battle in this map.
+* **`expected_party_level`** `[number]`: the average party level expected to be in this map. Useful in enemy encounter rate calculation.
 * **`retreat_data`** `[object]`: the object containing the Retreat psynergy data.
   * **`x`** `[number]`: the tile x position to retreat.
   * **`y`** `[number]`: the tile y position to retreat.
@@ -31,3 +33,11 @@ By default, object layers are treated as collision layers, so every object you a
 * **`bounding_box`** `[boolean]`: if set to true, this layer will specify the bounding boxes of this map. This is useful when a single Tiled map file has multiple maps on it. So if you want to lock the camera inside every map on this file, just create a rectangle object for each map delimiting their area.
 * **`layer_index`** `[number]`: explicitly specifies the collision layer index of this layer. Can't be used with `join_with_layer` property.
 * **`join_with_layer`** `[number]`: specifies which collision layer index you want to join this collision layer with. Can't be used with `layer_index` property.
+
+### Tiled Object properties
+
+* **`split_polygon`** `[boolean]`: this property can only be applied to polygon objects. If set to true, it will split this polygon into chunks of the size of a tile. By doing this, the engine knows how to disable or enable collision in a particular tile. This is useful, for example, when you have moving jump events, like the ones over a pillar, so when moving a pillar, the new position where you can jump on will have the collision disabled, the old one will be enabled.
+* **`base_rate`** `[number]`: this is only valid if `encounter_zone` property is set to true in the layer that this object is in. The object that this property is set represents an encounter zone. It specifies the base encounter rate of this zone. This base rate has priority over the layer base rate.
+* **`parties`** `[array]`: this is only valid if `encounter_zone` property is set to true in the layer that this object is in. The object that this property is set represents an encounter zone. It specifies the list of enemy parties key names that can be find in this zone.
+* **`affected_by_reveal`** `[boolean]`: if set to true, this object can have its collision enableness toggled by Reveal psynergy.
+* **`collide_on_reveal`** `[boolean]`: this is only valid if `affected_by_reveal` property is set to true. If set to true, this object will start with collision disabled and then enabled when casting Reveal psynergy.
