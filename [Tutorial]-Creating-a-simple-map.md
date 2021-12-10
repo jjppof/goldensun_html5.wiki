@@ -33,3 +33,54 @@ Click on `New Tileset...`
 In the `New Tileset` window, browse for your tileset image, choose the correct tile size and make sure you checked `Embed in map`.
 
 [[assets/map_tutorial/new_tileset_configs.png]]
+
+Now you should see your tileset in the Tileset panel:
+
+[[assets/map_tutorial/tileset_done.png]]
+
+### Creating Tile Layers and building the map
+
+Create layers as much as you need:
+
+[[assets/map_tutorial/layers.png]]
+
+Don't forget to create separate layers for objects that will be over the player character.
+
+Use the following tools to add the selected tiles in tileset panel into the map canvas:
+
+[[assets/map_tutorial/tile_tools.png]]
+
+For this tutorial, I created this mini-map:
+
+[[assets/map_tutorial/mini_map.png]]
+
+[[assets/map_tutorial/layers_visibility.png]]
+
+### Layers over PC setup
+
+Set the `over` custom property for the layers that are over the player character. In my example, layers `trees_over` and `buildings_over` will have this property. Since it's ok for `trees_over` always be over the player character, I can create `over` property as a boolean type and check it:
+
+[[assets/map_tutorial/trees_over_property.png]]
+
+GSHTML5 can have different collision layers, when building a map, you may want to have different collision structures in your map. If you get over a house, you need to change the collision structure of the map because now you want the player character to walk "through" the house, also the house tiles now should be below the player character, not over. That's the case of `buildings_over` layer, I want it to be over only when the player character is in the first collision layer (index 0). The `over` property can also be an integer number so you can specify which collision layer index you want the selected layer to be over, in my case, the collision layer 0:
+
+[[assets/map_tutorial/buildings_over_property.png]]
+
+### Collision layers
+
+As explained earlier, GSHTML5 can have different collision layers. By default, object layers are treated as collision layers, so every object you add to it will become a collision structure. If no extra property is passed to these layers, the object layer must have its name set as a value convertible to a number, this number will represent the collision index of the layer.
+
+Use the following tools to manipulate objects in the map:
+
+[[assets/map_tutorial/object_tools.png]]
+
+GSHTML5 only supports rectangles, circles and polygons.
+
+First collision layer example (I used circles and rectangles):
+
+[[assets/map_tutorial/col_layer_0.png]]
+
+Second collision layer example (I used a polygon). I colored the layer with red to make the difference more clear, but it has no effect in the game:
+
+[[assets/map_tutorial/col_layer_1.png]]
+
