@@ -84,3 +84,68 @@ Second collision layer example (I used a polygon). I colored the layer with red 
 
 [[assets/map_tutorial/col_layer_1.png]]
 
+### Adding Tile Events
+
+In order to jump from one house to another and also climb the ladder, is necessary to add some tile events. Tile Events can be set through Map Custom properties. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/%5BMap%5D-Tile-Events).
+
+For this example I will place the following events (J for Jump Event, C for Climb Event, total of 14 events):
+
+[[assets/map_tutorial/events.png]]
+
+Example of a Jump Event:
+
+```json
+{
+  "type": "jump",
+  "x": 8,
+  "y": 5,
+  "activation_directions": "right",
+  "activation_collision_layers": 1
+}
+```
+
+Example of a Climb Event:
+
+```json
+{
+  "type": "climb",
+  "x": 7,
+  "y": 10,
+  "activation_directions": "up",
+  "activation_collision_layers": 0,
+  "change_to_collision_layer": 1
+}
+```
+
+All events set:
+
+[[assets/map_tutorial/all_events_set.png]]
+
+Now our example map is done!
+
+### Final setup and testing
+
+Now you just need to register your map in `maps_db.json`, you can check details about this file [here](https://github.com/jjppof/goldensun_html5/wiki/%5BDatabase%5D-Maps). But for now, just adding the below is enough:
+
+```json
+{
+  "name": "Madra",
+  "key_name": "my_map",
+  "bgm": {
+    "key": "madra_bgm",
+    "path": "assets/sounds/bgm/little_madra.ogg"
+  },
+  "tileset_files": {
+    "image": "assets/images/maps/madra/madra.png",
+    "json": "assets/images/maps/madra/my_map.json"
+  }
+}
+```
+
+Setup your `init.json` to start in this map and have fun:
+
+[[assets/map_tutorial/demo.gif]]
+
+
+
+
