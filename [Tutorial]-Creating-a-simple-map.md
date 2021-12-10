@@ -1,5 +1,7 @@
 ## Creating a simple map
 
+This tutorial will show how to create a simple map in GSHTML5. For full map reference, check this [doc](https://github.com/jjppof/goldensun_html5/wiki/%5BMap%5D-General-properties).
+
 ### Tiled setup
 
 In order to create and manipulate maps, download and install [Tiled](https://www.mapeditor.org/download.html), it's free and open source.
