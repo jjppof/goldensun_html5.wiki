@@ -3,8 +3,6 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 ### Properties
 
 * **`key_name`** `[string]`: the interactable object unique key name.
-* **`shift_x`** `[number]`: x shift in px in the sprite.
-* **`shift_y`** `[number]`: y shift in px in the sprite.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
@@ -32,8 +30,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`active`** `[bool]`: if it's initially active or not.
   * **`x_shift`** `[number]`: x tile shift in the event.
   * **`y_shift`** `[number]`: y tile shift in the event.
-  * **`dynamic`** `[bool]`: collision blocks will be created on demand.
-  * **`is_set`** `[bool]`: it overlaps this event activation. It's like a master active.
+  * **`dynamic`** `[bool]`: only for `"climb"` type. If true, collision blocks will be created to limit the climbing area.
   * **`top_event_y_shift`** `[number]`: property only for `"climb"` type. The relative y position of the last climb event.
   * **`collision_tiles_relative_pos`** `[array]`: property only for `"climb"` type. If necessary, create collision bodies around the stair. Positions are relative.
     * **`x`** `[number]`: x relative position.
