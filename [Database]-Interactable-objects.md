@@ -15,7 +15,10 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
       * **`interaction_type`** `[string]`: the type of interaction between the interactable object and the psynergy, it can be:
         * `"once"`: can interact only once.
         * `"infinite"`: can interact multiple times.
-* **`pushable`** `[array]`: if true, this object can be pushed.
+* **`pushable`** `[bool]`: if true, this object can be pushed.
+* **`rollable`** `[bool]`: if true, this object can be rolled.
+* **`breakable`** `[bool]`: if true, this object can be broken when jumping over it.
+* **`is_rope_dock`** `[bool]`: if true, this object will be a rope dock.
 * **`initial_animation`** `[string]`: initial animation key name.
 * **`actions`** `[array]`: array of objects describing the animations of this object:
   * **`animations`** `[array]`: array of animations key name.
@@ -27,6 +30,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
     * `"jump"`: creates a single jump event. 
     * `"jump_around"`: create a series of jump events around the object.
     * `"climb"`: create four climb events corresponding to top/bottom entrance/exit.
+    * `"rope"`: create four rope events around this object, which is a rope dock, so the hero can jump into it.
   * **`active`** `[bool]`: if it's initially active or not.
   * **`x_shift`** `[number]`: x tile shift in the event.
   * **`y_shift`** `[number]`: y tile shift in the event.
@@ -38,3 +42,5 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`spritesheet`** `[object]`: the spritesheet paths:
   * **`image`** `[string]`: the spritesheet image relative path.
   * **`json`** `[string]`: the spritesheet json relative path.
+* **`stop_animation_on_start`** `[boolean]`: if true, will stop this interactable object animation on init.
+* **`custom_body_polygon`** `[array]`: instead of creating a regular body, use this property to create a custom polygon as a collision body for this object. This property expects an array of [x,y] positions, example: `[[0,0],[5,0],[5,5],[0,5]]`. Instead of numbers, `"sprite_width"` and `"sprite_height"` are also accepted.
