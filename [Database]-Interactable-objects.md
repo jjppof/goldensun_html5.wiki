@@ -9,6 +9,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`body_radius`** `[number]`: the radius of the colliding body.
 * **`collision_body_bevel`** `[number]`: collision bodies of interactable objects are not a circle by default. Use this property to set the bevel of the edges of the collision body.
+* **`custom_body_polygon`** `[array]`: instead of creating a regular body, use this property to create a custom polygon as a collision body for this object. This property expects an array of [x,y] positions, example: `[[0,0],[5,0],[5,5],[0,5]]`. Instead of numbers, `"sprite_width"` and `"sprite_height"` are also accepted.
 * **`send_to_back`** `[bool]`: if true, this sprite will always be positioned behind the hero.
 * **`psynergy_keys`** `[array]`: array of psynergy keys that this object interacts with and the type of the interaction.
   * **`[ability key name]`** `[object]`: ability key name as the object key
@@ -43,4 +44,3 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`image`** `[string]`: the spritesheet image relative path.
   * **`json`** `[string]`: the spritesheet json relative path.
 * **`stop_animation_on_start`** `[boolean]`: if true, will stop this interactable object animation on init.
-* **`custom_body_polygon`** `[array]`: instead of creating a regular body, use this property to create a custom polygon as a collision body for this object. This property expects an array of [x,y] positions, example: `[[0,0],[5,0],[5,5],[0,5]]`. Instead of numbers, `"sprite_width"` and `"sprite_height"` are also accepted.
