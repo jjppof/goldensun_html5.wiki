@@ -33,8 +33,8 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
     * `"climb"`: create four climb events corresponding to top/bottom entrance/exit.
     * `"rope"`: create four rope events around this object, which is a rope dock, so the hero can jump into it.
   * **`active`** `[bool]`: if it's initially active or not.
-  * **`x_shift`** `[number]`: x tile shift in the event.
-  * **`y_shift`** `[number]`: y tile shift in the event.
+  * **`x_shift`** `[number]`: the amount of x shift in tile size of the event position.
+  * **`y_shift`** `[number]`: the amount of y shift in tile size of the event position.
   * **`dynamic`** `[bool]`: only for `"climb"` type. If true, collision blocks will be created to limit the climbing area.
   * **`top_event_y_shift`** `[number]`: property only for `"climb"` type. The relative y position of the last climb event.
   * **`collision_tiles_relative_pos`** `[array]`: property only for `"climb"` type. If necessary, create collision bodies around the stair. Positions are relative.
@@ -44,3 +44,5 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`image`** `[string]`: the spritesheet image relative path.
   * **`json`** `[string]`: the spritesheet json relative path.
 * **`stop_animation_on_start`** `[boolean]`: if true, will stop this interactable object animation on init.
+* **`allow_jumping_over_it`** `[boolean]`: if true, a jump event won't be stopped if the jump target location has this interactable object.
+* **`allow_jumping_through_it`** `[boolean]`: if true, a jump event won't be stopped if the location between the jump start and target locations has this interactable object.
