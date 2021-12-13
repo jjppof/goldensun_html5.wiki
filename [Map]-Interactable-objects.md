@@ -2,7 +2,7 @@
 
 These are the properties that can be set when creating an Interactable Object in Tiled. Interactable object properties set here will override those ones in database file.
 
-#### Properties
+### Properties
 
 * **`key_name`** `[string]`: the interactable object key name.
 * **`label`** `[string]`: a unique key name for this interactable object instance.
