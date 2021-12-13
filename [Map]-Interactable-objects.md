@@ -5,16 +5,22 @@ These are the properties that can be set when creating an Interactable Object in
 #### Properties
 
 * **`key_name`** `[string]`: the interactable object key name.
+* **`label`** `[string]`: a unique key name for this interactable object instance.
+* **`storage_keys`** `[object]`: some interactable properties can also be set by storage values. The properties specified on this `storage_keys` property override the other ones.
+  * **`position`**: `[storage_key_name]`: see `position` in this doc to see what this property does.
+  * **`base_collision_layer`**: `[storage_key_name]`: see `base_collision_layer` in this doc to see what this property does.
+  * **`enable`**: `[storage_key_name]`: see `enable` in this doc to see what this property does.
+  * **`entangled_by_bush`**: `[storage_key_name]`: see `entangled_by_bush` in this doc to see what this property does.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
-* **`base_collider_layer`** `[number]`: the collision layer index where the object is.
-* **`intermediate_collider_layer_shift`** `[number]`: this number will be added to `base_collider_layer`. Any related events that needs an intermediate layer will use this property.
-* **`collider_layer_shift`** `[number]`: this number will be added to `base_collider_layer`. Any related events that needs an upper layer will use this property.
-* **`block_stair_collider_layer_shift`** `[number]`: this number will be added to `base_collider_layer`. If this property is set, a collision block will be created in the resulting collision layer.
+* **`base_collision_layer`** `[number]`: the collision layer index where the object is.
+* **`intermediate_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that needs an intermediate layer will use this property.
+* **`collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that needs an upper layer will use this property.
+* **`block_climb_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. If this property is set, a collision block will be created in the resulting collision layer.
 * **`allowed_tiles`** `[array]`: array of allowed tiles that the object can be positioned in:
   * **`x`** `[number]`: the tile x position.
   * **`y`** `[number]`: the tile y position.
@@ -35,5 +41,17 @@ These are the properties that can be set when creating an Interactable Object in
   * **`walk_over_rope`** `[bool]`: property only for `"rope"` type. If true, the hero will walk over the rope instead of climb.
   * **`rope_collision_layer`** `[number]`: property only for `"rope"` type. The rope specific collision layer.
   * **`dock_exit_collision_layer`** `[number]`: property only for `"rope"` type. The collision layer that the hero will be on exit of rope.
-* **`allow_jumping_over_it`** `[boolean]`: if true, a jump event won't be stopped if the jump target location has this interactable object.
-* **`allow_jumping_through_it`** `[boolean]`: if true, a jump event won't be stopped if the location between the jump start and target locations has this interactable object.
+* **`allow_jumping_over_it`** `[boolean]`: if true, a jump event won't be stopped if the jump target location has this interactable object. Default if `false`.
+* **`allow_jumping_through_it`** `[boolean]`: if true, a jump event won't be stopped if the location between the jump start and target locations has this interactable object. Default if `false`.
+* **`object_drop_tiles`** `[object]`: property only valid for `pushable` interactable objects. This property is an object that defines the behavior of an interactable object drop when pushing it.
+  * **`x`** `[number]`: x tile position that the interactable object need to be in order to fall.
+  * **`y`** `[number]`: y tile position that the interactable object need to be in order to fall.
+  * **`destination_collision_layer`** `[number]`: the interactable object destination collision layer after fall.
+  * **`animation_duration`** `[number]`: the duration of the drop in ms.
+  * **`dest_y`** `[number]`: the y tile position the interactable object will be on fall end.
+  * **`dust_animation`** `[boolean]`: whether some dust will be shown when the interactable object touch the ground.
+* **`enable`** `[boolean]`: if true, this interactable object is enabled, it will be shown in the map and also be able to be interacted. Default is `true`.
+* **`toggle_enable_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated on this interactable object enable or disable.
+  * **`on_enable`** `[boolean]`: if true, this event will be fired on this interactable object enable.
+  * **`event`** `[object]`: the Game Event description. See Game Event section to have more info.
+* **`entangled_by_bush`** `[boolean]`: if true, this interactable object will be entangled by a bush.
