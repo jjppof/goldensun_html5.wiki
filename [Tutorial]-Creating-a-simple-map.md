@@ -12,6 +12,8 @@ After installing Tiled, make sure you installed [lib json1](https://github.com/m
 
 [[assets/map_tutorial/plugins.png]]
 
+That's it, the plugin is installed. Perhaps you need to reopen Tiled.
+
 ### Creating a new map
 
 In order to create a new map, click on `File > New > New Map...`:
