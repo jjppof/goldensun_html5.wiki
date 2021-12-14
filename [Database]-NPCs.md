@@ -4,6 +4,7 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 
 * **`key_name`** `[string]`: the NPC unique key name.
 * **`voice_key`** `[string]`: the NPC voice key. These keys are set in SFX json db file.
+* **`avatar`** `[string]`: the NPC avatar image key name.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
@@ -22,6 +23,7 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 * **`wait_duration`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC wait duration in ms till start next step.
 * **`base_step`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC base/minimal step size.
 * **`step_max_variation`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max step size variation, this will be added to `"base_step"`.
+* **`talk_range`** `[number]`: max necessary distance between this NPC and Hero to start an interaction.
 * **`initial_action`** `[string]`: initial action key name.
 * **`action_aliases`** `[object]`: a dictionary that indicates an alias for an action name.
   * **`[alias_name]`**: `[action_name]`: replace `alias_name` by the action alias and `action_name` by the original action name.
@@ -33,3 +35,4 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
   * **`spritesheet`** `[object]`: the spritesheet paths:
     * **`image`** `[string]`: the spritesheet image relative path.
     * **`json`** `[string]`: the spritesheet json relative path.
+* **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) be shown. See Game Event section to have more info.

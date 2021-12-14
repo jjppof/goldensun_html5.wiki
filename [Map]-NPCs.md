@@ -1,1 +1,50 @@
 ## NPCs
+
+These are the properties that can be set when creating an NPC in Tiled. NPC properties set here will override those ones in database file.
+
+#### Properties
+
+* **`key_name`** `[string]`: the NPC unique key name.
+* **`label`** `[string]`: a unique key name for this npc instance.
+* **`npc_type`** `[string]`: the type of the npc, it can be `"normal"`, `"inn"`, `"shop"`, `"healer"` or `"sprite"`.
+* **`storage_keys`** `[object]`: some interactable properties can also be set by storage values. The properties specified on this `storage_keys` property override the other ones.
+    * **`position`**: `[storage_key_name]`: the `x` and `y` position of this NPC.
+    * **`action`**: `[storage_key_name]`: the NPC action, examples: `"idle"`, `"walk"`, `"dash"`...
+    * **`animation`**: `[storage_key_name]`: the NPC animation, examples `"right"`, `"up"`, `"down"`...
+    * **`base_collision_layer`**: `[storage_key_name]`: see `base_collision_layer` in this doc to see what this property does.
+    * **`affected_by_reveal`**: `[storage_key_name]`: see `affected_by_reveal` in this doc to see what this property does.
+    * **`visible`**: `[storage_key_name]`: see `visible` in this doc to see what this property does.
+    * **`movement_type`**: `[storage_key_name]`: see `movement_type` in this doc to see what this property does.
+* **`active`** `[boolean]`: if true, this npc is enabled, it will be shown in the map and also be able to be interacted. Default is `true`.
+* **`voice_key`** `[string]`: the NPC voice key. These keys are set in SFX json db file.
+* **`avatar`** `[string]`: the NPC avatar image key name.
+* **`movement_type`** `[string]`: it determines how the npc is going to move. It can be `"idle"` or `"random"`.
+* **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
+* **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
+* **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
+* **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
+* **`x`** `[number]`: the tile x position.
+* **`y`** `[number]`: the tile y position.
+* **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. If `"no_interaction"`, the hero won't be able to interact with this NPC.
+* **`enable_footsteps`** `[boolean]`: if true, the NPC will be able to let footprints in the ground in maps that allows it. Default is `false`;
+* **`ignore_physics`** `[boolean]`: if true, the NPC won't have a collision body.
+* **`ignore_world_map_scale`** `[boolean]`: if true, this NPC in world map won't have its scale changed.
+* **`walk_speed`** `[number]`: the NPC walk speed.
+* **`dash_speed`** `[number]`: the NPC dash speed.
+* **`climb_speed`** `[number]`: the NPC climb speed.
+* **`max_distance`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max distance to step from starting point.
+* **`step_duration`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC step duration in ms.
+* **`wait_duration`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC wait duration in ms till start next step.
+* **`base_step`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC base/minimal step size.
+* **`step_max_variation`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max step size variation, this will be added to `"base_step"`.
+* **`action`** `[string]`: initial action key name. Examples: `"idle"`, `"walk"`, `"dash"`...
+* **`animation`** `[string]`: initial animation key name. Examples `"right"`, `"up"`, `"down"`...
+* **`message`** `[string]`: the dialog message that this NPC will begin when interacting with it.
+* **`thought_message`** `[string]`: the thought message that this NPC will display when interacting with it when using Mind Read psynergy.
+* **`shop_key`** `[string]`: the key of the shop that this NPC owns.
+* **`inn_key`** `[string]`: the key of the inn that this NPC owns.
+* **`healer_key`** `[string]`: the key of the healer establishment that this NPC owns.
+* **`base_collision_layer`** `[number]`: the collision layer index where this NPC is.
+* **`affected_by_reveal`** `[boolean]`: if set to true, this NPC can have its visibility toggled by Reveal psynergy.
+* **`sprite_misc_db_key`** `[string]`: if this property is defined, this NPC will use a sprite info from `misc_animation_db` database instead of `npc_db` database.
+* **`visible`** `[boolean]`: if set to true, this NPC will be visible. Default is `true`.
