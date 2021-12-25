@@ -66,7 +66,7 @@ Set the `over` custom property for the layers that are over the player character
 
 [[assets/map_tutorial/trees_over_property.png]]
 
-GSHTML5 can have different collision layers, when building a map, you may want to have different collision structures in your map. If you get over a house, you need to change the collision structure of the map because now you want the player character to walk "through" the house, also the house tiles now should be below the player character, not over. That's the case of `buildings_over` layer, I want it to be over only when the player character is in the first collision layer (index 0). The `over` property can also be an integer number so you can specify which collision layer index you want the selected layer to be over, in my case, the collision layer 0:
+GSHTML5 can have different collision layers, when building a map, you may want to have different collision structures in your map. If you get over a house, you need to change the collision structure of the map because now you want the player character to walk "through" the house, also the house tiles now should be below the player character, not over. That's the case of `buildings_over` layer, I want it to be over only when the player character is in the first collision layer (index 0). The `over` property can also be an integer number so you can specify after which collision layer index you want the selected layer to be under, in my case, the collision layer 1:
 
 [[assets/map_tutorial/buildings_over_property.png]]
 
