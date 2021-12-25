@@ -21,7 +21,7 @@ Here is the description of the general properties of maps, layers, objects, and 
 
 ### Tiled Tile Layer properties
 
-* **`over`** `[boolean|number|array]`: if it's a boolean and it's true, will set this layer over npc group. If it's a number, it represents a collision layer index, it will set this layer over npc group in this specified collision layer. If it's an array, it represents a list of collision layer indexes, it will set this layer over npc group in all collision layer indexes specified in this array.
+* **`over`** `[boolean|number]`: if it's a boolean and it's true, will set this layer always over the middle layer group, otherwise below. If it's a number, it represents a collision layer index, it will set this layer over the middle layer group from the specified collision layer index till the last collision layer index of the map.
 * **`blend_mode`** `[string]`: specifies the blend mode of this layer. It can be `SCREEN` or `NORMAL`.
 * **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
 
