@@ -11,7 +11,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`collision_body_bevel`** `[number]`: collision bodies of interactable objects are not a circle by default. Use this property to set the bevel of the edges of the collision body.
 * **`custom_body_polygon`** `[array]`: instead of creating a regular body, use this property to create a custom polygon as a collision body for this object. This property expects an array of [x,y] positions, example: `[[0,0],[5,0],[5,5],[0,5]]`. Instead of numbers, `"sprite_width"` and `"sprite_height"` are also accepted.
 * **`send_to_back`** `[bool]`: if true, this sprite will always be positioned behind the hero.
-* **`psynergy_keys`** `[array]`: array of psynergy keys that this object interacts with and the type of the interaction.
+* **`psynergies_info`** `[object]`: an object of psynergy keys that this Interactable Object interacts with and the associated settings of the specified psynergy.
   * **`[ability key name]`** `[object]`: ability key name as the object key
       * **`interaction_type`** `[string]`: the type of interaction between the interactable object and the psynergy, it can be:
         * `"once"`: can interact only once.
