@@ -35,4 +35,3 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
   * **`spritesheet`** `[object]`: the spritesheet paths:
     * **`image`** `[string]`: the spritesheet image relative path.
     * **`json`** `[string]`: the spritesheet json relative path.
-* **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) be shown. See Game Event section to have more info.
