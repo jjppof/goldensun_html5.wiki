@@ -48,3 +48,4 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`affected_by_reveal`** `[boolean]`: if set to true, this NPC can have its visibility toggled by Reveal psynergy.
 * **`sprite_misc_db_key`** `[string]`: if this property is defined, this NPC will use a sprite info from `misc_animation_db` database instead of `npc_db` database.
 * **`visible`** `[boolean]`: if set to true, this NPC will be visible. Default is `true`.
+* **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) be shown. See Game Event section to have more info.
