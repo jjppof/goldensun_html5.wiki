@@ -60,3 +60,5 @@ These are the properties that can be set when creating an Interactable Object in
   * **`[ability key name]`** `[object]`: ability key name as the object key
       * **`destination_collision_layer`** `[string]`: Property only valid for Lift field psynergy. The collision layer index that the target Interactable Object (probably Lift Rock) will be after it got lifted. Default if current index plus one.
       * **`destination_y_pos`** `[string]`: Property only valid for Lift field psynergy. The y tile position that the target Interactable Object (probably Lift Rock) will be after it got lifted. Default if current y tile position minus two.
+      * **`before_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence before the specified psynergy gets cast. See Game Event section to have more info.
+      * **`after_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence after the specified psynergy gets cast. See Game Event section to have more info.
