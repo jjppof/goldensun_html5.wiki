@@ -6,7 +6,9 @@ This tutorial will show how to create a simple map in GSHTML5. For full map refe
 
 In order to create and manipulate maps, download and install [Tiled](https://www.mapeditor.org/download.html), it's free and open source.
 
-After installing Tiled, make sure you installed [lib json1](https://github.com/mapeditor/tiled/issues/2058#issuecomment-458975579) plugin which allows saving maps in 1.1 version (gshtml5 only supports 1.1 version or lower). Go to `Edit > Preferences`, then click on plugin tab. After it, check the json1 plugin.
+#### IMPORTANT:
+
+After installing Tiled, make sure you installed [lib json1](https://github.com/mapeditor/tiled/issues/2058#issuecomment-458975579) plugin which allows saving maps in 1.1 version. Gshtml5 only supports map files with 1.1 version or lower, but you can use any Tiled version you want since you save maps in 1.1. Go to `Edit > Preferences`, then click on plugin tab. After it, check the json1 plugin.
 
 [[assets/map_tutorial/preferences_location.png]]
 
