@@ -7,6 +7,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
+* **`has_shadow`** `[boolean]`: whether this IO has a shadow or not. Default is `false`.
 * **`body_radius`** `[number]`: the radius of the colliding body.
 * **`collision_body_bevel`** `[number]`: collision bodies of interactable objects are not a circle by default. Use this property to set the bevel of the edges of the collision body.
 * **`custom_body_polygon`** `[array]`: instead of creating a regular body, use this property to create a custom polygon as a collision body for this object. This property expects an array of [x,y] positions, example: `[[0,0],[5,0],[5,5],[0,5]]`. Instead of numbers, `"sprite_width"` and `"sprite_height"` are also accepted.
