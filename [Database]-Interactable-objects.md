@@ -21,12 +21,17 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`rollable`** `[bool]`: if true, this object can be rolled.
 * **`breakable`** `[bool]`: if true, this object can be broken when jumping over it.
 * **`is_rope_dock`** `[bool]`: if true, this object will be a rope dock.
-* **`initial_animation`** `[string]`: initial animation key name.
-* **`actions`** `[object]`: an object that describes the animations of this interactable object:
+* **`actions`** `[object]`: an object of objects describing the animations of this interactable object. The key of each internal object should be the action key:
   * **`animations`** `[array]`: array of animations key name.
   * **`frame_rate`** `[number|array|array of array]`: the animations frame rate. If all animations have the same frame rate, just set a number for it. If each animation has a different frame rate, set it as an array with the animations property array length indicating a frame rate for each animation. If each frame of an animation has a different frame rate, but all the animations follow the same pattern, set it as an array of an array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all animations have different patterns of frame rate, set it as an array with animations property array length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 animations of 3 frames).
   * **`frames_count`** `[number|array]`: if it's an array, it has to have the same length as `animations` property array, for each animation specify the number of frames it has. But, if all animations have the same number of frames, just specify a number for it.
   * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `animations` property array, for each animation, specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
+  * **`initial_animation`** `[string]`: initial animation key name of this action.
+  * **`spritesheet`** `[object]`: the spritesheet paths of this action:
+    * **`image`** `[string]`: the spritesheet image relative path.
+    * **`json`** `[string]`: the spritesheet json relative path.
+  * **`same_as`** `[string]`: if you have similar actions that share exactly the same info but only the image is different, you can solely use this property to specify the other action key in which this action is similar.
+* **`initial_action`** `[string]`: initial action key name.
 * **`events`** `[array]`: array of objects describing the events that this object creates:
   * **`type`** `[string]`:
     * `"jump"`: creates a single jump event. 
@@ -41,9 +46,6 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
   * **`collision_tiles_relative_pos`** `[array]`: property only for `"climb"` type. If necessary, create collision bodies around the stair. Positions are relative.
     * **`x`** `[number]`: x relative position.
     * **`y`** `[number]`: y relative position.
-* **`spritesheet`** `[object]`: the spritesheet paths:
-  * **`image`** `[string]`: the spritesheet image relative path.
-  * **`json`** `[string]`: the spritesheet json relative path.
 * **`stop_animation_on_start`** `[boolean]`: if true, will stop this interactable object animation on init.
 * **`allow_jumping_over_it`** `[boolean]`: if true, a jump event won't be stopped if the jump target location has this interactable object.
 * **`allow_jumping_through_it`** `[boolean]`: if true, a jump event won't be stopped if the location between the jump start and target locations has this interactable object.
