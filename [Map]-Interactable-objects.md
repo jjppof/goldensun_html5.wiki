@@ -18,6 +18,8 @@ These are the properties that can be set when creating an Interactable Object in
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`has_shadow`** `[boolean]`: whether this IO has a shadow or not. Default is `false`.
+* **`action`** `[string]`: initial action key name. Example: `"pound_pillar"`.
+* **`animation`** `[string]`: initial animation key name. Examples `"rock_pound_pillar"`, `"stone_pound_pillar"`, `"ice_pillar"`...
 * **`base_collision_layer`** `[number]`: the collision layer index where the object is.
 * **`intermediate_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that need an intermediate layer will use this property.
 * **`collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that need an upper layer will use this property.
