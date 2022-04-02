@@ -33,7 +33,7 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
 * **`battle_shadow_key`** `[string]`: the shadow key in `assets\images\spritesheets\battle\battle_shadows.json`.
 * **`status_sprite_shift`** `[number]`: the shift from the char battle sprite top that will be applied to the status sprite.
 * **`weapon_sprite_shift`** `[number]`: the shift from the char battle sprite top that will be applied to the weapon sprite.
-* **`djinni`** `[array]`: array of the initial djinni key names.
+* **`djinn`** `[array]`: array of the initial djinni key names.
 * **`items`** `[array]`: array of the initial items.
   * **`key_name`** `[string]`: item key name.
   * **`quantity`** `[number]`: the item quantity.
