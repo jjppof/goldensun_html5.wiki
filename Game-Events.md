@@ -146,6 +146,13 @@ Checks if Alex NPC y position is different from Tile Event labeled by `init_even
 
 ### `"camera_fade"` event:
 
+Fades the camera in and out.
+
+#### Properties
+* **`fade_type`** `[string]`: the type of fade the camera will do. Must be one of the following: `"in"` or `"out"`. Required property.
+* **`duration`** `[number]`: the duration of the fade transition in ms. Optional property. Default value is `500`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when fade is complete. Optional property.
+
 ### `"camera_follow"` event:
 
 ### `"camera_move"` event:
