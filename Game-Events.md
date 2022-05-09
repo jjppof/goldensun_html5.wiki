@@ -249,7 +249,26 @@ Starts or stops a char animation.
 
 ### `"char_exp"` event:
 
+Sets or increments the experience points of a char.
+
+#### Properties
+* **`char_key`** `[string]`: the main char key name. Required property.
+* **`control_type`** `[string]`: whether it's going to increment the current value by a certain amount or will set the given amount absolutely. It must be `"increment"` or `"set_value"` Required property.
+* **`amount`** `[number]`: the number of experience points to be added or set. Required property.
+
 ### `"char_item_manipulation"` event:
+
+Adds, removes, equips an item, or sets it broken or non-broken for a char.
+
+#### Properties
+* **`char_key`** `[string]`: the main char key name to have his/her items manipulated. Required property.
+* **`control_type`** `[string]`: sets what type of item manipulation it's going to be. It must be `"add"`, `"set_equip"`, `"remove"`, or `"set_broken"`. Required property.
+* **`item_key`** `[string]`: will add an item with this item key if `control_type` was set as `"add"`, otherwise will try to find the first item in inventory with this item key. Optional property. This property should not be set with `equip_slot` and `slot_index`.
+* **`slot_index`** `[number]`: will try to select an item in the index given by this property. Optional property. This property should not be set with `equip_slot` and `item_key`.
+* **`equip_slot`** `[string]`: will try to select an item in the equip slot set by this property. It must be one of these values: , `"weapon"`, `"head"`, `"chest"`, `"body"`, `"ring"`, `"boots"`, `"underwear"`, `"class_changer"`. Optional property. This property should not be set with `slot_index` and `item_key`.
+* **`equip`** `[boolean]`: whether it's to equip or not the selected item. Optional property. Only valid if `control_type` was set with `"set_equip"` or `"add"`.
+* **`broken`** `[boolean]`: whether it's to set the selected item as broken or not. Optional property. Only valid if `control_type` was set with `"set_broken"`.
+* **`amount`** `[number]`: the number of items to be added or removed. Optional property. Only valid if `control_type` was set with `"remove"` or `"add"`.
 
 ### `"char_level_change"` event:
 
