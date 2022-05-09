@@ -31,6 +31,15 @@ Adds an item to the party. The item might not be added if all inventories are fu
 
 ### `"audio_play"` event:
 
+Plays a BGM or SFX audio.
+
+#### Properties
+* **`audio_type`** `[string]`: the type of audio you want to play. It must be `"sfx"` or `"bgm"`. Required property.
+* **`audio_key`** `[string]`: the audio key name. Examples: `"madra_bgm"`, `"battle/heal_1"`. Required property.
+* **`volume`** `[number]`: the execution volume. Optional property. Default value is `1`.
+* **`loop`** `[boolean]`: whether the audio will loop when execution is finished. Only works for BGM audio type. Optional property. Default value is `true`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when audio execution finishes. Optional property.
+
 ### `"battle"` event:
 
 ### `"branch"` event:
