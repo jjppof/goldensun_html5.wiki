@@ -16,9 +16,11 @@ The frame files always have to be a number with two digits.
 - Check *Trim sprite names*. (Advanced settings)
 - Check *Prepend folder names*. (Advanced settings)
 - Move the action folder into the Texture Packer.
+- Save your spritesheet.
 
 ## Free texture packer configs
 - Use *JSON (hash)* as *Format*.
 - Check *Remove file ext*.
 - Check *Prepend folder names*.
 - Click on *Add folder* button to select the action folder and load content into Free texture packer.
+- Save your spritesheet.
