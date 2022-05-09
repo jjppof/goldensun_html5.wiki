@@ -42,6 +42,12 @@ Plays a BGM or SFX audio.
 
 ### `"battle"` event:
 
+Starts a battle.
+
+#### Properties
+* **`background_key`** `[string]`: the battle background key name. Required property.
+* **`enemy_party_key`** `[string]`: the enemy party key name. Required property.
+
 ### `"branch"` event:
 
 ### `"camera_fade"` event:
