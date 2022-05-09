@@ -50,6 +50,100 @@ Starts a battle.
 
 ### `"branch"` event:
 
+Checks and compare many kinds of values in the engine. The values to be checked can be literals, storage values, tile event, main char, hero, NPC, and interactable object properties values.
+
+#### Properties
+* **`condition`** `[string]`: the type of comparison that will be done between parties. Required property. Must be one of these:
+  * `"="`: equal
+  * `">="`: equal or greater
+  * `"<="`: equal or less
+  * `">"`: greater
+  * `"<"`: less
+  * `"!="`: different
+* **`left_comparator_value`** `[object]`: the left side of the comparison. Required property.
+  * **`type`** `[string]`: the type of the value: `"value"`, `"storage"`, `"game_info"`. Required property.
+  * **`value`** `[string|boolean|number|object]`: the actual value. Required property. If you set the above `"type"` property as `"value"`, then you can set here a literal value of string, boolean, or number types. Otherwise, set an object with below properties:
+    * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
+    * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
+    * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
+    * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property.
+* **`right_comparator_value`** `[object]`: the right side of the comparison. Required property. For details, check `left_comparator_value` property description.
+* **`events`** `[array]`: a list of Game Events that will be fired if the comparison gets satisfied. Required property.
+* **`else_events`** `[array]`: a list of Game Events that will be fired if the comparison does not get satisfied. Optional property.
+
+#### Examples
+Checks if the storage key `alex_walked` is equal to `false`:
+```json
+{
+    "type": "branch",
+    "condition": "=",
+    "left_comparator_value": {
+        "type": "storage",
+        "value": {
+            "key_name": "alex_walked"
+        }
+    },
+    "right_comparator_value": {
+        "type": "value",
+        "value": false
+    },
+    "events": [{}],
+    "else_events": [{}]
+}
+```
+
+Checks if Isaac's attack is greater than Garet's defense:
+```json
+{
+    "type": "branch",
+    "condition": ">",
+    "left_comparator_value": {
+        "type": "game_info",
+        "value": {
+            "type": "char",
+            "key_name": "isaac",
+            "property": "atk"
+        }
+    },
+    "right_comparator_value": {
+        "type": "game_info",
+        "value": {
+            "type": "char",
+            "key_name": "garet",
+            "property": "def"
+        }
+    },
+    "events": [{}],
+    "else_events": [{}]
+}
+```
+
+Checks if Alex NPC y position is different from Tile Event labeled by `init_event_mars_lighthouse` y position:
+```json
+{
+    "type": "branch",
+    "condition": "!=",
+    "left_comparator_value": {
+        "type": "game_info",
+        "value": {
+            "type": "npc",
+            "label": "alex",
+            "property": "y"
+        }
+    },
+    "right_comparator_value": {
+        "type": "game_info",
+        "value": {
+            "type": "event",
+            "label": "init_event_mars_lighthouse",
+            "property": "y"
+        }
+    },
+    "events": [{}],
+    "else_events": [{}]
+}
+```
+
 ### `"camera_fade"` event:
 
 ### `"camera_follow"` event:
@@ -129,6 +223,8 @@ Starts a battle.
 ### `"set_party_coins"` event:
 
 ### `"set_value"` event:
+
+    * **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if getting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
 
 ### `"storage_change"` event:
 
