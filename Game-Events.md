@@ -227,6 +227,11 @@ Turns psynergy casting aura on or off for an NPC or hero.
 
 ### `"change_collision_layer"` event:
 
+Changes the collision layer of the current map.
+
+#### Properties
+* **`target_collision_layer`** `[number]`: the target collision layer index. Required property.
+
 ### `"char_anim_play"` event:
 
 ### `"char_exp"` event:
