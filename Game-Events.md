@@ -272,7 +272,20 @@ Adds, removes, equips an item, or sets it broken or non-broken for a char.
 
 ### `"char_level_change"` event:
 
+Sets the level of a char to a given value.
+
+#### Properties
+* **`target_char_key`** `[string]`: the main char key name to have his/her level changed. Required property.
+* **`target_level_value`** `[number]`: the level value to be set. Required property.
+
 ### `"char_set_activation"` event:
+
+Activates or deactivates an NPC or hero.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will toggle activation in an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`activate`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
 
 ### `"chest"` event:
 
