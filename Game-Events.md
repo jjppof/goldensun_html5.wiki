@@ -211,6 +211,11 @@ Moves the camera freely by following a sequence of given positions.
 
 ### `"camera_shake"` event:
 
+Turns camera shake on or off.
+
+#### Properties
+* **`enable`** `[boolean]`: if true, it will enable camera shaking, otherwise will disable it. Required property.
+
 ### `"casting_aura"` event:
 
 ### `"change_collision_layer"` event:
