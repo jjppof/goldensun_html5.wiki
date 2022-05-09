@@ -234,6 +234,19 @@ Changes the collision layer of the current map.
 
 ### `"char_anim_play"` event:
 
+Starts or stops a char animation.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will set animation in an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`action`** `[string]`: the animation action key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
+* **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
+* **`frame_rate`** `[number]`: the animation frame rate. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is the animation default frame rate value.
+* **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is `false`.
+* **`stop_animation`** `[boolean]`: if true, the animation will be stopped instead of getting started. Optional property. Default value is `false`.
+* **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
+
 ### `"char_exp"` event:
 
 ### `"char_item_manipulation"` event:
