@@ -166,6 +166,49 @@ Toggles camera following. The camera can follow the hero, NPCs, or Interactable 
 
 ### `"camera_move"` event:
 
+Moves the camera freely by following a sequence of given positions.
+
+#### Properties
+* **`positions`** `[array]`: an array of objects containing the below properties that will designate the positions to be reached. Required property.
+  * **`x`** `[number]`: the x position in px. Optional property. If not passed, will get the current camera x position.
+  * **`y`** `[number]`: the y position in px. Optional property. If not passed, will get the current camera y position.
+  * **`duration`** `[number]`: the transition duration in ms from current position to the position given at this point. Optional property. Default value is `500`.
+  * **`easing`** `[string]`: the type of easing that the transition will follow. Optional property. Default value is `Linear.None` which is a linear transition. Available values for this property:
+    * `"Linear.None"`
+    * `"Quadratic.In"`
+    * `"Quadratic.Out"`
+    * `"Quadratic.InOut"`
+    * `"Cubic.In"`
+    * `"Cubic.Out"`
+    * `"Cubic.InOut"`
+    * `"Quartic.In"`
+    * `"Quartic.Out"`
+    * `"Quartic.InOut"`
+    * `"Quintic.In"`
+    * `"Quintic.Out"`
+    * `"Quintic.InOut"`
+    * `"Sinusoidal.In"`
+    * `"Sinusoidal.Out"`
+    * `"Sinusoidal.InOut"`
+    * `"Exponential.In"`
+    * `"Exponential.Out"`
+    * `"Exponential.InOut"`
+    * `"Circular.In"`
+    * `"Circular.Out"`
+    * `"Circular.InOut"`
+    * `"Elastic.In"`
+    * `"Elastic.Out"`
+    * `"Elastic.InOut"`
+    * `"Back.In"`
+    * `"Back.Out"`
+    * `"Back.InOut"`
+    * `"Bounce.In"`
+    * `"Bounce.Out"`
+    * `"Bounce.InOut"`
+* **`reset_follow`** `[boolean]`: whether the camera will return to follow the previous target that it was following. Optional property. Default value is `false`.
+* **`return_to_target_duration`** `[number]`: sets the duration in ms of return transition to initial target that the camera was following previously. Optional property. Default value is `0`. This property is only valid if `reset_follow` property is set to true.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when all camera movements are done. Optional property.
+
 ### `"camera_shake"` event:
 
 ### `"casting_aura"` event:
