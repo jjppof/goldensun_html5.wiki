@@ -224,7 +224,7 @@ Checks if Alex NPC y position is different from Tile Event labeled by `init_even
 
 ### `"set_value"` event:
 
-    * **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if getting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
+* **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if getting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
 
 ### `"storage_change"` event:
 
