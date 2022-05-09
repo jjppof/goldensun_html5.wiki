@@ -1,3 +1,5 @@
+## Description
+
 Game Event is a type of event that controls the flow of the game. This class of events can interact and manipulate storage values, chars, interactable objects, start dialogs, get djinn and summons, control audio, set chests, create particles, generic sprites, and many more features. Game Events can be fired from Tile Events, NPC or Interactable Objects interaction, map changes, or other game events.
 
 Example of a `"emoticon"` event followed by a `"dialog"` event:
@@ -16,3 +18,105 @@ Example of a `"emoticon"` event followed by a `"dialog"` event:
 ```
 
 A Game Event always has to have the `"type"` property set to specify which type of event the engine is dealing with. Also, optionally, you can set the `"key_name"` property to give the event you're creating a unique name, so you can identify this event by this key name.
+
+## Event types
+
+### `"add_item_to_party"` event:
+
+### `"audio_play"` event:
+
+### `"battle"` event:
+
+### `"branch"` event:
+
+### `"camera_fade"` event:
+
+### `"camera_follow"` event:
+
+### `"camera_move"` event:
+
+### `"camera_shake"` event:
+
+### `"casting_aura"` event:
+
+### `"change_collision_layer"` event:
+
+### `"char_anim_play"` event:
+
+### `"char_exp"` event:
+
+### `"char_item_manipulation"` event:
+
+### `"char_level_change"` event:
+
+### `"char_set_activation"` event:
+
+### `"chest"` event:
+
+### `"colorize_char"` event:
+
+### `"control_bgm"` event:
+
+### `"create_storage_var"` event:
+
+### `"custom_collision_body"` event:
+
+### `"destroyer"` event:
+
+### `"dialog"` event:
+
+### `"djinn_get"` event:
+
+### `"djinn_set_status"` event:
+
+### `"emoticon"` event:
+
+### `"face_direction"` event:
+
+### `"generic_sprite"` event:
+
+### `"grant_ability"` event:
+
+### `"io_anim_play"` event:
+
+### `"item_checks"` event:
+
+### `"jump"` event:
+
+### `"look"` event:
+
+### `"map_blend_mode"` event:
+
+### `"map_opacity"` event:
+
+### `"move"` event:
+
+### `"outline_char"` event:
+
+### `"particles"` event:
+
+### `"party_join"` event:
+
+### `"permanent_status"` event:
+
+### `"psynergy_stone"` event:
+
+### `"set_char_collision"` event:
+
+### `"set_io_collision"` event:
+
+### `"set_party_coins"` event:
+
+### `"set_value"` event:
+
+### `"storage_change"` event:
+
+### `"summon"` event:
+
+### `"tile_event_manage"` event:
+
+### `"timer"` event:
+
+### `"tint_char"` event:
+
+### `"tint_map"` event:
