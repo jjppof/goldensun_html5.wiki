@@ -23,6 +23,12 @@ A Game Event always has to have the `"type"` property set to specify which type 
 
 ### `"add_item_to_party"` event:
 
+Adds an item to the party. The item might not be added if all inventories are full.
+
+#### Properties
+* **`item_key`** `[string]`: the item key name. Required property.
+* **`quantity`** `[number]`: the quantity to be added. Optional property. Default value is `1`.
+
 ### `"audio_play"` event:
 
 ### `"battle"` event:
