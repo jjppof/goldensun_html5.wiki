@@ -218,6 +218,13 @@ Turns camera shake on or off.
 
 ### `"casting_aura"` event:
 
+Turns psynergy casting aura on or off for an NPC or hero.
+
+#### Properties
+* **`enable`** `[boolean]`: if true, it will enable the casting aura, otherwise will disable it. Required property.
+* **`is_npc`** `[boolean]`: if true, it will toggle the casting aura in an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+
 ### `"change_collision_layer"` event:
 
 ### `"char_anim_play"` event:
