@@ -155,6 +155,15 @@ Fades the camera in and out.
 
 ### `"camera_follow"` event:
 
+Toggles camera following. The camera can follow the hero, NPCs, or Interactable Objects.
+
+#### Properties
+* **`follow`** `[boolean]`: whether it's going to turn on or off the camera following. Optional property. Default value is `true`. If this property is set to `false`, no other property needs to be set.
+* **`is_hero`** `[boolean]`: whether the camera will be following the hero or not. Optional property. Default value is `true`. If this property is set to `true`, `npc_label` and `io_label` properties can't be set.
+* **`npc_label`** `[string]`: the unique NPC key name. Optional property. Don't set this property if `is_hero` property is set to true. If this property is set, `io_label` property can't be set.
+* **`io_label`** `[string]`: the unique Interactable Object key name. Optional property. Don't set this property if `is_hero` property is set to true. If this property is set, `npc_label` property can't be set.
+* **`transition_duration`** `[number]`: the transition duration in ms that the camera will take to translate from current position to the target when start following. Optional property. Default value is `0`.
+
 ### `"camera_move"` event:
 
 ### `"camera_shake"` event:
