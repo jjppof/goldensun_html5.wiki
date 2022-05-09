@@ -66,7 +66,7 @@ Checks and compare many kinds of values in the engine. The values to be checked 
     * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
     * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
     * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
-    * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property.
+    * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
 * **`right_comparator_value`** `[object]`: the right side of the comparison. Required property. For details, check `left_comparator_value` property description.
 * **`events`** `[array]`: a list of Game Events that will be fired if the comparison gets satisfied. Required property.
 * **`else_events`** `[array]`: a list of Game Events that will be fired if the comparison does not get satisfied. Optional property.
@@ -237,3 +237,15 @@ Checks if Alex NPC y position is different from Tile Event labeled by `init_even
 ### `"tint_char"` event:
 
 ### `"tint_map"` event:
+
+## Accessible properties
+
+### Hero
+
+### NPC
+
+### Interactable Object
+
+### Tile Event
+
+### Main Char
