@@ -385,6 +385,23 @@ Adds or remove a storage value. Good for creating auxiliary variables.
 
 ### `"custom_collision_body"` event:
 
+Creates a custom collision body on the map. It can be a box, circle, or polygon. The collision body will be destroyed if the map gets changed.
+
+#### Properties
+* **`label`** `[string]`: the collision body unique key name. Required property.
+* **`create`** `[boolean]`: if true, will create a body, otherwise it will destroy a body. Required property.
+* **`x`** `[number]`: the x position of the body in px. Optional property. Only valid if `create` property was set with `true`.
+* **`y`** `[number]`: the y position of the body in px. Optional property. Only valid if `create` property was set with `true`.
+* **`body_type`** `[string]`: the type of the body to be created. It  must be one of the following: `"box"`, `"circle"`, or `"polygon"`. Optional property. Only valid if `create` property was set with `true`.
+* **`properties`** `[object]`: the body properties. Optional property. Only valid if `create` property was set with `true`.
+  * **`collision_layer`** `[number]`: the target collision layer for the body to be. Optional property. Default value is current map collision layer.
+  * **`width`** `[number]`: the body width in px. Only valid if `body_type` property was set with `"box"`. Optional property.
+  * **`height`** `[number]`: the body height in px. Only valid if `body_type` property was set with `"box"`. Optional property.
+  * **`radius`** `[number]`: the body radius in px. Only valid if `body_type` property was set with `"circle"`. Optional property.
+  * **`points`** `[array]`: list of position points in px to mount the polygon of the body. Points values are relative to `x` and `y` properties. Only valid if `body_type` property was set with `"polygon"`. Optional property. Example `[[0,0],[49,15],[21,32]]` set in `x = 458` and `y = 492` position:
+
+[[assets/game_events/custom_body.png]]
+
 ### `"destroyer"` event:
 
 ### `"dialog"` event:
