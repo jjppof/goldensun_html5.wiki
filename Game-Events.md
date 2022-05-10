@@ -368,7 +368,20 @@ Colorizes the char in a given color. It can also mix with grayscale levels in or
 
 ### `"control_bgm"` event:
 
+Resumes, pauses, stops or sets BGM volume.
+
+#### Properties
+* **`control_type`** `[string]`: sets what you want to do with BGM. It must be `"resume"`, `"pause"`, `"stop"`, or `"set_volume"`. Required property.
+* **`volume`** `[number]`: the volume to be set. Optional property. Only valid if `control_type` was set with `"set_volume"`.
+
 ### `"create_storage_var"` event:
+
+Adds or remove a storage value. Good for creating auxiliary variables.
+
+#### Properties
+* **`add`** `[boolean]`: if true, will create a new storage var, otherwise, it will remove. Optional property. Default is `true`.
+* **`var_name`** `[string]`: the storage var unique key name. Required property.
+* **`initial_value`** `[string|number|boolean|object]`: the storage var initial value. Optional property. Only valid if `add` property was set with `true`. You can set here a literal value of string, boolean, or number types. Otherwise, in the case of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
 
 ### `"custom_collision_body"` event:
 
