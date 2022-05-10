@@ -354,6 +354,16 @@ Madra standard chest:
 
 ### `"colorize_char"` event:
 
+Colorizes the char in a given color. It can also mix with grayscale levels in order to create a saturation effect.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will colorize an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`color_key`** `[string]`: determines which color will be applied to the char. The value varies between 0 and 1 which represents the below color range. Optional property.
+[[assets/game_events/color_range.png]]
+* **`intensity`** `[string]`: the intensity of the colorization. The value varies between 0 and 1. Optional property.
+* **`gray`** `[string]`: controls the saturation of the char. The value varies between 0 and 1. Optional property.
+
 ### `"control_bgm"` event:
 
 ### `"create_storage_var"` event:
