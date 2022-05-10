@@ -398,7 +398,7 @@ Creates a custom collision body on the map. It can be a box, circle, or polygon.
   * **`width`** `[number]`: the body width in px. Only valid if `body_type` property was set with `"box"`. Optional property.
   * **`height`** `[number]`: the body height in px. Only valid if `body_type` property was set with `"box"`. Optional property.
   * **`radius`** `[number]`: the body radius in px. Only valid if `body_type` property was set with `"circle"`. Optional property.
-  * **`points`** `[array]`: list of position points in px to mount the polygon of the body. Points values are relative to `x` and `y` properties. Only valid if `body_type` property was set with `"polygon"`. Optional property. Example `[[0,0],[49,15],[21,32]]` set in `x = 458` and `y = 492` position:
+  * **`points`** `[array]`: list of position points in px to mount the polygon of the body (`[[x1, y1], [x2, y2], ... , [xn, yn]]`). Points values are relative to `x` and `y` properties. Only valid if `body_type` property was set with `"polygon"`. Optional property. Example `[[0,0],[49,15],[21,32]]` set in `x = 458` and `y = 492` position:
 
 [[assets/game_events/custom_body.png]]
 
