@@ -404,6 +404,11 @@ Creates a custom collision body on the map. It can be a box, circle, or polygon.
 
 ### `"destroyer"` event:
 
+Destroys a game event. The target event must be labeled.
+
+#### Properties
+* **`target_event_key`** `[string]`: the Game Event unique key name. Required property.
+
 ### `"dialog"` event:
 
 ### `"djinn_get"` event:
