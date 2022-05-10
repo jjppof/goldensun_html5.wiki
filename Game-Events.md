@@ -289,6 +289,69 @@ Activates or deactivates an NPC or hero.
 
 ### `"chest"` event:
 
+This event type manages item-get through standard chests or boxes, pots, etc. It executes the item-get animation and shows the appropriate dialog boxes.
+
+#### Properties
+* **`item_key_name`** `[string]`: the item key name to be granted. Required property.
+* **`quantity`** `[number]`: the number of items that will be granted. Optional property. Default value is `1`.
+* **`custom_init_text`** `[string]`: the initial dialog text that will be shown when interacting with the chest. Optional property. Default value is for standard chests.
+* **`no_chest`** `[boolean]`: if false, the engine will assume that the NPC that originated this event is a standard chest. Optional property. Default value is `false`.
+* **`hide_on_finish`** `[boolean]`: if true, the NPC that originated this event will be hidden. Optional property. Default value is `false`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the entire process is done. Optional property.
+
+#### Examples
+
+Madra standard chest:
+```json
+{
+  "key_name": "chest",
+  "storage_keys": {
+    "animation": "adepts_clothes_chest"
+  },
+  "x": 14,
+  "y": 3,
+  "npc_type": "normal",
+  "movement_type": "idle",
+  "base_collision_layer": 2,
+  "events": [{
+    "type": "branch",
+    "condition": "=",
+    "left_comparator_value": {
+      "type": "storage",
+      "value": {
+        "key_name": "adepts_clothes_chest"
+      }
+    },
+    "right_comparator_value": {
+      "type": "value",
+      "value": "closed"
+    },
+    "events": [{
+      "type": "chest",
+      "item": "adepts_clothes",
+      "finish_events": [{
+        "type": "set_value",
+        "event_value": {
+          "type": "storage",
+          "value": {
+            "key_name": "adepts_clothes_chest",
+            "value": "empty"
+          }
+        }
+      }]
+    }],
+    "else_events": [{
+      "type": "dialog",
+      "dialog_info": {
+        "text": "${HERO} checked the chest...${BREAK}but the chest was empty."
+      }
+    }]
+  }]
+}
+```
+
+[[assets/game_events/chest.gif]]
+
 ### `"colorize_char"` event:
 
 ### `"control_bgm"` event:
