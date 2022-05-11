@@ -163,6 +163,7 @@ Toggles camera following. The camera can follow the hero, NPCs, or Interactable 
 * **`npc_label`** `[string]`: the unique NPC key name. Optional property. Don't set this property if `is_hero` property is set to true. If this property is set, `io_label` property can't be set.
 * **`io_label`** `[string]`: the unique Interactable Object key name. Optional property. Don't set this property if `is_hero` property is set to true. If this property is set, `npc_label` property can't be set.
 * **`transition_duration`** `[number]`: the transition duration in ms that the camera will take to translate from current position to the target when start following. Optional property. Default value is `0`.
+* **`transition_end_events`** `[array]`: a list of Game Events that will be fired after the camera transitions end on follow start. Optional property.
 
 ### `"camera_move"` event:
 
@@ -523,6 +524,16 @@ Shows an emoticon above the char.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired after the emoticon hides. Optional property.
 
 ### `"face_direction"` event:
+
+Sets a direction for a char to face.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`direction`** `[string]`: the direction to be facing. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, or `"down_right"`. Required property.
+* **`time_between_frames`** `[number]`: the duration in ms between frames till the char reaches the target direction. Optional property. Default is `40`.
+* **`wait_after`** `[number]`: waits for a duration in ms after facing the direction is done. Optional property. Default is no wait time.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired after facing a direction is finished. Optional property.
 
 ### `"generic_sprite"` event:
 
