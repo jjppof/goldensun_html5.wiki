@@ -507,6 +507,21 @@ Set the status of a djinni.
 
 ### `"emoticon"` event:
 
+Shows an emoticon above the char.
+
+#### Properties
+* **`emoticon`** `[string]`: the unique key name of the emoticon to be shown. Required property.
+* **`duration`** `[number]`: for how long the emoticon will be shown in ms. Optional property. Default value is `800`.
+* **`sound_effect`** `[string]`: an SFX key name to be played on emoticon show. Optional property.
+* **`is_npc`** `[boolean]`: if true, it will show an emoticon over an NPC. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`location`** `[object]`: a custom location of the emoticon to be shown. Optional property.
+  * **`x`** `[number]`: the x position in px. Optional property. If not set, it will use the default location (middle of the char).
+  * **`y`** `[number]`: the y position in px. Optional property. If not set, it will use the default location (above the char).
+* **`face_hero`** `[boolean]`: if true and target char is not the hero, it will force the target char to face the hero. Optional property. Default is `false`.
+* **`reset_direction`** `[boolean]`: if true and target char is not the hero, it will return that target char direction to the previous one before this event. Optional property. Default is `true`. Only valid if `face_hero` was set to `true`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired after the emoticon hides. Optional property.
+
 ### `"face_direction"` event:
 
 ### `"generic_sprite"` event:
