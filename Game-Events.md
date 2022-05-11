@@ -499,6 +499,12 @@ This type of event manages the process of getting a djinni. It can be with anima
 
 ### `"djinn_set_status"` event:
 
+Set the status of a djinni.
+
+#### Properties
+* **`djinn_key`** `[string]`: the unique key name of the djinni that will have its status changed. Required property.
+* **`status_key`** `[string]`: the status to be set. Must be one of the following: `"set"`, `"standby"`, or `"recovery"`. Required property.
+
 ### `"emoticon"` event:
 
 ### `"face_direction"` event:
