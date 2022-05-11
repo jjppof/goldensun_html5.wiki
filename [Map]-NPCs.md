@@ -39,8 +39,8 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`step_max_variation`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max step size variation, this will be added to `"base_step"`.
 * **`action`** `[string]`: initial action key name. Examples: `"idle"`, `"walk"`, `"dash"`...
 * **`animation`** `[string]`: initial animation key name. Examples `"right"`, `"up"`, `"down"`...
-* **`message`** `[string]`: the dialog message that this NPC will begin when interacting with it.
-* **`thought_message`** `[string]`: the thought message that this NPC will display when interacting with it when using Mind Read psynergy.
+* **`message`** `[string]`: the dialog message that this NPC will begin when interacting with it. This text can be enhanced with [placeholders](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#dialog-text-placeholders)
+* **`thought_message`** `[string]`: the thought message that this NPC will display when interacting with it when using Mind Read psynergy. This text can be enhanced with [placeholders](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#dialog-text-placeholders)
 * **`shop_key`** `[string]`: the key of the shop that this NPC owns.
 * **`inn_key`** `[string]`: the key of the inn that this NPC owns.
 * **`healer_key`** `[string]`: the key of the healer establishment that this NPC owns.
