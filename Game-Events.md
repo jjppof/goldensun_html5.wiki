@@ -485,6 +485,18 @@ The text can be enhanced with some placeholders:
 
 ### `"djinn_get"` event:
 
+This type of event manages the process of getting a djinni. It can be with animation, with battle, or simply add to the party.
+
+#### Properties
+* **`add_djinn`** `[boolean]`: if true, it will get a djinni, otherwise it will remove it. Optional property. Default value is `true`. When removing a djinni, `no_animation` must be set to `true`, because there's no animation for djinn removal.
+* **`djinn_key`** `[string]`: the unique key name of the djinni that will be gotten or removed. Required property.
+* **`no_animation`** `[boolean]`: if true, the djinni will be added or removed without animation. Optional property. Default value is `false`. This property need to be set to `true` in the case of removing a djinni.
+* **`has_fight`** `[boolean]`: if true, it will start a fight against the djinni before getting it. Optional property. Default value is `false`. Only valid if `add_djinn` is set to `true` and `no_animation` is set to `false`.
+* **`enemy_party_key`** `[string]`: if it's starting a fight against the djinni, defines it enemy party key name. Optional property. Only valid if `add_djinn` is set to `true`, `no_animation` is set to `false` and `has_fight` is set to `true`.
+* **`custom_battle_bg`** `[string]`: if it's starting a fight against the djinni, defines a custom battle background key name. Optional property. Default value is the battle background of the current map. Only valid if `add_djinn` is set to `true`, `no_animation` is set to `false` and `has_fight` is set to `true`.
+* **`on_battle_defeat_events`** `[array]`: a list of Game Events that will be fired when you lose the battle against the djinni. Optional property. Only valid if `add_djinn` is set to `true`, `no_animation` is set to `false` and `has_fight` is set to `true`. Events set in `finish_events` property won't be called if you lose a battle against the djinni.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired after you get the djinni. Optional property. Only valid if `add_djinn` is set to `true` and `no_animation` is set to `false`. If fighting against the djinni and you lose this battle, events set in this property won't be called if you lose a battle against the djinni.
+
 ### `"djinn_set_status"` event:
 
 ### `"emoticon"` event:
