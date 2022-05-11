@@ -411,6 +411,78 @@ Destroys a game event. The target event must be labeled.
 
 ### `"dialog"` event:
 
+Creates a sequence of dialogs. Yes/No confirmation can also be set.
+
+#### Properties
+* **`dialog_info`** `[object|array]`: the dialog text and its properties. It can be an object specified below or an array of objects of the same type. If it's an array, the dialogs will be shown in the sequence of this array. Required property.
+  * **`text`** `[string]`: the dialog text. See [placeholders](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#dialog-text-placeholders) below in order to add custom features to the text. Required property.
+  * **`avatar`** `[string]`: the avatar key name that will make an avatar to be displayed. Set empty string if you want no avatar to be shown. If not set, it will look for the NPC set in `reference_npc` property and get its avatar, if `reference_npc` property is also not set, it will look for the NPC that started this event. If none of these options were satisfied, no avatar is shown. Optional property.
+  * **`voice_key`** `[string]`: the voice key name that will make the corresponding voice SFX to be player. Set empty string if you want no voice to be played. If not set, it will look for the NPC set in `reference_npc` property and get its voice key, if `reference_npc` property is also not set, it will look for the NPC that started this event. If none of these options were satisfied, no voice is played. Optional property.
+  * **`consider_hero_direction`** `[boolean]`: if true, it will consider the hero direction to position the dialog window. Optional property. Default is `false`. Not valid if `custom_pos` property is set.
+  * **`reference_npc`** `[string]`: a reference NPC unique key name to have its avatar and voice key info retrieved. Optional property.
+  * **`custom_pos`** `[object]`: a custom position for the dialog window. Optional property.
+    * **`x`** `[number]`: the x position in px relative to camera position. Optional property. Default is the automatic calculated position.
+    * **`y`** `[number]`: the y position in px relative to camera position. Optional property. Default is the automatic calculated position.
+  * **`custom_avatar_pos`** `[object]`: a custom position for the avatar box. Optional property.
+    * **`x`** `[number]`: the x position in px relative to camera position. Optional property. Default is the automatic calculated position.
+    * **`y`** `[number]`: the y position in px relative to camera position. Optional property. Default is the automatic calculated position.
+* **`npc_hero_reciprocal_look`** `[boolean]`: if true, the hero and the NPC that originated this event will look each other on dialog start. Optional property. Default value is `false`.
+* **`reset_reciprocal_look`** `[boolean]`: if true, after the dialog, the hero and the NPC will face the direction that they're looking at before the dialog start. Optional property. Only valid if `npc_hero_reciprocal_look` was set to `true`. Default value is `true`.
+* **`end_with_yes_no`** `[boolean]`: if true, at the end of all dialogs set by this event, an Yes/No confirmation will be shown. Optional property. Default value is `false`.
+* **`yes_no_events`** `[object]`: object containing the list of Game Events in case of Yes and/or in the case of No. Optional property. Only valid if `end_with_yes_no` was set with `true`.
+  * **`yes`** `[array]`: a list of Game Events that will be fired when Yes is selected. Optional property.
+  * **`no`** `[array]`: a list of Game Events that will be fired when No is selected. Optional property.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the all dialogs finished. Optional property. Only valid if `end_with_yes_no` wasn't set or set to `false`.
+
+#### Examples
+
+Example from the DEMO. Dialog section originated from Alex when you have Piers in the party:
+
+```json
+{
+  "type": "dialog",
+  "end_with_yes_no": true,
+  "dialog_info": [{
+    "text": "It seems you're making new friends...${BREAK}You have been busy, haven't you?",
+    "consider_hero_direction": true
+  }],
+  "yes_no_events": {
+    "yes": [{
+      "type": "dialog",
+      "dialog_info": [{
+        "text": "Maybe now you can ask your friend to teach you Warp."
+      }, {
+        "avatar": "piers",
+        "voice_key": "adult_male_1",
+        "text": "What Psynergy is this?"
+      }, {
+        "text": "..."
+      }]
+    }],
+    "no": [{
+      "type": "dialog",
+      "dialog_info": [{
+        "avatar": "piers",
+        "voice_key": "adult_male_1",
+        "text": "Is he a Water Adept?"
+      }, {
+        "text": "What a coincidence, no?${BREAK}Maybe now you can ask your friend to teach you Warp."
+      }]
+    }]
+  }
+}
+```
+
+#### Dialog text placeholders
+
+The text can be enhanced with some placeholders:
+* `${HERO}`: add this to have it replaced by the hero name. Ex.: `"${HERO} found an item!"` ► `"Isaac found an item!"`.
+* `${BREAK}`: add this to start the text that follows in a new window.
+* `${BREAK_LINE}`: add this to start the text that follows in a new line, but same window.
+* `${PAUSE:[duration value]}` add this to pause/delay the dialog by a given value in ms. Ex.: `"Well... ${PAUSE:1000}that should be ok."`, will pause the dialog for one second just after `"Well..."`.
+* `${STORAGE:[storage key]}` add this to have it replaced by a storage value specified by the given storage key. Ex.: `"You found ${STORAGE:items_found_number} items!"` ► `"You found 7 items!"`, if `items_found_number` storage has a value of `7`.
+* `${COLOR:[hex value]} some text ${COLOR:/}` add this to color the text between the tokens with the given color. Ex.: `"That's ${COLOR:FF0000}hard${COLOR:/}!"`, this will output `"That's hard!"` with `"hard"` colored in red (FF0000).
+
 ### `"djinn_get"` event:
 
 ### `"djinn_set_status"` event:
