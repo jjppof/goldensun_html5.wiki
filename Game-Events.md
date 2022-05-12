@@ -562,6 +562,12 @@ Creates a generic sprite in the map. It has no collision body. The sprite can be
 
 ### `"grant_ability"` event:
 
+Grants an ability to a char.
+
+#### Properties
+* **`char_key`** `[string]`: the key name of the char that will receive the ability. Required property.
+* **`ability`** `[string]`: the ability key name. Required property.
+
 ### `"io_anim_play"` event:
 
 ### `"item_checks"` event:
