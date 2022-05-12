@@ -537,6 +537,29 @@ Sets a direction for a char to face.
 
 ### `"generic_sprite"` event:
 
+Creates a generic sprite in the map. It has no collision body. The sprite can be animated. The sprite must be registered in `misc_animations_db.json` file. The sprite is destroyed on map change.
+
+#### Properties
+* **`control_type`** `[string]`: whether you want to add, update, or remove a generic sprite It must be one of the following: `"add"`, `"update"`, or `"remove"`. Required property.
+* **`generic_sprite_key_name`** `[string]`: the generic sprite unique key name. Required property.
+* **`misc_sprite_key`** `[string]`: the misc sprite key name. The one that was registered in misc sprites database. Optional property. It's not required when `control_type` property was set as `"update"` or `"remove"`.
+* **`action`** `[string]`: sets the action key that you want this sprite to assume. Optional property. If not passed, will get the first one that the engine finds. Not valid if `control_type` was set with `"remove"`.
+* **`x`** `[number]`: the x position in px of the sprite. Optional property. Not valid if `control_type` was set with `"remove"`.
+* **`y`** `[number]`: the y position in px of the sprite. Optional property. Not valid if `control_type` was set with `"remove"`.
+* **`group`** `[string]`: the group where the sprite will be inserted, it's relative to NPCs: whether it's below, same layer as, or above them. Must be one of the following: `"lower"`, `"middle"`, or `"over"`. Optional property. Not valid if `control_type` was set with `"remove"`.
+* **`frame`** `[string]`: sets a specific frame according to the frame name given in this property. Optional property. Not valid if `control_type` was set with `"remove"`.
+* **`alpha`** `[number]`: the alpha channel of the sprite. Range: [0, 1]. Optional property. Default value is `1`. Not valid if `control_type` was set with `"remove"`.
+* **`anchor_x`** `[number]`: the x anchor value of the sprite. Range: [0, 1]. Optional property. Default value is `0`. Not valid if `control_type` was set with `"remove"`.
+* **`anchor_y`** `[number]`: the y anchor value of the sprite. Range: [0, 1]. Optional property. Default value is `0`. Not valid if `control_type` was set with `"remove"`.
+* **`scale_x`** `[number]`: the x scale value of the sprite. Range: [0, 1]. Optional property. Default value is `1`. Not valid if `control_type` was set with `"remove"`.
+* **`scale_y`** `[number]`: the y scale value of the sprite. Range: [0, 1]. Optional property. Default value is `1`. Not valid if `control_type` was set with `"remove"`.
+* **`rotation`** `[number]`: the rotation in rad of the sprite. Optional property. Default value is `0`. Not valid if `control_type` was set with `"remove"`.
+* **`collision_layer`** `[number]`: the collision layer that the sprite will be. Important when sorting sprites. Optional property. Default value is the current map collision layer. Not valid if `control_type` was set with `"remove"`.
+* **`play`** `[boolean]`: plays an animation for this sprite. Optional property. Default value is `false`. Not valid if `control_type` was set with `"remove"`.
+* **`animation`** `[string]`: the animation key to be played. Optional property. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
+* **`frame_rate`** `[number]`: the animation frame rate. Optional property. If not set, uses the default frame rate of the animation. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
+* **`loop`** `[boolean]`: whether the animation will loop. Optional property. If not set, will use the default value of the animation. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
+
 ### `"grant_ability"` event:
 
 ### `"io_anim_play"` event:
