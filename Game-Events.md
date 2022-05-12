@@ -592,6 +592,8 @@ Do some checks related to items. Check if char has item, if item is broken, if i
 * **`item_key`** `[string]`: will try to find the first item in inventory with this item key. Optional property. This property should not be set with `slot_index`.
 * **`slot_index`** `[number]`: will try to select an item in the index given by this property. Optional property. This property should not be set with `item_key`.
 * **`quantity`** `[number]`: the number of items to be checked. Optional property. Default value is `1`. Only valid if `control_type` property was set with `"quantity_check"`;
+* **`check_ok_events`** `[array]`: a list of Game Events that will be fired if the check succeeds. Optional property.
+* **`check_fail_events`** `[array]`: a list of Game Events that will be fired if the check fails. Optional property.
 
 ### `"jump"` event:
 
