@@ -243,7 +243,7 @@ Starts or stops a char animation.
 * **`action`** `[string]`: the animation action key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
 * **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
 * **`frame_rate`** `[number]`: the animation frame rate. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is the animation default frame rate value.
-* **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is `false`.
+* **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. If not set, will use animation default value.
 * **`stop_animation`** `[boolean]`: if true, the animation will be stopped instead of getting started. Optional property. Default value is `false`.
 * **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
@@ -569,6 +569,18 @@ Grants an ability to a char.
 * **`ability`** `[string]`: the ability key name. Required property.
 
 ### `"io_anim_play"` event:
+
+Starts or stops an Interactable Object animation.
+
+#### Properties
+* **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
+* **`action`** `[string]`: the animation action key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
+* **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
+* **`frame_rate`** `[number]`: the animation frame rate. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is the animation default frame rate value.
+* **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. If not set, will use animation default value.
+* **`stop_animation`** `[boolean]`: if true, the animation will be stopped instead of getting started. Optional property. Default value is `false`.
+* **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
 
 ### `"item_checks"` event:
 
