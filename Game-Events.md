@@ -584,6 +584,15 @@ Starts or stops an Interactable Object animation.
 
 ### `"item_checks"` event:
 
+Do some checks related to items. Check if char has item, if item is broken, if it's equipped, or if char has a specific quantity of an item.
+
+#### Properties
+* **`control_type`** `[string]`: the type of check to be done. Must be one of the following: `"has_item"`, `"is_broken"`, `"equipped"`, or `"quantity_check"`. Required property.
+* **`char_key`** `[string]`: the key name of the char to have his/her items analyzed. Required property.
+* **`item_key`** `[string]`: will try to find the first item in inventory with this item key. Optional property. This property should not be set with `slot_index`.
+* **`slot_index`** `[number]`: will try to select an item in the index given by this property. Optional property. This property should not be set with `item_key`.
+* **`quantity`** `[number]`: the number of items to be checked. Optional property. Default value is `1`. Only valid if `control_type` property was set with `"quantity_check"`;
+
 ### `"jump"` event:
 
 ### `"look"` event:
