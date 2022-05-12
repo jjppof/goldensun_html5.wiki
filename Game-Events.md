@@ -224,7 +224,7 @@ Turns psynergy casting aura on or off for an NPC or hero.
 #### Properties
 * **`enable`** `[boolean]`: if true, it will enable the casting aura, otherwise will disable it. Required property.
 * **`is_npc`** `[boolean]`: if true, it will toggle the casting aura in an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 
 ### `"change_collision_layer"` event:
 
@@ -239,7 +239,7 @@ Starts or stops a char animation.
 
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will set animation in an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`action`** `[string]`: the animation action key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
 * **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
 * **`frame_rate`** `[number]`: the animation frame rate. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is the animation default frame rate value.
@@ -285,7 +285,7 @@ Activates or deactivates an NPC or hero.
 
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will toggle activation in an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`activate`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
 
 ### `"chest"` event:
@@ -359,7 +359,7 @@ Colorizes the char in a given color. It can also mix with grayscale levels in or
 
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will colorize an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`color_key`** `[string]`: determines which color will be applied to the char. The value varies between 0 and 1 which represents the below color range. Optional property.
 
 [[assets/game_events/color_range.png]]
@@ -515,7 +515,7 @@ Shows an emoticon above the char.
 * **`duration`** `[number]`: for how long the emoticon will be shown in ms. Optional property. Default value is `800`.
 * **`sound_effect`** `[string]`: an SFX key name to be played on emoticon show. Optional property.
 * **`is_npc`** `[boolean]`: if true, it will show an emoticon over an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`location`** `[object]`: a custom location of the emoticon to be shown. Optional property.
   * **`x`** `[number]`: the x position in px. Optional property. If not set, it will use the default location (middle of the char).
   * **`y`** `[number]`: the y position in px. Optional property. If not set, it will use the default location (above the char).
@@ -529,7 +529,7 @@ Sets a direction for a char to face.
 
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`direction`** `[string]`: the direction to be facing. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, or `"down_right"`. Required property.
 * **`time_between_frames`** `[number]`: the duration in ms between frames till the char reaches the target direction. Optional property. Default is `40`.
 * **`wait_after`** `[number]`: waits for a duration in ms after facing the direction is done. Optional property. Default is no wait time.
@@ -601,7 +601,18 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
 
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `in_npc` is set to false.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`jump_height`** `[number]`: the jump height in px. Optional property. Default value is `12`.
+* **`duration`** `[number]`: the jump duration in ms. Optional property. Default value is `65`.
+* **`jump_direction`** `[number]`: the direction that the char will be while jumping. Optional property. If not set, it will jump facing the current direction.
+* **`sfx_key`** `[number]`: the SFX sound that will be played while jumping. Optional property. If not set, it will play the default jump sound.
+* **`wait_after`** `[number]`: waits for a duration in ms after jumping. Optional property. Default is no wait time.
+* **`dest`** `[object]`: some properties to define the jump position destination. Optional property. If not set, it will jump in the same place the char is in.
+  * **`x`** `[number]`: the x position destination in px. This position has preference over tile position. Optional property. Default value is the char current position.
+  * **`y`** `[number]`: the y position destination in px. This position has preference over tile position. Optional property. Default value is the char current position.
+  * **`tile_x`** `[number]`: the x tile position destination. If position in px is defined, this one won't be used. Optional property. Default value is the char current position.
+  * **`tile_y`** `[number]`: the y tile position destination. If position in px is defined, this one won't be used. Optional property. Default value is the char current position.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the jump is finished. Optional property.
 
 ### `"look"` event:
 
