@@ -604,7 +604,7 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`jump_height`** `[number]`: the jump height in px. Optional property. Default value is `12`.
 * **`duration`** `[number]`: the jump duration in ms. Optional property. Default value is `65`.
-* **`jump_direction`** `[number]`: the direction that the char will be while jumping. Optional property. If not set, it will jump facing the current direction.
+* **`jump_direction`** `[number]`: the direction that the char will be while jumping. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, or `"down_right"`. Optional property. If not set, it will jump facing the current direction.
 * **`sfx_key`** `[number]`: the SFX sound that will be played while jumping. Optional property. If not set, it will play the default jump sound.
 * **`wait_after`** `[number]`: waits for a duration in ms after jumping. Optional property. Default is no wait time.
 * **`dest`** `[object]`: some properties to define the jump position destination. Optional property. If not set, it will jump in the same place the char is in.
