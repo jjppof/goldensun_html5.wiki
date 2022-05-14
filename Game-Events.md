@@ -616,6 +616,15 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
 
 ### `"look"` event:
 
+Forces a char to keep looking at another char wherever it moves.
+
+#### Properties
+* **`look`** `[boolean]`: if true, it will enable char look, otherwise, it will disable it. Required property.
+* **`looker_is_npc`** `[boolean]`: if true, it will select an NPC as looker, otherwise, the hero. Required property. 
+* **`looker_npc_label`** `[string]`: the looker NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false. 
+* **`target_is_npc`** `[boolean]`: if true, it will select an NPC as target, otherwise, the hero. Optional property. Only valid if `look` property was set to true.
+* **`target_npc_label`** `[string]`: the target NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false. Only valid if `look` property was set to true.
+
 ### `"map_blend_mode"` event:
 
 ### `"map_opacity"` event:
