@@ -627,7 +627,21 @@ Forces a char to keep looking at another char wherever it moves.
 
 ### `"map_blend_mode"` event:
 
+Sets the blend mode of a specific map layer.
+
+#### Properties
+* **`map_layer_name`** `[string]`: the layer name that you want to set the blend mode. Required property.
+* **`blend_mode`** `[string]`: the blend mode you want to set. It must be one of the following: `"NORMAL"` or `"SCREEN"`. Required property.
+
 ### `"map_opacity"` event:
+
+Sets or transitions the alpha channel of a specific map layer.
+
+#### Properties
+* **`map_layer_name`** `[string]`: the layer name that you want to set the blend mode. Required property.
+* **`opacity`** `[number]`: the opacity/alpha value to be set. Range: [0, 1]. Required property.
+* **`duration`** `[number]`: the transition time in ms to the new opacity value. Optional property. Default value is `0`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the transition is done. Optional property.
 
 ### `"move"` event:
 
