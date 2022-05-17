@@ -645,6 +645,26 @@ Sets or transitions the alpha channel of a specific map layer.
 
 ### `"move"` event:
 
+Moves/translates a char to a position/destination. The char can walk or dash to the destination.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`dest`** `[object]`: the destination of the char. Required property. It can be two types of object, a position type or a storage value type:
+  * **Storage value type**: it must be a storage value of `position` type.
+    * **`type`** `[string]`: the type of the value. In this case, it must be `"storage"`. Required property.
+    * **`value`** `[object]`: the storage value info. Required property. Set an object with below properties:
+      * **`key_name`** `[string]`: the storage key name. Required property.
+  * **position type**: it must be a storage value of `position` type.
+    * **`x`** `[number|object]`: the x position of the destination. It can be in px or tile position, depending on what was set in `dest_unit_in_tile` property. Required property. If a number was set in this property, the destination will be this literal value, otherwise you can get a destination value from a game object, in this case, set an object with below properties (remember that the wished value must be a number):
+      * **`type`** `[string]`: the type of the value: `"value"`, `"storage"`, `"game_info"`. Required property.
+      * **`value`** `[string|boolean|number|object]`: the actual value. Required property. If you set the above `"type"` property as `"value"`, then you can set here a literal value of string, boolean, or number types. Otherwise, set an object with below properties:
+        * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
+        * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
+        * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
+        * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"tile_x_pos"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
+    * **`y`** `[number|object]`: the y position of the destination. It can be in px or tile position, depending on what was set in `dest_unit_in_tile` property. Required property. If a number was set in this property, the destination will be this literal value, otherwise you can get a destination value from a game object, in this case, set an object as explained in `x` property right above.
+
 ### `"outline_char"` event:
 
 ### `"particles"` event:
