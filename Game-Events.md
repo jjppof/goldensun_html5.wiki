@@ -655,7 +655,7 @@ Moves/translates a char to a position/destination. The char can walk or dash to 
     * **`type`** `[string]`: the type of the value. In this case, it must be `"storage"`. Required property.
     * **`value`** `[object]`: the storage value info. Required property. Set an object with below properties:
       * **`key_name`** `[string]`: the storage key name. Required property.
-  * **position type**: it must be a storage value of `position` type.
+  * **Position type**: here you can specify `x` and `y` properties.
     * **`x`** `[number|object]`: the x position of the destination. It can be in px or tile position, depending on what was set in `dest_unit_in_tile` property. Required property. If a number was set in this property, the destination will be this literal value, otherwise you can get a destination value from a game object, in this case, set an object with below properties (remember that the wished value must be a number):
       * **`type`** `[string]`: the type of the value: `"value"`, `"storage"`, `"game_info"`. Required property.
       * **`value`** `[string|boolean|number|object]`: the actual value. Required property. If you set the above `"type"` property as `"value"`, then you can set here a literal value of string, boolean, or number types. Otherwise, set an object with below properties:
@@ -664,6 +664,10 @@ Moves/translates a char to a position/destination. The char can walk or dash to 
         * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
         * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"tile_x_pos"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
     * **`y`** `[number|object]`: the y position of the destination. It can be in px or tile position, depending on what was set in `dest_unit_in_tile` property. Required property. If a number was set in this property, the destination will be this literal value, otherwise you can get a destination value from a game object, in this case, set an object as explained in `x` property right above.
+* **`dest_unit_in_tile`** `[boolean]`: if true, the `dest` property will have its values in tile position number, otherwise the values will be in px. Optional property. Default value is `true`.
+* **`dash`** `[boolean]`: if true, the char will dash, otherwise, walk. Optional property. Default value is `false`.
+* **`minimal_distance`** `[number]`: the minimal distance from target position that the char has to be in order to have the arrival confirmed. Optional property. Default value is `3` px.
+* **`camera_follow`** `[boolean]`: if true, the camera will follow the char while it moves. Optional property. Default value is `false`.
 
 ### `"outline_char"` event:
 
