@@ -668,6 +668,14 @@ Moves/translates a char to a position/destination. The char can walk or dash to 
 * **`dash`** `[boolean]`: if true, the char will dash, otherwise, walk. Optional property. Default value is `false`.
 * **`minimal_distance`** `[number]`: the minimal distance from target position that the char has to be in order to have the arrival confirmed. Optional property. Default value is `3` px.
 * **`camera_follow`** `[boolean]`: if true, the camera will follow the char while it moves. Optional property. Default value is `false`.
+* **`camera_follow_duration`** `[number]`: the camera transition duration in ms when targeting a char. Optional property. Default value is `400`. Only valid if `camera_follow` and/or `follow_hero_on_finish` properties are set to `true`.
+* **`reset_previous_camera_target`** `[boolean]`: if true, the camera will follow the object it was following before this event. Optional property. Default value is `false`. Only valid if `camera_follow` property is set to `true`.
+* **`camera_unfollow_char_on_finish`** `[boolean]`: if true, the camera will stop following the char on movement end. Optional property. Default value is `false`. Only valid if `camera_follow` property is set to `true`. This property has no effect if `reset_previous_camera_target` property is set to `true`.
+* **`follow_hero_on_finish`** `[boolean]`: if true, the camera will follow the hero on movement finish. Optional property. Default value is `false`.
+* **`final_direction`** `[string]`: if set, the char will face the given direction on movement finish. It must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, or `"down_right"`. Optional property.
+* **`keep_npc_collision_disable`** `[boolean]`: when starting the movement, the engine disables hero-NPC collision and, on finish, it enables it. If this property is set to `true`, it will keep this collision disable. Optional property. Default value is `false`.
+* **`deactive_char_on_end`** `[boolean]`: if true, it will deactive char on finish. Optional property. Default value is `false`.
+* **`wait_after`** `[number]`: waits for a duration in ms after the movement is done. Optional property. Default is no wait time.
 
 ### `"outline_char"` event:
 
