@@ -680,6 +680,18 @@ Moves/translates a char to a position/destination. The char can walk or dash to 
 
 ### `"outline_char"` event:
 
+Applys an outline effect in a char.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`enable`** `[boolean]`: if true, will apply the outline effect, otherwise, will remove the effect. Optional property. Default value is `true`.
+* **`keep_transparent`** `[boolean]`: if true, will keep the inner content of the outline transparent, which means that you won't be able to see the char sprite content. Otherwise, you'll be able to see the char sprite with the outline. Optional property. Default value is `true`. Only valid if `enable` property is `true`.
+* **`color`** `[object]`: the color of the outline. Optional property. Default is white. Only valid if `enable` property is `true`.
+  * **`r`** `[number]`: the red channel of RGB. Range: [0, 1]. Optional property. Default is `1`.
+  * **`g`** `[number]`: the green channel of RGB. Range: [0, 1]. Optional property. Default is `1`.
+  * **`b`** `[number]`: the blue channel of RGB. Range: [0, 1]. Optional property. Default is `1`.
+
 ### `"particles"` event:
 
 ### `"party_join"` event:
