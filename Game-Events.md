@@ -676,6 +676,7 @@ Moves/translates a char to a position/destination. The char can walk or dash to 
 * **`keep_npc_collision_disable`** `[boolean]`: when starting the movement, the engine disables hero-NPC collision and, on finish, it enables it. If this property is set to `true`, it will keep this collision disable. Optional property. Default value is `false`.
 * **`deactive_char_on_end`** `[boolean]`: if true, it will deactive char on finish. Optional property. Default value is `false`.
 * **`wait_after`** `[number]`: waits for a duration in ms after the movement is done. Optional property. Default is no wait time.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the movement is done. Optional property.
 
 ### `"outline_char"` event:
 
