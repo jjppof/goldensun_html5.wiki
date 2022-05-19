@@ -706,6 +706,14 @@ Adds or removes a main char into the party.
 
 ### `"permanent_status"` event:
 
+Sets or unsets a permanent status in a char.
+
+#### Properties
+* **`target_char_key`** `[string]`: the main char unique key name. Required property.
+* **`permanent_status`** `[string]`: the permanent status key to set or unset. Required property. Must be one of the following: `"downed"`, `"poison"`, `"venom"`, `"equip_curse"`, or `"haunt"`.
+* **`add`** `[boolean]`: if true, will set the permanent status, otherwise will unset. Optional property. Default value is `true`.
+* **`revive_target_hp`** `[number]`: when reviving a char, the percentage of its max HP that it will recover. Range: [0, 1]. Optional property. Default value is `1.0`. Only valid if `permanent_status` property was set with `"downed"` and `add` property is set to `false`.
+
 ### `"psynergy_stone"` event:
 
 ### `"set_char_collision"` event:
