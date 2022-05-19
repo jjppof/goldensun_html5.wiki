@@ -696,6 +696,14 @@ Applys an outline effect in a char.
 
 ### `"party_join"` event:
 
+Adds or removes a main char into the party.
+
+#### Properties
+* **`char_key_name`** `[string]`: the main char unique key name. Required property.
+* **`join`** `[boolean]`: if true, the char will join the party, otherwise it will be removed. Optional property. Default is `true`.
+* **`show_dialog`** `[boolean]`: if true, it will show the member join dialog and also play party join SFX, if false, will just add the char into the party. Optional property. Default is `true`. Only valid if `join` property is set to `true`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the dialog is done. Optional property.
+
 ### `"permanent_status"` event:
 
 ### `"psynergy_stone"` event:
