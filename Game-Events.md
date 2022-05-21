@@ -753,7 +753,18 @@ Control the party coins number.
 
 ### `"set_value"` event:
 
-* **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if getting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
+Sets many kinds of values in the engine. The values to be set can be storage values, tile event, main char, hero, NPC, and interactable object properties values.
+
+#### Properties
+* **`event_value`** `[object]`: the object that specifies the value to be set. Required property.
+  * **`type`** `[string]`: the type of the value: `"storage"` or `"game_info"`. Required property.
+  * **`value`** `[string|boolean|number|object]`: the actual value. Required property. Set an object with below properties:
+    * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
+    * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
+    * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
+    * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
+    * **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if setting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
+* **`check_npc_storage_values`** `[boolean]`: if true, will force the storage values update of the NPC that originated this event. Optional property. Default is `false`.
 
 ### `"storage_change"` event:
 
