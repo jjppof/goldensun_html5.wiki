@@ -290,7 +290,7 @@ Activates or deactivates an NPC or hero.
 
 ### `"chest"` event:
 
-This event type manages item-get through standard chests or boxes, pots, etc. It executes the item-get animation and shows the appropriate dialog boxes.
+This event type manages item-get through standard chests or boxes, pots, etc. It executes the item-get animation and shows the appropriate dialog boxes. When using the standard chest, it must be an NPC with `"chest"` key name. The event must be fired by NPC interaction in this case.
 
 #### Properties
 * **`item_key_name`** `[string]`: the item key name to be granted. Required property.
@@ -715,6 +715,10 @@ Sets or unsets a permanent status in a char.
 * **`revive_target_hp`** `[number]`: when reviving a char, the percentage of its max HP that it will recover. Range: [0, 1]. Optional property. Default value is `1.0`. Only valid if `permanent_status` property was set with `"downed"` and `add` property is set to `false`.
 
 ### `"psynergy_stone"` event:
+
+Game event to get psynergy stones. The psynergy stone must be an NPC with `"psynergy_stone"` key name. The event must be fired by NPC interaction.
+
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the stone shatters. Optional property.
 
 ### `"set_char_collision"` event:
 
