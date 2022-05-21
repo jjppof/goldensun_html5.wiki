@@ -722,6 +722,16 @@ Game event to get psynergy stones. The psynergy stone must be an NPC with `"psyn
 
 ### `"set_char_collision"` event:
 
+Controls a char collision body. Enables, disables, or destroys it.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`control_type`** `[string]`: decides what should be done. Required property. Must be one of the following:
+  * `"disable"`: disables collision for this char.
+  * `"enable"`: enables collision for this char.
+  * `"remove"`: destroys this char collision body.
+
 ### `"set_io_collision"` event:
 
 ### `"set_party_coins"` event:
