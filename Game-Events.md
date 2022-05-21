@@ -734,7 +734,22 @@ Controls a char collision body. Enables, disables, or destroys it.
 
 ### `"set_io_collision"` event:
 
+Controls an Interactable Object collision body. Enables, disables, or destroys it.
+
+#### Properties
+* **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
+* **`control_type`** `[string]`: decides what should be done. Required property. Must be one of the following:
+  * `"disable"`: disables collision for this interactable object.
+  * `"enable"`: enables collision for this interactable object.
+  * `"remove"`: destroys this interactable object collision body.
+
 ### `"set_party_coins"` event:
+
+Control the party coins number.
+
+#### Properties
+* **`control_type`** `[string]`: whether you want to increment coins, then set `"increment"`, or set an absolute value of coins, then set `"set_value"`. Required property.
+* **`amount`** `[number]`: the number of coins to be set or incremented. Required property.
 
 ### `"set_value"` event:
 
