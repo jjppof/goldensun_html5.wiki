@@ -777,6 +777,12 @@ Fires a list of game events when specific(s) storage value(s) changed.
 
 ### `"summon"` event:
 
+Game Event to get a summon. If getting a summon with animation, the summon stone must be an NPC with `"summon"` key name and the event must be fired by NPC interaction.
+
+* **`summon_key`** `[string]`: the summon unique key name to be granted to the party. Required property.
+* **`animate`** `[string]`: is true, the standard animation to get a summon will be played. In order to this to happen, this event must be fired by NPC interaction. Optional property. Default is `true`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the summon is gotten. Optional property.
+
 ### `"tile_event_manage"` event:
 
 ### `"timer"` event:
