@@ -768,6 +768,13 @@ Sets many kinds of values in the engine. The values to be set can be storage val
 
 ### `"storage_change"` event:
 
+Fires a list of game events when specific(s) storage value(s) changed.
+
+#### Properties
+* **`keys`** `[string|array]`: a single storage key or a list of storage keys to have their values watched. Required property.
+* **`callback_call_type`** `[string]`: sets how the events will be called. Must be one of the following: `"once"` or `"multiple"`. If `"once"` is set, the list of game events will be fired just once when the selected storage values change, otherwise the list of events will be fired whenever the selected storage values change. Optional property. Default value is `"once"`.
+* **`change_events`** `[array]`: a list of Game Events that will be fired when the storage values change. Required property.
+
 ### `"summon"` event:
 
 ### `"tile_event_manage"` event:
