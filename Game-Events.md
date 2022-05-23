@@ -799,6 +799,12 @@ Manages some properties of a selected Tile Event.
 
 ### `"timer"` event:
 
+Waits for a period of time.
+
+#### Properties
+* **`duration`** `[number]`: the duration to wait in ms. Required property.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the timer is done. Optional property.
+
 ### `"tint_char"` event:
 
 ### `"tint_map"` event:
