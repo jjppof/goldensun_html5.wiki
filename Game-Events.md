@@ -791,7 +791,7 @@ Manages some properties of a selected Tile Event.
 #### Properties
 * **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Required property.
 * **`activate_at`** `[object]`: this object can define in which directions the selected event will be activated. Optional property. The keys of this object must be the following directions: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Optionally, you can set `"all"`, if you want to set for all directions at once.
-  * **`[direction]`** `[boolean]`: whether this direction is going to be activated or not. Directions are optional property in general, but at least one direction must be set.
+  * **`<direction>`** `[boolean]`: whether this direction is going to be activated or not. Directions are optional property in general, but at least one direction must be set.
 * **`pos`** `[object]`: this object can define the x and/or y position(s) of the selected tile event. Optional property.
   * **`x`** `[number]`: the x tile position of the event. Optional property. Default is the current position.
   * **`y`** `[number]`: the y tile position of the event. Optional property. Default is the current position.
