@@ -779,11 +779,23 @@ Fires a list of game events when specific(s) storage value(s) changed.
 
 Game Event to get a summon. If getting a summon with animation, the summon stone must be an NPC with `"summon"` key name and the event must be fired by NPC interaction.
 
+#### Properties
 * **`summon_key`** `[string]`: the summon unique key name to be granted to the party. Required property.
-* **`animate`** `[string]`: is true, the standard animation to get a summon will be played. In order to this to happen, this event must be fired by NPC interaction. Optional property. Default is `true`.
+* **`animate`** `[string]`: is true, the standard animation to get a summon will be played. In order for this to happen, this event must be fired by NPC interaction. Optional property. Default is `true`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the summon is gotten. Optional property.
 
 ### `"tile_event_manage"` event:
+
+Manages some properties of a selected Tile Event.
+
+#### Properties
+* **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Required property.
+* **`activate_at`** `[object]`: this object can define in which directions the selected event will be activated. Optional property. The keys of this object must be the following directions: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Optionally, you can set `"all"`, if you want to set for all directions at once.
+  * **`[direction]`** `[boolean]`: whether this direction is going to be activated or not. Directions are optional property in general, but at least one direction must be set.
+* **`pos`** `[object]`: this object can define the x and/or y position(s) of the selected tile event. Optional property.
+  * **`x`** `[number]`: the x tile position of the event. Optional property. Default is the current position.
+  * **`y`** `[number]`: the y tile position of the event. Optional property. Default is the current position.
+* **`collision_layers`** `[number|array]`: sets the new collision layers that the select tile event will be activated. It can be a number representing a collision layer or list of these. Optional property.
 
 ### `"timer"` event:
 
