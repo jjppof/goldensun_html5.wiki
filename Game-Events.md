@@ -807,6 +807,17 @@ Waits for a period of time.
 
 ### `"tint_char"` event:
 
+Tints a char by filling its sprite area with a solid color.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`enable`** `[boolean]`: if true, will apply the tint effect, otherwise, will remove the effect. Optional property. Default value is `true`.
+* **`color`** `[object]`: the color that will fill the char's sprite. Optional property. Only valid if `enable` property is `true`.
+  * **`r`** `[number]`: the red channel of RGB. Range: [0, 1]. Optional property. Default is the current value.
+  * **`g`** `[number]`: the green channel of RGB. Range: [0, 1]. Optional property. Default is the current value.
+  * **`b`** `[number]`: the blue channel of RGB. Range: [0, 1]. Optional property. Default is the current value.
+
 ### `"tint_map"` event:
 
 ## Accessible properties
