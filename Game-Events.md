@@ -820,6 +820,18 @@ Tints a char by filling its sprite area with a solid color.
 
 ### `"tint_map"` event:
 
+Colorizes the map in a given color. It can also mix with grayscale levels in order to create a saturation effect.
+
+#### Properties
+* **`color_key`** `[string]`: determines which color will be applied to the map. The value varies between 0 and 1 which represents the below color range. Optional property.
+
+[[assets/game_events/color_range.png]]
+
+* **`intensity`** `[string]`: the intensity of the colorization. The value varies between 0 and 1. Optional property.
+* **`gray`** `[string]`: controls the saturation of the map. The value varies between 0 and 1. Optional property.
+* **`duration`** `[number]`: the duration to transition to the specified `intensity` and/or `gray` properties in ms. Optional property. Default is `500`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the transition is done. Optional property.
+
 ## Accessible properties
 
 ### Hero
