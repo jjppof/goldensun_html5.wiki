@@ -10,6 +10,7 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`body_radius`** `[number]`: the radius of the colliding body.
+* **`move_freely_in_event`** `[boolean]`: if true, the NPC can randomly walk while a game event is happening.
 * **`collision_body_bevel`** `[number]`: collision bodies of NPCs are not a circle by default. Use this property to set the bevel of the edges of the collision body.
 * **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. If `"no_interaction"`, the hero won't be able to interact with this NPC.
 * **`no_shadow`** `[boolean]`: if true, the NPC is going to have no shadow.
