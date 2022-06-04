@@ -248,6 +248,15 @@ Starts or stops a char animation.
 * **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
 
+### `"char_blend_mode"` event:
+
+Sets a blend mode for a char sprite.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`blend_mode`** `[string]`: a blend mode to be set. Must be one of the following: `"normal"`, `"screen"`, or `"multiply"`. Optional property. Default value is `"normal"`.
+
 ### `"char_exp"` event:
 
 Sets or increments the experience points of a char.
