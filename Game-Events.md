@@ -257,6 +257,16 @@ Sets or increments the experience points of a char.
 * **`control_type`** `[string]`: whether it's going to increment the current value by a certain amount or will set the given amount absolutely. It must be `"increment"` or `"set_value"` Required property.
 * **`amount`** `[number]`: the number of experience points to be added or set. Required property.
 
+### `"char_hue"` event:
+
+Changes the char sprite HUE angle.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`enable`** `[boolean]`: if true, will apply the hue angle, otherwise, will disable the hue filter. Optional property. Default value is `true`.
+* **`angle`** `[number]`: the HUE angle to be set. Optional property.
+
 ### `"char_item_manipulation"` event:
 
 Adds, removes, equips an item, or sets it broken or non-broken for a char.
