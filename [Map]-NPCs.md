@@ -15,10 +15,12 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
     * **`affected_by_reveal`**: `[storage_key_name]`: see `affected_by_reveal` in this doc to see what this property does.
     * **`visible`**: `[storage_key_name]`: see `visible` in this doc to see what this property does.
     * **`movement_type`**: `[storage_key_name]`: see `movement_type` in this doc to see what this property does.
-* **`active`** `[boolean]`: if true, this npc is enabled, it will be shown in the map and also be able to be interacted. Default is `true`.
+    * **`move_freely_in_event`**: `[storage_key_name]`: see `move_freely_in_event` in this doc to see what this property does.
+* **`active`** `[boolean]`: if true, this npc is enabled, it will be shown on the map and also be able to interact with. Default is `true`.
 * **`voice_key`** `[string]`: the NPC voice key. These keys are set in SFX json db file.
 * **`avatar`** `[string]`: the NPC avatar image key name.
 * **`movement_type`** `[string]`: it determines how the npc is going to move. It can be `"idle"` or `"random"`.
+* **`move_freely_in_event`** `[boolean]`: if true, the NPC can randomly walk while a game event is happening.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
