@@ -559,6 +559,15 @@ Sets a direction for a char to face.
 * **`wait_after`** `[number]`: waits for a duration in ms after facing the direction is done. Optional property. Default is no wait time.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired after facing a direction is finished. Optional property.
 
+### `"flame_char"` event:
+
+Colorizes the the char sprite with flame colors.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`enable`** `[boolean]`: if true, will apply the flame filter, otherwise, will disable the flame filter. Optional property. Default value is `true`.
+
 ### `"generic_sprite"` event:
 
 Creates a generic sprite in the map. It has no collision body. The sprite can be animated. The sprite must be registered in `misc_animations_db.json` file. The sprite is destroyed on map change.
