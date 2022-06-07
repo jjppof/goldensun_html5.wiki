@@ -47,6 +47,7 @@ Starts a battle.
 #### Properties
 * **`background_key`** `[string]`: the battle background key name. Required property.
 * **`enemy_party_key`** `[string]`: the enemy party key name. Required property.
+* **`return_to_sanctum`** `[boolean]`: if true, the hero will return to last visited sanctum on battle defeat. Optional property. Default value is `true`.
 
 ### `"branch"` event:
 
