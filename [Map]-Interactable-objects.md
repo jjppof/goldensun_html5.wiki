@@ -17,6 +17,10 @@ These are the properties that can be set when creating an Interactable Object in
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`scale_x`** `[number]`: x scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
+* **`dock_tile_position`** `[object]`: if set, this interactable object will forever dock its position. Only works with pushables. `position` and `base_collision_layer` storage keys need to be set.
+  * **`x`** `[number]`: the tile x position to dock.
+  * **`y`** `[number]`: the tile y position to dock.
+  * **`collision_layer`** `[number]`: the collision layer to dock.
 * **`has_shadow`** `[boolean]`: whether this IO has a shadow or not. Default is `false`.
 * **`action`** `[string]`: initial action key name. Example: `"pound_pillar"`.
 * **`animation`** `[string]`: initial animation key name. Examples `"rock_pound_pillar"`, `"stone_pound_pillar"`, `"ice_pillar"`...
@@ -53,14 +57,15 @@ These are the properties that can be set when creating an Interactable Object in
   * **`animation_duration`** `[number]`: the duration of the drop in ms.
   * **`dest_y`** `[number]`: the y tile position the interactable object will be on fall end.
   * **`dust_animation`** `[boolean]`: whether some dust will be shown when the interactable object touches the ground.
-* **`enable`** `[boolean]`: if true, this interactable object is enabled, it will be shown in the map and also be able to interact. Default is `true`.
-* **`toggle_enable_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated on this interactable object enable or disabling.
+  * **`water_animation`** `[boolean]`: whether this interactable object will fall in the water.
+* **`enable`** `[boolean]`: if true, this interactable object is enabled, it will be shown on the map and also be able to interact. Default is `true`.
+* **`toggle_enable_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated on this interactable object enabling or disabling.
   * **`on_enable`** `[boolean]`: if true, this event will be fired on this interactable object enable.
   * **`event`** `[object]`: the Game Event description. See Game Event section to have more info.
 * **`entangled_by_bush`** `[boolean]`: if true, this interactable object will be entangled by a bush.
 * **`psynergies_info`** `[object]`: an object of psynergy keys that this Interactable Object interacts with and the associated settings of the specified psynergy.
   * **`[ability key name]`** `[object]`: ability key name as the object key
       * **`destination_collision_layer`** `[number]`: Property only valid for Lift field psynergy. The collision layer index that the target Interactable Object (probably Lift Rock) will be after it got lifted. Default if current index plus one.
-      * **`destination_y_pos`** `[number]`: Property only valid for Lift field psynergy. The y tile position that the target Interactable Object (probably Lift Rock) will be after it got lifted. Default if current y tile position minus two.
+      * **`destination_y_pos`** `[number]`: Property only valid for Lift field psynergy. The y tile position that the target Interactable Object (probably Lift Rock) will be after it gets lifted. Default if current y tile position minus two.
       * **`before_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence before the specified psynergy gets cast. See Game Event section to have more info.
       * **`after_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence after the specified psynergy gets cast. See Game Event section to have more info.
