@@ -7,5 +7,5 @@ Database file for enemies parties. See an [example](https://github.com/jjppof/go
 * **`can_escape`** `[boolean]`: whether it can escape or not.
 * **`members`** `[array]`: the members of the party.
   * **`key`** `[string]`: the enemy key name.
-  * **`min`** `[string]`: the min number of this enemy in the party.
-  * **`max`** `[string]`: the max number of this enemy in the party.
+  * **`min`** `[number]`: the min number of this enemy in the party.
+  * **`max`** `[number]`: the max number of this enemy in the party.
