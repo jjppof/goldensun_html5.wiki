@@ -12,7 +12,7 @@ Database file for NPCs. See an [example](https://github.com/jjppof/goldensun_htm
 * **`body_radius`** `[number]`: the radius of the colliding body.
 * **`move_freely_in_event`** `[boolean]`: if true, the NPC can randomly walk while a game event is happening.
 * **`collision_body_bevel`** `[number]`: collision bodies of NPCs are not a circle by default. Use this property to set the bevel of the edges of the collision body.
-* **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. If `"no_interaction"`, the hero won't be able to interact with this NPC.
+* **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"`, `"simple_interaction"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. `"simple_interaction"` means that the hero can interact, but won't change direction, this is useful when directions don't matter for this NPC. If `"no_interaction"`, the hero won't be able to interact with this NPC.
 * **`no_shadow`** `[boolean]`: if true, the NPC is going to have no shadow.
 * **`ignore_physics`** `[boolean]`: if true, the NPC won't have a collision body.
 * **`ignore_world_map_scale`** `[boolean]`: if true, this NPC in world map won't have its scale changed.
