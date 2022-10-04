@@ -27,7 +27,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`scale_y`** `[number]`: y scale of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#scale).
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
-* **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. If `"no_interaction"`, the hero won't be able to interact with this NPC.
+* **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. `"simple_interaction"` means that the hero can interact, but won't change direction, this is useful when directions don't matter for this NPC. If `"no_interaction"`, the hero won't be able to interact with this NPC.
 * **`enable_footsteps`** `[boolean]`: if true, the NPC will be able to let footprints in the ground in maps that allows it. Default is `false`;
 * **`ignore_physics`** `[boolean]`: if true, the NPC won't have a collision body.
 * **`ignore_world_map_scale`** `[boolean]`: if true, this NPC in world map won't have its scale changed.
