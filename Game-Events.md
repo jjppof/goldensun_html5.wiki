@@ -17,7 +17,9 @@ Example of a `"emoticon"` event followed by a `"dialog"` event:
 }
 ```
 
-A Game Event always has to have the `"type"` property set to specify which type of event the engine is dealing with. Also, optionally, you can set the `"key_name"` property to give the event you're creating a unique name, so you can identify this event by this key name.
+A Game Event always has to have the `type` property set to specify which type of event the engine is dealing with. Also, optionally, you can set the `key_name` property to give the event you're creating a unique name, so you can identify this event by this key name.
+
+By default, a game event when fired stops the Reveal psynergy. If you don't want this behavior, you can optionally set `keep_reveal` to `true`.
 
 ## Event types
 
