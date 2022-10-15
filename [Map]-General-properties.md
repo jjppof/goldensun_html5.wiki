@@ -8,6 +8,12 @@ Here is the description of the general properties of maps, layers, objects, and 
 * **`footprint`** `[boolean]`: if true, the hero will leave footprints on the floor.
 * **`background_key`** `[string]`: the battle background key name in the case of a battle on this map.
 * **`expected_party_level`** `[number]`: the average party level expected to be on this map. Useful in the enemy encounter rate calculation.
+* **`sanctum`** `[object]`: if this map belongs to a town that has a sanctum, you need to fill this property.
+  * **`map_key`** `[string]`: the map key name that will be used to teleport the hero in case of battle defeat.
+  * **`collision_layer`** `[number]`: the target collision layer that will be set when teleporting the hero in case of battle defeat.
+  * **`tile_position`** `[object]`: the target x and y tile position for the hero to be when teleporting in case of battle defeat.
+    * **`x`** `[number]`: the tile x position destination.
+    * **`y`** `[number]`: the tile y position destination.
 * **`retreat_data`** `[object]`: the object containing the Retreat psynergy data.
   * **`x`** `[number]`: the tile x position to retreat.
   * **`y`** `[number]`: the tile y position to retreat.
