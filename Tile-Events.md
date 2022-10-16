@@ -106,4 +106,12 @@ This event will allow the hero to slide down to a different collision layer. Opt
 * **`teleport_end_y`** `[number]`: the final y tile position when hitting the ground in the target map. Optional property. This property is only valid if `teleport` property is set to `true`.
 * **`ground_hit_animation`** `[boolean]`: if true, the engine will play a ground hit animation for the hero. Optional property. Default value is `true`. This property is only valid if `teleport` property is set to `true`.
 
+### `"speed"` event:
 
+This event allows manipulating the speed of the hero. You can use it to increase a delta value in any direction or to set it as a vector which means that the hero speed will be the resulting vector between the given vector in this event and the hero current speed vector (useful when walking upstream, for example). This event supports all activation directions.
+
+#### Properties
+
+* **`speed`** `[number]`: the speed delta value to be incremented. Can be a positive or negative value. Required property.
+* **`on_stairs`** `[boolean]`: if true, the hero will keep its direction even if it's colliding with something. Usually, we set it to true if the hero is stepping a diagonal stair. Optional property. Default value is `false`.
+* **`force_axis`** `[string]`: setting this property will change the behavior of how the engine will apply the speed set. Set the axis in which the speed will be applied. When setting the axis, the hero will always be affected by the set speed, even if idle. When this axis is set, the signal of the speed won't represent more or less speed, but the direction of the speed. The value of this property must be one of the following: `"x"` or `"y"` Optional property.
