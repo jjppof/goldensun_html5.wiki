@@ -7,6 +7,7 @@
   - [[Interactable objects (Map)]]
   - [[NPCs (Map)]]
   - [[Tile Events]]
+- [[Game Events]]
 - Databases
   - [[Abilities]]
   - [[Battle animations]]
