@@ -69,3 +69,19 @@ This event will allow the hero to jump one tile distance. In order for this even
 #### Properties
 
 This event has no extra properties.
+
+### `"rope"` event:
+
+This is an internal event, you don't need to create this one. This kind of event is created automatically when placing a Rope Dock Interactable Object. Use this event to toggle the hero state between climbing/walking over a rope and not climbing/walking over a rope. Animations are done by default. This event only supports `"up"`, `"down"`, `"left"`, and/or `"right"` activation directions.
+
+Rope events:
+
+[[assets/tile_events/rope_event.png]]
+
+#### Properties
+
+* **`walk_over_rope`** `[boolean]`: if true, the hero will walk over the rope instead of climbing. Optional property. Default value is `true`.
+* **`dock_exit_collision_layer`** `[number]`: the collision layer that the hero will be on dock exit. Optional property. Default value is `0`.
+* **`rope_collision_layer`** `[number]`: the collision layer the hero will be in when jumping over the dock. Optional property.
+
+
