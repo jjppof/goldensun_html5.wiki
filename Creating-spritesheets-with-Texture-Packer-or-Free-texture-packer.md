@@ -13,6 +13,8 @@ The frame files always have to be a number with two digits.
 
 You'll probably drag and drop the action directory into the texture packer app and export the spritesheet files.
 
+[[assets/sprites_tutorial/texture_packer.gif]]
+
 ## Texture Packer configs
 - Use *Phaser (JSONHash)* as *Data Format*.
 - Check *Trim sprite names*. (Advanced settings)
