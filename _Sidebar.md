@@ -1,0 +1,24 @@
+- [[Home]]
+- Tutorials
+  - [[Creating a simple map]]
+  - [[Creating spritesheets with Texture Packer or Free texture packer]]
+- Map settings
+  - [[General properties]]
+  - [[Interactable objects (Map)]]
+  - [[NPCs (Map)]]
+  - [[Tile Events]]
+- Databases
+  - [[Abilities]]
+  - [[Battle animations]]
+  - [[Classes]]
+  - [[Djinn]]
+  - [[Enemies]]
+  - [[Enemies Parties]]
+  - [[Interactable objects (DB)]]
+  - [[Items]]
+  - [[Main Chars]]
+  - [[Maps]]
+  - [[NPCs (DB)]]
+  - [[Summons]]
+- Coded reference
+  - [[Windows Menus hierarchy]]
