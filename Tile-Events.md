@@ -114,4 +114,14 @@ This event allows manipulating the speed of the hero. You can use it to increase
 
 * **`speed`** `[number]`: the speed delta value to be incremented. Can be a positive or negative value. Required property.
 * **`on_stairs`** `[boolean]`: if true, the hero will keep its direction even if it's colliding with something. Usually, we set it to true if the hero is stepping a diagonal stair. Optional property. Default value is `false`.
-* **`force_axis`** `[string]`: setting this property will change the behavior of how the engine will apply the speed set. Set the axis in which the speed will be applied. When setting the axis, the hero will always be affected by the set speed, even if idle. When this axis is set, the signal of the speed won't represent more or less speed, but the direction of the speed. The value of this property must be one of the following: `"x"` or `"y"` Optional property.
+* **`force_axis`** `[string]`: setting this property will change the behavior of how the engine will apply the speed set. Set the axis in which the speed will be applied. When setting the axis, the hero will always be affected by the set speed, even if idle. When this axis is set, the signal of the speed won't represent more or less speed, but the direction of the speed. The value of this property must be one of the following: `"x"` or `"y"`. Optional property.
+
+### `"step"` event:
+
+When the hero leaves the position of this event in the activation direction, it will step up or down. This event only supports `"up"`, `"down"`, `"left"`, or `"right"` activation directions.
+
+[[assets/tile_events/step_event.gif]]
+
+#### Properties
+
+* **`step_direction`** `[string]`: the direction of the step, whether the hero will step down or up. The value of this property must be one of the following: `"up"` or `"down"`. Required property.
