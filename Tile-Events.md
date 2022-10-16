@@ -32,7 +32,7 @@ These are the properties that are common among all Tile Event types.
 
 ### `"climb"` event:
 
-Use this event to toggle the hero state between climbing and not climbing. Animations are done by default. This event can automatically identify the hero's current state: if the hero is climbing, then on this event activation, the hero will be climbing. Classical usage is when the hero needs to use a ladder. This event only supports `"up"` or `"down"` activation directions.
+Use this event to toggle the hero state between climbing and not climbing. Animations are done by default. This event can automatically identify the hero's current state: if the hero is climbing, then on this event activation the hero will stop climbing. Classical usage is when the hero needs to use a ladder. This event only supports `"up"` or `"down"` activation directions.
 
 #### Properties
 
@@ -53,3 +53,11 @@ Use this event to trigger a list of [Game Events](https://github.com/jjppof/gold
 #### Properties
 
 * **`events`** `[array]`: a list of Game Events that will be fired when the hero touches this event. Optional property.
+
+### `"ice_slide"` event:
+
+Use this event to toggle the hero state between sliding on the ice and not sliding on the ice. Animations are done by default. This event can automatically identify the hero's current state: if the hero is sliding, then on this event activation the hero will stop sliding. This event only supports `"up"`, `"down"`, `"left"`, or `"right"` activation directions.
+
+#### Properties
+
+* **`start_sliding_direction`** `[string]`: the direction that the sliding will start. It must be one of the following: `"up"`, `"down"`, `"left"`, or `"right"`. Required property.
