@@ -125,3 +125,18 @@ When the hero leaves the position of this event in the activation direction, it 
 #### Properties
 
 * **`step_direction`** `[string]`: the direction of the step, whether the hero will step down or up. The value of this property must be one of the following: `"up"` or `"down"`. Required property.
+
+### `"teleport"` event:
+
+Teleports the hero to another location. A fade transition is done while the hero is teleporting. This event only supports `"up"`, `"down"`, `"left"`, and/or `"right"` activation directions.
+
+#### Properties
+
+* **`target`** `[string]`: the map key name that the hero will be teleported. Required property.
+* **`x_target`** `[number]`: the destination x tile position. Required property.
+* **`y_target`** `[number]`: the destination y tile position. Required property.
+* **`open_door`** `[boolean]`: starts an open dor animation before teleporting. Optional property. Default value is `false`.
+* **`start_climbing`** `[boolean]`: fires a climbing-start animation before teleporting and starts in the climbing mode in the target map. Optional property. Default value is `false`.
+* **`stop_climbing`** `[boolean]`: stops climbing after teleporting. Starts in the non climbing mode (idle mode) in the target map. Optional property. Default value is `false`.
+* **`dest_collision_layer`** `[number]`: the destination collision layer. Optional property. Default value is `0`.
+* **`destination_direction`** `[number]`: the destination hero direction. Can be one of the following: `"right"`, `"left"`, `"up"` or `"down"`. Optional property. Default value is this event activation direction.
