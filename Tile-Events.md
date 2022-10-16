@@ -61,3 +61,11 @@ Use this event to toggle the hero state between sliding on the ice and not slidi
 #### Properties
 
 * **`start_sliding_direction`** `[string]`: the direction that the sliding will start. It must be one of the following: `"up"`, `"down"`, `"left"`, or `"right"`. Required property.
+
+### `"jump"` event:
+
+This event will allow the hero to jump one tile distance. In order for this event to work, the target destination has to have another jump event with activation in the opposite direction of this one. Animations are done by default. This event only supports `"up"`, `"down"`, `"left"`, and/or `"right"` activation directions.
+
+#### Properties
+
+This event has no extra properties.
