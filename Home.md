@@ -31,7 +31,7 @@ Here is an overview of the engine (open the image in a new tab):
  - Played at least one time the original Golden Sun games.
  - Regarding the engine, you can check the docs or ask me anything in order to make your understanding faster.
 
-### Running GS-HTML5 in your machine
+### Running GS-HTML5 in your machine (developers)
 
  - Download nodejs [here](https://nodejs.org/en/download/)
  - Install it using the default configurations (if not already checked, add node.js to the system path).
