@@ -66,6 +66,8 @@ Use this event to toggle the hero state between sliding on the ice and not slidi
 
 This event will allow the hero to jump one tile distance. In order for this event to work, the target destination has to have another jump event with activation in the opposite direction of this one. Animations are done by default. This event only supports `"up"`, `"down"`, `"left"`, and/or `"right"` activation directions.
 
+[[assets/tile_events/jump_event.png]]
+
 #### Properties
 
 This event has no extra properties.
@@ -83,5 +85,25 @@ Rope events:
 * **`walk_over_rope`** `[boolean]`: if true, the hero will walk over the rope instead of climbing. Optional property. Default value is `true`.
 * **`dock_exit_collision_layer`** `[number]`: the collision layer that the hero will be on dock exit. Optional property. Default value is `0`.
 * **`rope_collision_layer`** `[number]`: the collision layer the hero will be in when jumping over the dock. Optional property.
+
+### `"slider"` event:
+
+This event will allow the hero to slide down to a different collision layer. Optionally, you can use this event to teleport to another location while the hero is falling just after the slide. Animations are done by default. This event only supports `"down"` activation direction.
+
+[[assets/tile_events/slide_event.png]]
+
+#### Properties
+
+* **`x_target`** `[number]`: the x tile destination position. Required property.
+* **`y_target`** `[number]`: the y tile destination position. Required property.
+* **`dest_collision_layer`** `[number]`: the destination collision layer. Optional property. Default value is `0`.
+* **`show_dust`** `[boolean]`: if true, will show some dust while sliding. Optional property. Default value is `true`.
+* **`teleport`** `[boolean]`: set this property to true if you want to teleport to another location while falling. Optional property. Default value is `false`.
+* **`teleport_target`** `[string]`: the map key name that you want the hero to teleport. Optional property. This property is only valid if `teleport` property is set to `true`.
+* **`teleport_init_x`** `[number]`: the initial x tile position when falling in the target map. Optional property. This property is only valid if `teleport` property is set to `true`.
+* **`teleport_init_y`** `[number]`: the initial y tile position when falling in the target map. Optional property. This property is only valid if `teleport` property is set to `true`.
+* **`teleport_end_x`** `[number]`: the final x tile position when hitting the ground in the target map. Optional property. This property is only valid if `teleport` property is set to `true`.
+* **`teleport_end_y`** `[number]`: the final y tile position when hitting the ground in the target map. Optional property. This property is only valid if `teleport` property is set to `true`.
+* **`ground_hit_animation`** `[boolean]`: if true, the engine will play a ground hit animation for the hero. Optional property. Default value is `true`. This property is only valid if `teleport` property is set to `true`.
 
 
