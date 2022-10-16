@@ -20,5 +20,5 @@
   - [[Maps]]
   - [[NPCs (DB)]]
   - [[Summons]]
-- Coded reference
+- Code reference
   - [[Windows Menus hierarchy]]
