@@ -1,6 +1,6 @@
 ## Description
 
-This is the class of events that are placed on the map. Generally, this kind of event is fired when the hero reaches the position where an event of this type is placed. Use these events to make the hero jump, slide, climb, teleport, etc. Tile Events are set as map properties (and sometimes, Interactable Objects can also create some Tile Events automatically). The map property key should be in the following format: `tile_event/<unique_key_name>`. The map property value is a JSON object as described below in this doc.
+Tile events are created as map properties in a Tiled map. This is the class of events that are placed on the map. Generally, this kind of event is fired when the hero reaches the position where an event of this type is placed. Use these events to make the hero jump, slide, climb, teleport, etc. Tile Events are set as map properties (and sometimes, Interactable Objects can also create some Tile Events automatically). The map property key should be in the following format: `tile_event/<unique_key_name>`. The map property value is a JSON object as described below in this doc.
 
 Example of a `"jump"` event:
 ```json
