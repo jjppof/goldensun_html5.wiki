@@ -6,7 +6,7 @@ Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.
 
 Check the following tutorial in order to quick start using the engine. [[Creating a simple map]]
 
-### Introduction
+### Introduction for developers
 
 The project has basically two important folders: `assets` and `base`. All the source code is located inside `base` folder. All the game assets (images, database files, sounds, etc) are located inside `assets` folder. An engine user will only modify the `assets` folder. Any modification in `assets` folder files will automatically be reflected in the game after a single restart, at least.
 
