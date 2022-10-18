@@ -2,6 +2,7 @@
 - Tutorials
   - [[Creating a simple map]]
   - [[Creating spritesheets with Texture Packer or Free texture packer]]
+- [[Game initialization settings]]
 - Map settings
   - [[General properties]]
   - [[Interactable objects (Map)]]
