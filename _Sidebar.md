@@ -21,6 +21,7 @@
   - [[Main Chars]]
   - [[Maps]]
   - [[NPCs (DB)]]
+  - [[Storage]]
   - [[Summons]]
 - Code reference
   - [[Windows Menus hierarchy]]
