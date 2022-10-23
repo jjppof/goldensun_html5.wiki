@@ -560,6 +560,14 @@ Shows an emoticon above the char.
 * **`reset_direction`** `[boolean]`: if true and target char is not the hero, it will return that target char direction to the previous one before this event. Optional property. Default is `true`. Only valid if `face_hero` was set to `true`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired after the emoticon hides. Optional property.
 
+### `"event_caller"` event:
+
+Fires another Game Event.
+
+#### Properties
+* **`event_label`** `[string]`: the unique key name of the Game Event you want to fire. Required property.
+* **`activate_event_before`** `[boolean]`: whether you want to activate the target event before firing it. Optional property. Default value is `true`.
+
 ### `"face_direction"` event:
 
 Sets a direction for a char to face.
