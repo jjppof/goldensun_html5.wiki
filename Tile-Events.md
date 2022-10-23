@@ -136,7 +136,15 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`x_target`** `[number]`: the destination x tile position. Required property.
 * **`y_target`** `[number]`: the destination y tile position. Required property.
 * **`open_door`** `[boolean]`: starts an open dor animation before teleporting. Optional property. Default value is `false`.
+* **`door_settings`** `[object]`: a set of configurations to tell how to properly replace closed-door tiles with open-door tiles. Only valid if `open_door` property was set to `true`. Optional property.
+  * **`door_open_sfx`** `[string]`: the sfx to be played when the door is open. Optional property. Default value is `"door/open_door"`.
+  * **`replace_map`** `[array]`: list of settings telling how to replace each tile of the door. The size of this list is the same as the size of tiles the teleport door has. Required property.
+    * **`tile_layer`** `[string]`: the tile layer name where this door tile is. Required property.
+    * **`from_tile_id`** `[number]`: the current/closed door tile id. Required property.
+    * **`to_tile_id`** `[number]`: the open door tile id. Required property.
+    * **`offset_x`** `[number]`: the x tile offset number of this door tile from event x position. Required property.
+    * **`offset_y`** `[number]`: the y tile offset number of this door tile from event y position. Required property.
 * **`start_climbing`** `[boolean]`: fires a climbing-start animation before teleporting and starts in the climbing mode in the target map. Optional property. Default value is `false`.
-* **`stop_climbing`** `[boolean]`: stops climbing after teleporting. Starts in the non climbing mode (idle mode) in the target map. Optional property. Default value is `false`.
+* **`stop_climbing`** `[boolean]`: stops climbing after teleporting. Starts in the non-climbing mode (idle mode) in the target map. Optional property. Default value is `false`.
 * **`dest_collision_layer`** `[number]`: the destination collision layer. Optional property. Default value is `0`.
 * **`destination_direction`** `[number]`: the destination hero direction. Can be one of the following: `"right"`, `"left"`, `"up"` or `"down"`. Optional property. Default value is this event activation direction.
