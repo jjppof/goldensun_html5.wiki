@@ -570,6 +570,14 @@ Fires another Game Event.
 * **`event_label`** `[string]`: the unique key name of the Game Event you want to fire. Required property.
 * **`activate_event_before`** `[boolean]`: whether you want to activate the target event before firing it. Optional property. Default value is `true`.
 
+### `"event_activation"` event:
+
+Sets Game Event activation.
+
+#### Properties
+* **`event_label`** `[string]`: the unique key name of the Game Event you want to activate or deactivate. Required property.
+* **`activate`** `[boolean]`: if true, it will activate the target Game Event. Required property.
+
 ### `"face_direction"` event:
 
 Sets a direction for a char to face.
