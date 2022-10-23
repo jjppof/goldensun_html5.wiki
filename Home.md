@@ -4,7 +4,7 @@ Welcome to the **Golden Sun HTML5** wiki!
 
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
-Check the following tutorial in order to quick start using the engine: [[Creating a simple map]]
+Check the following tutorial in order to quick start using the engine: [[Creating a simple map]].
 
 ### Introduction for developers
 
