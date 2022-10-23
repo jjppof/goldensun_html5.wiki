@@ -21,6 +21,8 @@ A Game Event always has to have the `type` property set to specify which type of
 
 By default, a game event when fired stops the Reveal psynergy. If you don't want this behavior, you can optionally set `keep_reveal` to `true`.
 
+If for some reason you want to start a game event deactivated, you can set the `active` optional property to `false`. You can use `"event_caller"` later to fire this event at an appropriate time.
+
 ## Event types
 
 ### `"add_item_to_party"` event:
