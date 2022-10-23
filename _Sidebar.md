@@ -8,6 +8,16 @@
   - [[Interactable objects (Map)]]
   - [[NPCs (Map)]]
   - [[Tile Events]]
+    - [Climb event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#climb-event)
+    - [Collision event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#collision-event)
+    - [Event trigger event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#event_trigger-event)
+    - [Ice slide event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#ice_slide-event)
+    - [Jump event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#jump-event)
+    - [Rope event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#rope-event)
+    - [Slider event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#slider-event)
+    - [Speed event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#speed-event)
+    - [Step event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#step-event)
+    - [Teleport event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#teleport-event)
 - [[Game Events]]
   - [Add item to party event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#add_item_to_party-event)
   - [Audio play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#audio_play-event)
