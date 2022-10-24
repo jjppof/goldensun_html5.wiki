@@ -148,3 +148,4 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`stop_climbing`** `[boolean]`: stops climbing after teleporting. Starts in the non-climbing mode (idle mode) in the target map. Optional property. Default value is `false`.
 * **`dest_collision_layer`** `[number]`: the destination collision layer. Optional property. Default value is `0`.
 * **`destination_direction`** `[number]`: the destination hero direction. Can be one of the following: `"right"`, `"left"`, `"up"` or `"down"`. Optional property. Default value is this event activation direction.
+* **`spiral_stair`** `[string]`: if this property is set, the hero will play an animation of going in or out of a spiral stair, depending on what's set in this property. Must be one of the following values: `"up"` (if going upstairs) or `"down"` (if going downstairs). Optional property.
