@@ -6,7 +6,7 @@ Database file for enemies parties. See an [example](https://github.com/jjppof/go
 * **`name`** `[string]`: the party name.
 * **`can_escape`** `[boolean]`: whether it can escape or not.
 * **`active_storage_key`** `[string]`: key name of a storage value. If this storage value is false, this party will never be picked by random battles.
-* **`djinn`** `[string]`: set this property with a djinni key name if this party represents a djinni that can be found on the world map. After winning this djinni, an animation to retrieve will start. Use this property with conjunction with `active_storage_key`.
+* **`djinn`** `[string]`: set this property with a djinni key name if this party represents a djinni that can be found on the world map. After winning this djinni, an animation to retrieve it will start. Use this property in conjunction with `active_storage_key`.
 * **`members`** `[array]`: the members of the party.
   * **`key`** `[string]`: the enemy key name.
   * **`min`** `[number]`: the min number of this enemy in the party.
