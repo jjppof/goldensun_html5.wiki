@@ -107,6 +107,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
     * `"equip_curse"`
     * `"haunt"`
   * **`turns_quantity`** `[number]`: the number of battle turns this effect will last.
+  * **`expression`** `[string]`: a math expression to be used instead of `operator` property. `x` is the variable that holds a property value or a direct value. Optionally, you can use `r` variable to be replaced by a random number between 0 and 1. Example of an expression: `"r * (x + 50) / (x + 100)"`.
   * **`variation_on_final_result`** `[boolean]`: if true, adds variation between 0-3 to the effect final result value.
   * **`usage`** `[string]`: how this effect is going to be applied, it can be (default is `"not_apply"`):
     * `"not_apply"`
