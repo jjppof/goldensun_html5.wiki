@@ -40,4 +40,17 @@ The `"classes"` section is an array of objects with the class info.
 * **`ability_level_pairs`** `[array]`: an array of abilities that this class offers.
   * **`ability`** `[string]`: the ability key_name.
   * **`level`** `[number]`: the level that the char must be to have this ability.
+* **`vulnerabilities`** `[array]`: the vulnerabilities that this class has.
+  * **`chance`** `[number]`: this value will be used in the final chance of ailment success formula.
+  * **`status_key_name`** `[string]`: the status key name, it can be:
+    * `"delusion"`
+    * `"stun"`
+    * `"sleep"`
+    * `"seal"`
+    * `"death_curse`
+    * `"downed"`
+    * `"poison"`
+    * `"venom"`
+    * `"equip_curse"`
+    * `"haunt"`
 
