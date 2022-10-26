@@ -22,8 +22,8 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
     * `"downed_front"`
     * For more directions types, check the Isaac example.
   * **`frames_number`** `[number|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify the number of frames it has. But, if all positions have the same number of frames, just specify a number for it.
-  * **`frame_rate`** `[number|array|array of array]`: the positions frame rate. If all positions animations has the same frame rate, just set a number for it. If each position has a different frame rate, set it as an array with the position property array length indicating a frame rate for each position. If each frame of a position animation has a different frame rate, but all the positions follow the same pattern, set it as an array of array containing the a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all positions have different patterns of frame rate, set it as an array with positions length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 positions of 3 frames).
-  * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
+  * **`frame_rate`** `[number|array|array of array]`: the positions frame rate. If all positions animations have the same frame rate, just set a number for it. If each position has a different frame rate, set it as an array with the position property array length indicating a frame rate for each position. If each frame of a position animation has a different frame rate, but all the positions follow the same pattern, set it as an array of an array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all positions have different patterns of frame rate, set it as an array with positions length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 positions of 3 frames).
+  * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `positions` property array, for each position, specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
 * **`level`** `[number]`: starting level of the char.
 * **`turns`** `[number]`: enemy battle turns count.
 * **`max_hp`** `[number]`: enemy max HP value.
@@ -51,22 +51,21 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
     * **`jupiter`** `[number]`: base jupiter resistance of the enemy.
 * **`coins_reward`** `[number]`: number of coins rewarded after battle.
 * **`item_reward`** `[string]`: item key name that is given as reward.
-* **`item_reward_chance`** `[number]`: chance of receiving an item as reward, values between 0 and 1.
-* **`exp_reward`** `[number]`: experience given as reward after the battle.
+* **`item_reward_chance`** `[number]`: chance of receiving an item as a reward, values between 0 and 1.
+* **`exp_reward`** `[number]`: experience given as a reward after the battle.
 * **`battle_scale`** `[number]`: this enemy battle sprite scale factor, 0 is 0%, 1 is 100%.
 * **`battle_shadow_key`** `[string]`: the shadow key in `assets\images\spritesheets\battle\battle_shadows.json`.
 * **`status_sprite_shift`** `[number]`: the shift from the enemy sprite top that will be applied to the status sprite.
 * **`battle_animations_variations`** `[object]`: whether this enemy has a battle animation variation for an ability.
-  * **`{[ability key name]`** : **`[battle animation key name]}`**: create one of this pair for each variation.
+  * **`{[ability key name]`**: **`[battle animation key name]}`**: create one of this pair for each variation.
 * **`items`** `[array]`: items that this enemy has.
   * **`key_name`** `[string]`: the item key name.
   * **`quantity`** `[number]`: the quantity of this item.
-  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this item. This is a free value which is going to be normalized with the other `use_weight`s.
+  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this item. This is a free value that is going to be normalized with the other `use_weight`s.
 * **`abilities`** `[array]`: abilities that this enemy has.
   * **`key_name`** `[string]`: the ability key name.
-  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this ability. This is a free value which is going to be normalized with the other `use_weight`s.
+  * **`use_weight`** `[number]`: the weight used to calculate the chance of using this ability. This is a free value that is going to be normalized with the other `use_weight`s.
 * **`vulnerabilities`** `[array]`: the vulnerabilities that this enemy has.
-  * **`type`** `[string]`: if its a temporary status or a permanent status, it can be `"temporary_status"` or `"permanent_status"`.
   * **`chance`** `[number]`: this value will be used in the final chance of ailment success formula.
   * **`status_key_name`** `[string]`: the status key name, it can be:
     * `"delusion"`
