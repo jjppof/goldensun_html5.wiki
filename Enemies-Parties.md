@@ -12,4 +12,4 @@ Database file for enemies parties. See an [example](https://github.com/jjppof/go
   * **`key`** `[string]`: the enemy key name.
   * **`min`** `[number]`: the min number of this enemy in the party.
   * **`max`** `[number]`: the max number of this enemy in the party.
-  * **`hue_angle`** `[number]`: the hue shift angle for this member. Optional property. Default value is 0.
+  * **`hue_angle`** `[number]`: the hue shift angle for this member. Values between 0 and 6.28 (2 * PI). Optional property. Default value is 0.
