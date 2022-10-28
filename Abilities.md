@@ -110,13 +110,9 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * **`expression`** `[string]`: a math expression to be used instead of `operator` property. `x` is the variable that holds a property value or a direct value. Optionally, you can use `r` variable to be replaced by a random number between 0 and 1. Example of an expression: `"r * (x + 50) / (x + 100)"`.
   * **`variation_on_final_result`** `[boolean]`: if true, adds variation between 0-3 to the effect final result value.
   * **`usage`** `[string]`: how this effect is going to be applied, it can be (default is `"not_apply"`):
-    * `"not_apply"`
-    * `"on_use"`
-    * `"on_take"`
-    * `"battle_round_start"`
-    * `"battle_round_end"`
-    * `"player_turn_start"`
-    * `"player_turn_end"`
+    * `"not_apply"`: don't use this abilities effects.
+    * `"on_use"`: the effect will be applied on ability cast.
+    * `"battle_round_end"`: the effect will be applied on battle round end.
   * **`on_caster`** `[boolean]`: if true, the effect will be applied to the caster.
   * **`relative_to_property`** `[string]`: apply a quantity relative to another chart stat different from the one specified in the type. It can be:
     * `"max_hp"`
