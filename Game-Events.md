@@ -323,7 +323,8 @@ This event type manages item-get through standard chests or boxes, pots, etc. It
 * **`custom_init_text`** `[string]`: the initial dialog text that will be shown when interacting with the chest. Optional property. Default value is for standard chests.
 * **`no_chest`** `[boolean]`: if false, the engine will assume that the NPC that originated this event is a standard chest. Optional property. Default value is `false`.
 * **`hide_on_finish`** `[boolean]`: if true, the NPC that originated this event will be hidden. Optional property. Default value is `false`.
-* **`finish_events`** `[array]`: a list of Game Events that will be fired when the entire process is done. Optional property.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the entire process is done and the party received the item. Optional property.
+* **`inventory_full_events`** `[array]`: a list of Game Events that will be fired when the inventory of all party is full. Optional property.
 
 #### Examples
 
