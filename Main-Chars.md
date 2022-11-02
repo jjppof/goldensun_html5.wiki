@@ -36,8 +36,8 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
 * **`djinn`** `[array]`: array of the initial djinni key names.
 * **`items`** `[array]`: array of the initial items.
   * **`key_name`** `[string]`: item key name.
-  * **`quantity`** `[number]`: the item quantity.
-  * **`equipped`** `[boolean]`: whether the item is equipped or not.
+  * **`quantity`** `[number]`: the item quantity. Optional property. Default value is `1`.
+  * **`equipped`** `[boolean]`: whether the item is equipped or not. Optional property. Default value is `false`.
 * **`battle_animations_variations`** `[object]`: whether this char has a battle animation variation for an ability.
   * **`{[ability key name]`** : **`[battle animation key name]}`**: create one of this pair for each variation.
 * **`weapons_sprites`** `[object]`: an object of objects describing the weapons sprites of this NPC. The key of each internal object should be the weapon type:
