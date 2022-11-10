@@ -4,7 +4,7 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
 
 * **`key_name`** `[string]`: enemy unique key_name.
 * **`name`** `[string]`: enemy name.
-* **`battle_spritesheet`** `[object]`: battle spritesheet/animation info.
+* **`battle_spritesheet`** `[object|string]`: battle spritesheet/animation info. If you want this enemy to use the same spritesheet/animation info as another enemy, set this property as a string indicating the reference enemy key name.
   * **`spritesheet`** `[object]`: object containing this enemy spritesheet info.
     * **`json`** `[string]`: relative path to the spritesheet json file.
     * **`image`** `[string]`: relative path to the spritesheet image file.
