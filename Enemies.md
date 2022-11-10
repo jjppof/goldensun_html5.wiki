@@ -5,9 +5,10 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
 * **`key_name`** `[string]`: enemy unique key_name.
 * **`name`** `[string]`: enemy name.
 * **`battle_spritesheet`** `[object]`: battle spritesheet/animation info.
-  * **`spritesheet`** `[string]`: relative path to the spritesheet json file.
-  * **`spritesheet_img`** `[string]`: relative path to the spritesheet image file.
-  * **`positions`** `[array]`: all the available battle positions that this spritesheet covers, it can be:
+  * **`spritesheet`** `[object]`: object containing this enemy spritesheet info.
+    * **`json`** `[string]`: relative path to the spritesheet json file.
+    * **`image`** `[string]`: relative path to the spritesheet image file.
+  * **`animations`** `[array]`: all the available battle positions that this spritesheet covers, it can be:
     * `"attack_back"`
     * `"attack_front"`
     * `"back"`
@@ -21,7 +22,7 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
     * `"downed_back"`
     * `"downed_front"`
     * For more directions types, check the Isaac example.
-  * **`frames_number`** `[number|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify the number of frames it has. But, if all positions have the same number of frames, just specify a number for it.
+  * **`frames_count`** `[number|array]`: if it's an array, it has to have the same length as `positions` property array, for each position specify the number of frames it has. But, if all positions have the same number of frames, just specify a number for it.
   * **`frame_rate`** `[number|array|array of array]`: the positions frame rate. If all positions animations have the same frame rate, just set a number for it. If each position has a different frame rate, set it as an array with the position property array length indicating a frame rate for each position. If each frame of a position animation has a different frame rate, but all the positions follow the same pattern, set it as an array of an array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all positions have different patterns of frame rate, set it as an array with positions length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 positions of 3 frames).
   * **`loop`** `[boolean|array]`: if it's an array, it has to have the same length as `positions` property array, for each position, specify if the animation is going to loop or not. But, if all positions have the same behavior, just specify a boolean for it.
 * **`level`** `[number]`: starting level of the char.
