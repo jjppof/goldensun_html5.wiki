@@ -10,7 +10,6 @@ This file must contain an object. Example:
   "value_2_key_name": "abcd",
   "value_3_key_name": true,
   "value_4_key_name": {"x": 21, "y": 44},
-  "...": "..."
 }
 ```
 
