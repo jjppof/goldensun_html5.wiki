@@ -26,6 +26,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
 * **`effects_outside_battle`** `[boolean]`: if true, this ability can also be used outside battle.
 * **`is_battle_ability`** `[boolean]`: if true, this ability can be used in battle.
 * **`is_field_psynergy`** `[boolean]`: if true, this ability can be used in the world.
+* **`affects_downed`** `[boolean]`: if true, this ability will affect downed chars. Default is `false`.
 * **`ability_category`** `[string]`: the category of this ability, it can be:
   * `"psynergy"`
   * `"djinn"`
