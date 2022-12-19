@@ -73,6 +73,9 @@ The characters are placed along an ellipse. For the following properties, consid
 * **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture) of a sprite that has its movement bound to this ellipse. Default value: 3.2. Same properties as `x_sequence` plus the one below.
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
 
+* **`center_shift_sequence`** `[array]`: this property controls how far a fighter sprite will be from the center of the stage. Default value: 0. Same properties as `x_sequence` plus the one below.
+  * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
+
 * **`stage_angle_sequence`** `[array]`: controls the rotation of the stage in rad. Default position value is 0.7551327.
   * **`start_delay`** `[number]`: the initial delay in ms to this action takes place. The delay is always relative to the previous action.
   * **`to`** `[number|string]`: the value you're targeting. It can also be `"default"` to return to default position or `"cast_position"` to go to the cast position (allies or opponent, it depends on who is casting).
