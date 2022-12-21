@@ -123,7 +123,5 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
     * `"agility"`
     * `"luck"`
     * Or any other char stat/property.
-  * **`effect_msg`** `[string]`: show a specific log message when the effect is successful. It can be:
-    * `"aura"`: _A protective aura encircles {target}_
-    * `"double"`: _And it got doubled!_
+  * **`custom_msg`** `[string]`: defines a custom msg to be logged. Use `${TARGET}` and/or `${CASTER}` to display target and caster names, respectively.
   * **`show_msg`** `[boolean]`: if false, there won't be a battle log message.
