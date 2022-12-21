@@ -105,6 +105,12 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
 
+* **`sfx_sequence`** `[array]`: plays an sfx during the battle animation.
+  * **`sfx_key`** `[string]`: the sfx key to be played.
+  * **`start_delay`** `[number]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start.
+  * **`position_shift`** `[number]`: the amount of time in seconds to initially cut this sfx. Optional property.
+  * **`volume`** `[number]`: the volume of the sfx to be executed. Optional property. Default is 1.
+
 * **`tint_sequence`** `[array]`: tint a sprite.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
@@ -121,6 +127,10 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`filter`** `[string]`: The key name of your custom filter.
    * **`value`** `[?]`: The custom value.
+
+#### Common properties for all sequences:
+
+* **`ignore_if_dodge`** `[boolean]`: is true, this animation sequence will be ignored. Optional property. Default is `false`.
 
 #### Some builtin custom filters:
 * `flame`: flame coloring the sprite. Value is boolean. True if you want to activate.
