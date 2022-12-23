@@ -79,3 +79,7 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
     * `"venom"`
     * `"equip_curse"`
     * `"haunt"`
+* **`weight_pick_random_ability`** `[number]`: when picking an ability during a battle, it sets the importance of picking an ability that doesn't heal HP nor cure an ailment. Optional property. Default value is `1.0`.
+* **`weight_recover_ailment`** `[number]`: when picking an ability during a battle, it sets the importance of picking an ability that cures an ailment. Optional property. Default value is `1.0`.
+* **`weight_recover_hp`** `[number]`: when picking an ability during a battle, it sets the importance of picking an ability that heals HP. Optional property. Default value is `1.0`.
+* **`change_target_weaker`** `[number]`: when picking an ability during a battle, it sets the chance of targeting an enemy with the lowest HP. Choose values between 0 and 1. Optional property. Default value is `0.5`.
