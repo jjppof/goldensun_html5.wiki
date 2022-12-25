@@ -21,6 +21,9 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
   * **`tile_position`** `[object]`: the target tile position where the hero will be.
     * **`x`** `[number]`: the x tile position.
     * **`y`** `[number]`: the y tile position.
+* **`battle_bgms`** `[object]`: this object holds the bgm keys for random map battles. The key of this object is the char key and the value is the bgm key. When your party header is a key in this object, the correspondent bgm will be played. You must at least define in this object the `"default"` key, so if the engine doesn't find a char in this list, it will pick the default bgm.
+  * **`default`** `[string]`: a bgm key. Required.
+  * **`[char key]`** `[string]`: a bgm key. Optional.
 * **`default_inputs`** `[object]`: the game input map. GBA -> Keyboard.
   * **`LEFT`** `[string]`: GBA left button.
   * **`RIGHT`** `[string]`: GBA right button.
