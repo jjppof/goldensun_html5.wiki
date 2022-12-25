@@ -53,7 +53,7 @@ Starts a battle.
 * **`enemy_party_key`** `[string]`: the enemy party key name. Required property.
 * **`return_to_sanctum`** `[boolean]`: if true, the hero will return to the last visited sanctum after battle defeat. Optional property. Default value is `true`.
 * **`bgm`** `[string]`: the battle bgm key. Required property.
-* **`reset_previous_bgm`** `[string]`: if true, the previous bgm will be restarted after the battle finishes. Optional property. Default value is `true`.
+* **`reset_previous_bgm`** `[boolean]`: if true, the previous bgm will be restarted after the battle finishes. Optional property. Default value is `true`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the battle finishes. Optional property.
 
 ### `"branch"` event:
