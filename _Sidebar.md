@@ -77,6 +77,7 @@
 - Databases
   - [[Abilities]]
   - [[Battle animations]]
+  - [[BGMs]]
   - [[Classes]]
   - [[Djinn]]
   - [[Enemies]]
