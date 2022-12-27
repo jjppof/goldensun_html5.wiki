@@ -787,6 +787,15 @@ Game event to get psynergy stones. The psynergy stone must be an NPC with `"psyn
 
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the stone shatters. Optional property.
 
+### `"set_char_visibility"` event:
+
+Controls a char sprite visibility.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`visible`** `[boolean]`: if true, the char will be visible. Required property.
+
 ### `"set_char_collision"` event:
 
 Controls a char collision body. Enables, disables, or destroys it.
