@@ -66,6 +66,7 @@
   - [Permanent status event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#permanent_status-event)
   - [Psynergy stone event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#psynergy_stone-event)
   - [Set char collision event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_char_collision-event)
+  - [Set char visibility event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_char_visibility-event)
   - [Set io collision event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_io_collision-event)
   - [Set party coins event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_party_coins-event)
   - [Set value event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_value-event)
