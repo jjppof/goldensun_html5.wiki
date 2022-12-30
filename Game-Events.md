@@ -849,7 +849,8 @@ Sets many kinds of values in the engine. The values to be set can be storage val
     * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
     * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
     * **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if setting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
-* **`check_npc_storage_values`** `[boolean]`: if true, will force the storage values update of the NPC that originated this event. Optional property. Default is `false`.
+* **`check_npc_storage_values`** `[boolean]`: if true, will force the storage values update of the NPC that originated this event or specified in `npc_label` property. Optional property. Default is `false`.
+* **`npc_label`** `[string]`: the NPC unique key name to have its storage values checked if `check_npc_storage_values` is true. Optional property.
 
 ### `"storage_change"` event:
 
