@@ -581,6 +581,12 @@ Fires another Game Event.
 * **`event_label`** `[string]`: the unique key name of the Game Event you want to fire. Required property.
 * **`activate_event_before`** `[boolean]`: whether you want to activate the target event before firing it. Optional property. Default value is `true`.
 
+### `"events_holder"` event:
+
+This is just an event that holds other events. When this event gets fired, all the events here held will be also fired.
+
+* **`events`** `[array]`: a list of Game Events that will be fired when this one is fired. Required property.
+
 ### `"face_direction"` event:
 
 Sets a direction for a char to face.
