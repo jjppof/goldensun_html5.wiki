@@ -54,7 +54,10 @@ Starts a battle.
 * **`return_to_sanctum`** `[boolean]`: if true, the hero will return to the last visited sanctum after battle defeat. Optional property. Default value is `true`.
 * **`bgm`** `[string]`: the battle bgm key. Required property.
 * **`reset_previous_bgm`** `[boolean]`: if true, the previous bgm will be restarted after the battle finishes. Optional property. Default value is `true`.
-* **`finish_events`** `[array]`: a list of Game Events that will be fired when the battle finishes. Optional property.
+* **`victory_events`** `[array]`: a list of Game Events that will be fired when the battle finishes with victory after the fadeout. Optional property.
+* **`defeat_events`** `[array]`: a list of Game Events that will be fired when the battle finishes with defeat after the fadeout. Optional property.
+* **`before_fade_victory_events`** `[array]`: a list of Game Events that will be fired when the battle finishes with victory before the fadeout. Optional property.
+* **`before_fade_defeat_events`** `[array]`: a list of Game Events that will be fired when the battle finishes with defeat before the fadeout. Optional property.
 
 ### `"branch"` event:
 
