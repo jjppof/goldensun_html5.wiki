@@ -8,12 +8,13 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`label`** `[string]`: a unique key name for this npc instance.
 * **`npc_type`** `[string]`: the type of the npc, it can be `"normal"`, `"inn"`, `"shop"`, `"healer"` or `"sprite"`.
 * **`storage_keys`** `[object]`: some properties can also be set by storage values. The properties specified on this `storage_keys` property override the other ones.
+    * **`active`**: `[storage_key_name]`: whether this NPC is active or not.
     * **`position`**: `[storage_key_name]`: the `x` and `y` position of this NPC.
     * **`action`**: `[storage_key_name]`: the NPC action, examples: `"idle"`, `"walk"`, `"dash"`...
     * **`animation`**: `[storage_key_name]`: the NPC animation, examples `"right"`, `"up"`, `"down"`...
     * **`base_collision_layer`**: `[storage_key_name]`: see `base_collision_layer` in this doc to see what this property does.
     * **`affected_by_reveal`**: `[storage_key_name]`: see `affected_by_reveal` in this doc to see what this property does.
-    * **`visible`**: `[storage_key_name]`: see `visible` in this doc to see what this property does.
+    * **`visible`**: `[storage_key_name]`: whether this NPC is visible or not.
     * **`movement_type`**: `[storage_key_name]`: see `movement_type` in this doc to see what this property does.
     * **`move_freely_in_event`**: `[storage_key_name]`: see `move_freely_in_event` in this doc to see what this property does.
 * **`active`** `[boolean]`: if true, this npc is enabled, it will be shown on the map and also be able to interact with. Default is `true`.
