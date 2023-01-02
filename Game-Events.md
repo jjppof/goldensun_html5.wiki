@@ -590,6 +590,15 @@ This is just an event that holds other events. When this event gets fired, all t
 
 * **`events`** `[array]`: a list of Game Events that will be fired when this one is fired. Required property.
 
+### `"events_loop"` event:
+
+Will repeatedly fire a list of events at the end of a given interval. This event will only stop firing the events if it's deactivated or destroyed.
+
+* **`interval`** `[number]`: the loop interval in ms. Required property.
+* **`events`** `[array]`: a list of Game Events that will be fired. Required property.
+
+* **`events`** `[array]`: a list of Game Events that will be fired when this one is fired. Required property.
+
 ### `"face_direction"` event:
 
 Sets a direction for a char to face.
