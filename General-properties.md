@@ -14,7 +14,7 @@ Here is the description of the general properties of maps, layers, objects, and 
   * **`tile_position`** `[object]`: the target x and y tile position for the hero to be when teleporting in case of battle defeat.
     * **`x`** `[number]`: the tile x position destination.
     * **`y`** `[number]`: the tile y position destination.
-* **`retreat_data`** `[object]`: the object containing the Retreat psynergy data.
+* **`retreat_data`** `[array]`: an array of objects containing the Retreat psynergy data. Your map may have multiple entrance points. Set one object per entrance point, the engine will pick the correct one automatically.
   * **`x`** `[number]`: the tile x position to retreat.
   * **`y`** `[number]`: the tile y position to retreat.
   * **`collision_layer`** `[number]`: the destination collision layer to retreat.
