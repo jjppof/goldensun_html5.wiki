@@ -49,6 +49,8 @@
   - [Emoticon event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#emoticon-event)
   - [Event activation event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#event_activation-event)
   - [Event caller event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#event_caller-event)
+  - [Event holder event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#events_holder-event)
+  - [Event loop event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#events_loop-event)
   - [Face direction event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#face_direction-event)
   - [Flame char event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#flame_char-event)
   - [Generic sprite event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#generic_sprite-event)
