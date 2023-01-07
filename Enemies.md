@@ -54,6 +54,7 @@ Database file for enemies. See an [example](https://github.com/jjppof/goldensun_
 * **`item_reward`** `[string]`: item key name that is given as reward.
 * **`item_reward_chance`** `[number]`: chance of receiving an item as a reward, values between 0 and 1.
 * **`exp_reward`** `[number]`: experience given as a reward after the battle.
+* **`defeat_voice`** `[string]`: the sfx key name to be played when this enemy is defeated. Optional property.
 * **`battle_scale`** `[number]`: this enemy battle sprite scale factor, 0 is 0%, 1 is 100%.
 * **`battle_shadow_key`** `[string]`: the shadow key in `assets\images\spritesheets\battle\battle_shadows.json`.
 * **`status_sprite_shift`** `[number]`: the shift from the enemy sprite top that will be applied to the status sprite.
