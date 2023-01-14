@@ -146,8 +146,8 @@ Now you just need to register your map in `maps_db.json`, you can check details 
     "path": "assets/sounds/bgm/little_madra.ogg"
   },
   "tileset_files": {
-    "image": "assets/images/maps/madra/madra.png",
-    "json": "assets/images/maps/madra/my_map.json"
+    "image": "assets/images/tilesets/madra.png",
+    "json": "assets/maps/madra/my_map.json"
   }
 }
 ```
