@@ -96,7 +96,7 @@ Third collision layer example, I used a polygon and a rectangle:
 
 ### Adding Tile Events
 
-In order to jump from one house to another and also climb the ladder, is necessary to add some tile events. Tile Events can be set through Map Custom properties. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/%5BMap%5D-Tile-Events).
+In order to jump from one house to another and also climb the ladder, is necessary to add some tile events. Tile Events can be set through Map Custom properties. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events).
 
 For this example I will place the following events (J for Jump Event, C for Climb Event, a total of 14 events):
 
@@ -152,7 +152,7 @@ Now you just need to register your map in `maps_db.json`, you can check details 
 }
 ```
 
-Setup your `init.json` to start in this map and have fun:
+Setup your [`init.json`](https://github.com/jjppof/goldensun_html5/wiki/Game-initialization-settings) to start in this map and have fun:
 
 [[assets/map_tutorial/demo.gif]]
 
