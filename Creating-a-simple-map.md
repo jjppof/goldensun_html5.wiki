@@ -64,7 +64,7 @@ For this tutorial, I created this mini-map:
 
 ### Layers over PC setup
 
-Set the `over` custom property for the layers that are over the player character. In my example, layers `trees_over` and `buildings_over` will have this property. Since it's ok for `trees_over` always be over the player character, I can create `over` property as a boolean type and check it:
+Set the `over` custom property for the layers that are over the player character. In my example, layers `trees_over` and `buildings_over` will have this property. Since it's ok for `trees_over` to always be over the player character, I can create `over` property as a boolean type and check it:
 
 [[assets/map_tutorial/trees_over_property.png]]
 
@@ -80,21 +80,25 @@ Use the following tools to manipulate objects in the map:
 
 [[assets/map_tutorial/object_tools.png]]
 
-GSHTML5 only supports rectangles, circles and polygons.
+GSHTML5 only supports rectangles, circles, and polygons.
 
 First collision layer example (I used circles and rectangles):
 
 [[assets/map_tutorial/col_layer_0.png]]
 
-Second collision layer example (I used a polygon). I colored the layer with red to make the difference more clear, but it has no effect in the game:
+Second collision layer for ladders. It's a good practice to have a separate layer for them. I colored the layer with red to make the difference more clear, but it has no effect in the game:
 
 [[assets/map_tutorial/col_layer_1.png]]
+
+Third collision layer example, I used a polygon and a rectangle:
+
+[[assets/map_tutorial/col_layer_2.png]]
 
 ### Adding Tile Events
 
 In order to jump from one house to another and also climb the ladder, is necessary to add some tile events. Tile Events can be set through Map Custom properties. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/%5BMap%5D-Tile-Events).
 
-For this example I will place the following events (J for Jump Event, C for Climb Event, total of 14 events):
+For this example I will place the following events (J for Jump Event, C for Climb Event, a total of 14 events):
 
 [[assets/map_tutorial/events.png]]
 
@@ -106,7 +110,7 @@ Example of a Jump Event:
   "x": 8,
   "y": 5,
   "activation_directions": "right",
-  "activation_collision_layers": 1
+  "activation_collision_layers": 2
 }
 ```
 
