@@ -119,3 +119,104 @@ The NPC can also perform a random walk. For this, you just need to add the follo
 The result:
 
 [[assets/npc_tutorial/random_walk.gif]]
+
+### Firing events
+
+You can also fire [Game Events](https://github.com/jjppof/goldensun_html5/wiki/Game-Events) when interacting with an NPC. For this example, we'll make Alex jump to the other house. In the below events sequence, Alex first tells what he's going to do, then he moves next to the gap, jumps it, walks a little bit more, then invites Isaac to also jump it. In these events, in order to identify Alex in the events, we added the `"label"` property. This property should receive a unique key name that only this NPC has, then we can safely refer to this NPC when defining the events.
+
+```json
+{
+  "key_name": "alex",
+  "x": 6,
+  "y": 6,
+  "animation": "down",
+  "label": "alex",
+  "base_collision_layer": 2,
+  "movement_type": "idle",
+  "events": [
+    {
+      "type": "dialog",
+      "dialog_info": {
+        "text": "Let's try to jump this gap!"
+      },
+      "npc_hero_reciprocal_look": true,
+      "reset_reciprocal_look": false,
+      "finish_events": [
+        {
+          "type": "move",
+          "is_npc": false,
+          "dash": false,
+          "dest": {
+            "x": 5,
+            "y": 7
+          },
+          "finish_events": [{
+            "type": "face_direction",
+            "is_npc": false,
+            "direction": "right"
+        }]
+        },{
+          "type": "move",
+          "is_npc": true,
+          "npc_label": "alex",
+          "dash": false,
+          "wait_after": 500,
+          "dest": {
+            "x": 8,
+            "y": 6
+          },
+          "finish_events": [
+            {
+              "type": "jump",
+              "is_npc": true,
+              "npc_label": "alex",
+              "jump_height": 16,
+              "duration": 150,
+              "dest": {
+                "tile_x": 10,
+                "tile_y": 6
+              },
+              "wait_after": 500,
+              "finish_events": [
+                {
+                  "type": "move",
+                  "is_npc": true,
+                  "npc_label": "alex",
+                  "dash": false,
+                  "dest": {
+                    "x": 12,
+                    "y": 6
+                  },
+                  "finish_events": [
+                    {
+                      "type": "face_direction",
+                      "is_npc": true,
+                      "npc_label": "alex",
+                      "direction": "left",
+                      "wait_after": 500,
+                      "finish_events": [
+                        {
+                          "type": "dialog",
+                          "dialog_info": {
+                            "text": "You should give it a try!"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+The result:
+
+[[assets/npc_tutorial/jump_event.gif]]
+
+This is the basics for NPCs. In order to have more examples, please check GSHTML5 default demo.
