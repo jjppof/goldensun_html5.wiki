@@ -95,3 +95,27 @@ The result:
 
 [[assets/npc_tutorial/talking_to_alex.png]]
 
+### Random walk
+
+The NPC can also perform a random walk. For this, you just need to add the following properties:
+
+```json
+{
+  "key_name": "alex",
+  "x": 6,
+  "y": 6,
+  "message": "This the NPC tutorial!",
+  "animation": "down",
+  "base_collision_layer": 2,
+  "movement_type": "random",
+  "max_distance": 16,
+  "step_duration": 10,
+  "wait_duration": 90,
+  "base_step": 4,
+  "step_max_variation": 2
+}
+```
+
+The result:
+
+[[assets/npc_tutorial/random_walk.gif]]
