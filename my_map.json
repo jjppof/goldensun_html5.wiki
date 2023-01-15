@@ -534,6 +534,7 @@
  "orientation":"orthogonal",
  "properties":
     {
+     "npc\/alex":"{\n  \"key_name\": \"alex\",\n  \"x\": 6,\n  \"y\": 6,\n  \"animation\": \"down\",\n  \"label\": \"alex\",\n  \"base_collision_layer\": 2,\n  \"movement_type\": \"idle\",\n  \"events\": [\n    {\n      \"type\": \"dialog\",\n      \"dialog_info\": {\n        \"text\": \"Let's try to jump this gap!\"\n      },\n      \"npc_hero_reciprocal_look\": true,\n      \"reset_reciprocal_look\": false,\n      \"finish_events\": [\n        {\n          \"type\": \"move\",\n          \"is_npc\": false,\n          \"dash\": false,\n          \"dest\": {\n            \"x\": 5,\n            \"y\": 7\n          },\n          \"finish_events\": [{\n            \"type\": \"face_direction\",\n            \"is_npc\": false,\n            \"direction\": \"right\"\n        }]\n        },{\n          \"type\": \"move\",\n          \"is_npc\": true,\n          \"npc_label\": \"alex\",\n          \"dash\": false,\n          \"wait_after\": 500,\n          \"dest\": {\n            \"x\": 8,\n            \"y\": 6\n          },\n          \"finish_events\": [\n            {\n              \"type\": \"jump\",\n              \"is_npc\": true,\n              \"npc_label\": \"alex\",\n              \"jump_height\": 16,\n              \"duration\": 150,\n              \"dest\": {\n                \"tile_x\": 10,\n                \"tile_y\": 6\n              },\n              \"wait_after\": 500,\n              \"finish_events\": [\n                {\n                  \"type\": \"move\",\n                  \"is_npc\": true,\n                  \"npc_label\": \"alex\",\n                  \"dash\": false,\n                  \"dest\": {\n                    \"x\": 12,\n                    \"y\": 6\n                  },\n                  \"finish_events\": [\n                    {\n                      \"type\": \"face_direction\",\n                      \"is_npc\": true,\n                      \"npc_label\": \"alex\",\n                      \"direction\": \"left\",\n                      \"wait_after\": 500,\n                      \"finish_events\": [\n                        {\n                          \"type\": \"dialog\",\n                          \"dialog_info\": {\n                            \"text\": \"You should give it a try!\"\n                          }\n                        }\n                      ]\n                    }\n                  ]\n                }\n              ]\n            }\n          ]\n        }\n      ]\n    }\n  ]\n}\n",
      "tile_event\/climb_left_01":"{\n\"type\": \"climb\",\n\"x\": 7,\n\"y\": 10,\n\"activation_directions\": \"up\",\n\"activation_collision_layers\": 0,\n\"change_to_collision_layer\": 1\n}",
      "tile_event\/climb_left_02":"{\n\"type\": \"climb\",\n\"x\": 7,\n\"y\": 9,\n\"activation_directions\": \"down\",\n\"activation_collision_layers\": 1,\n\"change_to_collision_layer\": 0\n}",
      "tile_event\/climb_left_03":"{\n\"type\": \"climb\",\n\"x\": 7,\n\"y\": 8,\n\"activation_directions\": \"up\",\n\"activation_collision_layers\": 1,\n\"change_to_collision_layer\": 2\n}",
@@ -551,6 +552,7 @@
     },
  "propertytypes":
     {
+     "npc\/alex":"string",
      "tile_event\/climb_left_01":"string",
      "tile_event\/climb_left_02":"string",
      "tile_event\/climb_left_03":"string",
@@ -573,7 +575,7 @@
         {
          "columns":11,
          "firstgid":1,
-         "image":"assets\/madra.png",
+         "image":"assets\/images\/tilesets\/madra.png",
          "imageheight":544,
          "imagewidth":176,
          "margin":0,
