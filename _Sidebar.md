@@ -1,7 +1,7 @@
 - [[Home]]
 - Tutorials
-  - [[Creating a simple map]]
   - [[Creating spritesheets with Texture Packer or Free texture packer]]
+  - [[Creating a simple map]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
