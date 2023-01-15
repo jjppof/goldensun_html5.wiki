@@ -71,5 +71,27 @@ So any time we add an Alex NPC in a map, by default, this NPC will have the abov
 
 ### Instantiating an NPC
 
-Now that you registered the NPC, it's time to add it to a map. In order to do so, you need to open the map file you want to add the NPC on Tiled. Once you opened it, click on `Map > Map Properties...`, then add a new map property of type script with the following key name: `npc/alex`. The engine will know that this property is to create an NPC because its key name starts with `npc/`.
+Now that you registered the NPC, it's time to add it to a map. In order to do so, you need to open the map file you want to add the NPC on Tiled. Once you opened it, click on `Map > Map Properties...` (steps 1 and 2), then add a new map property (step 3) of type `string` (step 4) with the following key name: `npc/alex` (Step 5). The engine will know that this property is to create an NPC because its key name starts with `npc/`. Press OK to confirm (step 6).
+
+[[assets/npc_tutorial/create_map_prop.png]]
+
+#### Setting NPC instance unique properties
+
+We'll now set the value of the `npc/alex` property. It expects a json object containing the unique properties of this NPC you're adding to this map, like position in map, interaction message, animation, etc. The full list of these options can be found [here](https://github.com/jjppof/goldensun_html5/wiki/NPCs-%28Map%29). For this NPC, we'll only add the following:
+
+```json
+{
+  "key_name": "alex",
+  "x": 6,
+  "y": 6,
+  "movement_type": "idle",
+  "message": "This the NPC tutorial!",
+  "animation": "down",
+  "base_collision_layer": 2
+}
+```
+
+The result:
+
+[[assets/npc_tutorial/talking_to_alex.png]]
 
