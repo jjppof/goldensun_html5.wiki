@@ -69,6 +69,8 @@ Example for Alex:
 
 So any time we add an Alex NPC in a map, by default, this NPC will have the above settings.
 
+Please notice that here is where you define the spritesheets of this NPC and how these sprites will be animated. The `"actions"` property will hold each action available for this NPC, in the case of Alex in this example, we set `"walk"` and `"idle"`. Each action will have its own spritesheet files containing all the available directions, that are defined by `"animations"` property. The engine allows you to control whether those animations will loop or not, how long each frame will last, etc. You can find full details on these properties [here](https://github.com/jjppof/goldensun_html5/wiki/NPCs-%28DB%29).
+
 ### Instantiating an NPC
 
 Now that you registered the NPC, it's time to add it to a map. In order to do so, you need to open the map file you want to add the NPC on Tiled. Once you opened it, click on `Map > Map Properties...` (steps 1 and 2), then add a new map property (step 3) of type `string` (step 4) with the following key name: `npc/alex` (Step 5). The engine will know that this property is to create an NPC because its key name starts with `npc/`. Press OK to confirm (step 6).
