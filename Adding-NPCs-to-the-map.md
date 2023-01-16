@@ -221,4 +221,4 @@ The result:
 
 [[assets/npc_tutorial/jump_event.gif]]
 
-This is the basics for NPCs. In order to have more examples, please check GSHTML5 default demo.
+These are the basics for NPCs. In order to have more examples, please check GSHTML5 default demo.
