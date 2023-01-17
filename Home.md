@@ -4,7 +4,20 @@ Welcome to the **Golden Sun HTML5** wiki!
 
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
-Check the following tutorial in order to quick start using the engine: [[Creating a simple map]].
+### Introduction for users
+
+Once you downloaded the latest version [here](https://github.com/jjppof/goldensun_html5/releases), extract the zip file and go to the extracted directory. In order to start the engine, just execute `gshtml5.exe`.
+
+The engine content is totally controlled by what is inside `resources/app/assets` directory. Here you'll find tilesets, spritesheets, BGMs, SFXs, maps, and database info. On database files, you will define items, chars, NPCs, Interactable Objects, djinn, summons, etc. Any modification in this directory will automatically be reflected in the game after at least a single restart.
+
+When you download gshtml5, it already comes with the demo that's available online. Feel free to remove and keep what is relevant to your project. Please also modify as needed some initialization settings, you can check these settings [here](https://github.com/jjppof/goldensun_html5/wiki/Game-initialization-settings).
+
+In order to start editing the assets to create your game, please follow some tutorials:
+
+- [[Creating spritesheets with Texture Packer or Free texture packer]]
+- [[Creating a simple map]]
+- [[Adding NPCs to the map]]
+- [[Adding Interactable Objects to the map]]
 
 ### Introduction for developers
 
