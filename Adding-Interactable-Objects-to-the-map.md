@@ -1,6 +1,6 @@
 ## Adding Interactable Objects to the map
 
-This tutorial will show how to add Interactable Objects to a map in GSHTML5.
+This tutorial will show how to add Interactable Objects to a map in GSHTML5. Please notice that most of the necessary Interactable Objects are already defined in the main demo of this engine. So just copying and pasting them (or using the same database file) should be enough.
 
 ### Registering an Interactable Object in the engine
 
