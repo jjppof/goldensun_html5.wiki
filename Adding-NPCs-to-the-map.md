@@ -4,7 +4,7 @@ This tutorial will show how to add NPCs to a map in GSHTML5.
 
 ### Registering an NPC in the engine
 
-In order to add an NPC to the map, first, this NPC needs to be registered in the engine. This can be done by adding its basic info in the [`assets/dbs/npc_db.json`](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/npc_db.json) file. This file contains an array of objects, each object represents an NPC. So in order to register an NPC, just adding one more object to this array with NPC info is enough.
+In order to add an NPC to the map, first, this NPC needs to be registered in the engine. This can be done by adding its basic info in the [`assets/dbs/npc_db.json`](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/npc_db.json) file. This file contains an array of objects, each object represents an NPC. So in order to register an NPC, just adding one more object to this array with its info is enough.
 
 The info passed to this object will be common for each instance of this NPC you'll create in the maps you want to add it. So keep in mind that registering an NPC in this file doesn't mean you'll add an NPC somewhere, here you're just registering the NPC and setting its common settings that all instances will have by default. In this file, you'll set settings like spritesheet data, walk speed, collision body radius, sprite anchor point, voice sfx, key name, etc. The full list of these options can be found [here](https://github.com/jjppof/goldensun_html5/wiki/NPCs-%28DB%29).
 
