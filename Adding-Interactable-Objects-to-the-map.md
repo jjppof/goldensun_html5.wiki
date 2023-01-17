@@ -138,7 +138,7 @@ The result:
 
 Moving the pillars and jumping:
 
-[[assets/io_tutorial/moving_pillars.png]]
+[[assets/io_tutorial/moving_pillars.gif]]
 
 ### Frost pool example
 
@@ -205,6 +205,6 @@ Then add it in Tiled:
 
 The result:
 
-[[assets/io_tutorial/frost.png]]
+[[assets/io_tutorial/frost.gif]]
 
 These are the basics for IOs. In order to have more examples, please check GSHTML5 default demo.
