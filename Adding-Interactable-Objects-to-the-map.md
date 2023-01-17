@@ -60,3 +60,27 @@ Example of a standard pushable pillar:
 So any time we add a pushable pillar IO in a map, by default, this IO will have the above settings.
 
 Please notice that here is where you define the spritesheets of this IO and how these sprites will be animated. The `"actions"` property will hold each action/state available for this IO, in the case of push pillar in this example, we set only `"push_pillar"`. Each action will have its own spritesheet files containing all the available animations, that are defined by `"animations"` property. The engine allows you to control whether those animations will loop or not, how long each frame will last, etc. Please also notice that IOs can be accompanied by Tile Events in `"events"` property, in the case of a push pillar, it will have a `"jump"` event on top of it. You can find full details on these properties [here](https://github.com/jjppof/goldensun_html5/wiki/Interactable-objects-%28DB%29).
+
+## Adapting the map to add Interactable Objects
+
+For this tutorial, I'll be using the same map from _[[Creating a simple map]]_ tutorial, but with some modifications. I'll increase the gap between the houses, hence adapting the collision structure:
+
+[[assets/npc_tutorial/new_map.png]]
+
+Second collision layer:
+
+[[assets/npc_tutorial/second_col_layer.png]]
+
+Third collision layer:
+
+[[assets/npc_tutorial/third_col_layer.png]]
+
+In the third collision layer, I added a rectangular collision structure between the houses. I plan to add push pillars in this area between the houses, so the hero could jump from one house to the other through them. But in order for the jump system to work with flexibility (or work at all), this collision structure must be a polygon (not a rectangle) and needs to have the `split_polygon` property set to true. If this property is true, it will split this polygon into chunks of the size of a tile. By doing this, the engine knows how to disable or enable collision in a particular tile. In order to add this custom property in Tiled, select the collision layer where the structure is, select the polygon, then add a custom property for it of boolean type and with `split_polygon` name on `Custom Properties` pane. In order to set it to `true`, you need to check its checkbox:
+
+[[assets/npc_tutorial/split_polygon.png]]
+
+Here is the resulting structure:
+
+[[assets/npc_tutorial/split_polygon_result.png]]
+
+Now our map is ready to receive the pillars.
