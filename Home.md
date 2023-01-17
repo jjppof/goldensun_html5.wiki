@@ -1,7 +1,5 @@
 Welcome to the **Golden Sun HTML5** wiki!
 
-**Under construction! Things here may change!**
-
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
 ### Introduction for users
