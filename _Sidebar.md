@@ -3,6 +3,7 @@
   - [[Creating spritesheets with Texture Packer or Free texture packer]]
   - [[Creating a simple map]]
   - [[Adding NPCs to the map]]
+  - [[Adding Interactable Objects to the map]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
