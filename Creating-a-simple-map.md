@@ -94,6 +94,16 @@ Third collision layer example, I used a polygon and a rectangle:
 
 [[assets/map_tutorial/col_layer_2.png]]
 
+### Important tips
+
+* Avoid creating structures thinner than 1 tile.
+* Always try to snap the structures to the grid.
+  * Hold CTRL when creating a structure.
+  * Hold CTRL when moving a structure.
+  * Hold ATL when resizing a structure.
+* Avoid polygons structures with a lot of vertices.
+* Don't create multiple structures that result in overlapping edges.
+
 ### Adding Tile Events
 
 In order to jump from one house to another and also climb the ladder, is necessary to add some tile events. Tile Events can be set through Map Custom properties. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events).
