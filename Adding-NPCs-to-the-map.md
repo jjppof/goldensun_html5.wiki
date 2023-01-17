@@ -73,7 +73,7 @@ Please notice that here is where you define the spritesheets of this NPC and how
 
 ### Instantiating an NPC
 
-Now that you registered the NPC, it's time to add it to a map. In order to do so, you need to open the map file you want to add the NPC on Tiled. Once you opened it, click on `Map > Map Properties...` (steps 1 and 2), then add a new map property (step 3) of type `string` (step 4) with the following key name: `npc/alex` (Step 5). The engine will know that this property is to create an NPC because its key name starts with `npc/`. Press OK to confirm (step 6).
+Now that you registered the NPC, it's time to add it to a map. In order to do so, you need to open the map file you want to add the NPC on Tiled. Once you opened it, click on `Map > Map Properties...` (steps 1 and 2), then add a new map property (step 3) of type `string` (step 4) with the following key name: `npc/alex` (Step 5). The engine will know that this property is to create an NPC because its key name starts with `npc/`, and the `alex` after it could be any unique name that reminds the NPC you're creating. Press OK to confirm (step 6).
 
 [[assets/npc_tutorial/create_map_prop.png]]
 
