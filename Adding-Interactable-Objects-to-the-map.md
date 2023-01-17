@@ -65,22 +65,28 @@ Please notice that here is where you define the spritesheets of this IO and how 
 
 For this tutorial, I'll be using the same map from _[[Creating a simple map]]_ tutorial, but with some modifications. I'll increase the gap between the houses, hence adapting the collision structure:
 
-[[assets/npc_tutorial/new_map.png]]
+[[assets/io_tutorial/new_map.png]]
 
 Second collision layer:
 
-[[assets/npc_tutorial/second_col_layer.png]]
+[[assets/io_tutorial/second_col_layer.png]]
 
 Third collision layer:
 
-[[assets/npc_tutorial/third_col_layer.png]]
+[[assets/io_tutorial/third_col_layer.png]]
 
 In the third collision layer, I added a rectangular collision structure between the houses. I plan to add push pillars in this area between the houses, so the hero could jump from one house to the other through them. But in order for the jump system to work with flexibility (or work at all), this collision structure must be a polygon (not a rectangle) and needs to have the `split_polygon` property set to true. If this property is true, it will split this polygon into chunks of the size of a tile. By doing this, the engine knows how to disable or enable collision in a particular tile. In order to add this custom property in Tiled, select the collision layer where the structure is, select the polygon, then add a custom property for it of boolean type and with `split_polygon` name on `Custom Properties` pane. In order to set it to `true`, you need to check its checkbox:
 
-[[assets/npc_tutorial/split_polygon.png]]
+[[assets/io_tutorial/split_polygon.png]]
 
 Here is the resulting structure:
 
-[[assets/npc_tutorial/split_polygon_result.png]]
+[[assets/io_tutorial/split_polygon_result.png]]
 
 Now our map is ready to receive the pillars.
+
+### Instantiating an Interactable Object
+
+Now that you registered the IO and adapted the map, it's time to add it to a map. In order to do so, you need to open the map file you want to add the IO on Tiled. Once you opened it, click on `Map > Map Properties...` (steps 1 and 2), then add a new map property (step 3) of type `string` (step 4) with the following key name: `interactable_object/pillar_01` (Step 5). The engine will know that this property is to create an IO because its key name starts with `interactable_object/`, and the `pillar_01` after it could be any unique name that reminds the IO you're creating. Press OK to confirm (step 6).
+
+[[assets/io_tutorial/create_map_prop.png]]
