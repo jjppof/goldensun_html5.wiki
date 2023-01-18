@@ -100,7 +100,7 @@ Third collision layer example, I used a polygon and a rectangle:
 * Always try to snap the structures to the grid.
   * Hold CTRL when creating a structure.
   * Hold CTRL when moving a structure.
-  * Hold ATL when resizing a structure.
+  * Hold ALT when resizing a structure.
 * Avoid polygons structures with a lot of vertices.
 * Don't create multiple structures that result in overlapping edges.
 * Avoid edge inclination angles different than multiples of 45°.
