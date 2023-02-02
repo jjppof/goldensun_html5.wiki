@@ -4,7 +4,7 @@ In this tutorial, we'll be walking through how to add special types of NPC. Ther
 
 ### Healer
 
-In order to add a healer NPC, just setting the `"npc_type"` to `"healer"` is enough to setup a healer NPC when adding it to a map. Example:
+In order to add a healer NPC, just setting the `"npc_type"` to `"healer"` is enough when adding it to a map. Example:
 
 ```json
 {
