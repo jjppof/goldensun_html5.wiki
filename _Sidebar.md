@@ -5,6 +5,7 @@
   - [[Creating a simple map]]
   - [[Adding NPCs to the map]]
   - [[Adding Interactable Objects to the map]]
+  - [[Special NPCs]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
