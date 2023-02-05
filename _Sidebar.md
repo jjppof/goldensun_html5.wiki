@@ -93,7 +93,7 @@
   - [[Main Chars]]
   - [[Maps]]
   - [[NPCs (DB)]]
-  - [[Shop]]
+  - [[Shops]]
   - [[Shopkeep dialog]]
   - [[Storage]]
   - [[Summons]]
