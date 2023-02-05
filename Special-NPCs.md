@@ -115,6 +115,44 @@ Example of NPC:
 
 #### Docile djinn
 
+The below example is a configuration to get docile djinn, generally the djinn that are inside towns.
+
+```json
+{
+  "key_name": "mars_djinn",
+  "label": "ember_djinn",
+  "storage_keys": {
+    "active": "ember_djinn"
+  },
+  "x": 7,
+  "y": 15,
+  "npc_type": "normal",
+  "action": "idle",
+  "movement_type": "idle",
+  "base_collision_layer": 2,
+  "events": [
+    {
+      "type": "djinn_get",
+      "djinn_key": "ember",
+      "finish_events": [
+        {
+          "type": "set_value",
+          "event_value": {
+            "type": "storage",
+            "value": {
+              "key_name": "ember_djinn",
+              "value": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+This NPC is using two Game Events: `"djinn_get"` event and  `"set_value"` event. Notice that you need to have a storage value associated with this djinn so it will get permanently deactivated after it gets caught. See about storage values [here](https://github.com/jjppof/goldensun_html5/wiki/Storage).
+
 #### Aggressive djinn
 
 #### World map djinn
