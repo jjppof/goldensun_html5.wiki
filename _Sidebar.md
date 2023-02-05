@@ -93,6 +93,8 @@
   - [[Main Chars]]
   - [[Maps]]
   - [[NPCs (DB)]]
+  - [[Shop]]
+  - [[Shopkeep dialog]]
   - [[Storage]]
   - [[Summons]]
 - Code reference
