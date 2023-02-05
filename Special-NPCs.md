@@ -64,11 +64,60 @@ Example of NPC:
 
 ### Shop
 
+In order to add a shop NPC, you not only need to set `"npc_type"` to `"shop"` when adding it to a map but also register a shop in `assets\dbs\shops_db.json` db file. This file will hold information of all shops you'll have in your game, each shop has its own unique key name. Use this key name in the `"shop_key"` property when adding an NPC to the map.
+
+Example of `assets\dbs\shops_db.json`:
+
+```json
+[
+  {
+    "key_name": "madra_test_shop",
+    "dialog_key": "female_medicine_shopkeep_00",
+    "shop_type": "general_shop",
+    "item_list": [
+      {
+        "key_name": "herb",
+        "quantity": -1
+      },
+      {
+        "key_name": "cookie",
+        "quantity": 3
+      },
+      {
+        "key_name": "cotton_shirt",
+        "quantity": -1
+      }
+    ]
+  }
+]
+```
+
+Notice that before setting the shop db, you need to set the shopkeep dialogs db in `assets\dbs\shopkeep_dialog_db.json`. This file will contain the dialogs of the shopkeep, so you can just reference this set of dialogs in the `"dialog_key"` property. See details [here](https://github.com/jjppof/goldensun_html5/wiki/Shopkeep-dialog).
+
+Example of NPC:
+
+```json
+{
+  "key_name": "village_1",
+  "x": 20,
+  "y": 9,
+  "avatar": "potion_shopkeeper",
+  "npc_type": "shop",
+  "movement_type": "idle",
+  "back_interaction_message": "Please spend all your money here!",
+  "shop_key": "madra_test_shop",
+  "base_collision_layer": 1,
+  "talk_range": 35
+}
+```
+
 ### Djinn
 
 #### Docile djinn
 
-#### Agresiive djinn
+#### Aggressive djinn
+
+#### World map djinn
 
 ### Summon
 
