@@ -195,6 +195,34 @@ This is the type of djinn that when you interact with it, it starts a fight befo
 
 #### World map djinn
 
+Djinn that can be found on the world map are not set directly just like other NPCs. When creating an enemy party, there's a special option to handle this kind of djinn. In `assets/dbs/enemies_parties_db.json`, you can set a world map djinn like below:
+
+```json
+[
+  {
+    "key_name": "jupiter_djinn_kite_party",
+    "name": "Jupiter Djinn",
+    "can_escape": true,
+    "djinn": "kite",
+    "active_storage_key": "kite_djinn",
+    "weight": 2.0,
+    "members": [
+      {
+        "key": "jupiter_djinn_kite",
+        "min": 1,
+        "max": 1
+      }
+    ]
+  }
+]
+```
+
+Set the `"djinn"` option with the djinni key name that will be received after the battle. Also sets a boolean storage value in `"active_storage_key"`. After the battle victory, this variable will be set to false, then you won't find this djinn anymore.
+
+After creating the enemy party for the djinni, add this party to an encounter zone on the map, see image below. Details about encounter zones, you can find [here](https://github.com/jjppof/goldensun_html5/wiki/General-properties#tiled---object-properties).
+
+[[assets/special_npcs_tutorial/djinn_encounter_zone.png]]
+
 ### Summon
 
 ### Chest
