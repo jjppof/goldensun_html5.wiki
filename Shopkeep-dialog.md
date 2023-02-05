@@ -46,4 +46,4 @@ Database file for shopkeep dialogs. See an [example](https://github.com/jjppof/g
     * `"not_enough_coins"`
     * `"no_artifacts"`
     * `"goodbye"`
-  * **`text`** `[string]`: the actual dialog message to the corresponding key.
+  * **`text`** `[string]`: the actual dialog message to the corresponding key. This property accept the following placeholders in the text: `${PRICE}` for item price, `${HERO}` for hero name, and `"${ITEM}"` for item name.
