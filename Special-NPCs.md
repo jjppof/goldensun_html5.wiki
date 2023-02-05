@@ -155,6 +155,44 @@ This NPC is using two Game Events: `"djinn_get"` event and  `"set_value"` event.
 
 #### Aggressive djinn
 
+This is the type of djinn that when you interact with it, it starts a fight before it gets caught. The setup for this NPC is very similar to the docile djinn, the only difference here is that you need to set `"has_fight"` property to `true` and also set the `"enemy_party_key"` property, both in `"djinn_get"` event. Example:
+
+```json
+{
+  "key_name": "venus_djinn",
+  "storage_keys": {
+    "active": "ground_djinn"
+  },
+  "x": 20,
+  "y": 25,
+  "npc_type": "normal",
+  "action": "idle",
+  "movement_type": "idle",
+  "base_collision_layer": 0,
+  "events": [
+    {
+      "type": "djinn_get",
+      "djinn_key": "ground",
+      "has_fight": true,
+      "enemy_party_key": "venus_djinn_ground_party",
+      "custom_battle_bg": "bg_cliffs",
+      "finish_events": [
+        {
+          "type": "set_value",
+          "event_value": {
+            "type": "storage",
+            "value": {
+              "key_name": "ground_djinn",
+              "value": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
 #### World map djinn
 
 ### Summon
