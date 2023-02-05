@@ -16,6 +16,7 @@ In order to start editing the assets to create your game, please follow some tut
 - [[Creating a simple map]]
 - [[Adding NPCs to the map]]
 - [[Adding Interactable Objects to the map]]
+- [[Special NPCs]]
 
 ### Introduction for developers
 
