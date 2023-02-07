@@ -225,6 +225,42 @@ After creating the enemy party for the djinni, add this party to an encounter zo
 
 ### Summon
 
+The below example is a configuration to get a summon through a summon stone:
+
+```json
+{
+  "key_name": "summon",
+  "storage_keys": {
+    "active": "summon_megaera_stone"
+  },
+  "x": 101.5,
+  "y": 6,
+  "npc_type": "normal",
+  "movement_type": "idle",
+  "base_collision_layer": 0,
+  "events": [
+    {
+      "type": "summon",
+      "summon_key": "megaera",
+      "finish_events": [
+        {
+          "type": "set_value",
+          "event_value": {
+            "type": "storage",
+            "value": {
+              "key_name": "summon_megaera_stone",
+              "value": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+This NPC is using two Game Events: `"summon"` event and  `"set_value"` event. Notice that you need to have a storage value associated with this summon stone so it will get permanently deactivated after you get it. See about storage values [here](https://github.com/jjppof/goldensun_html5/wiki/Storage).
+
 ### Chest
 
 #### Standard chest
