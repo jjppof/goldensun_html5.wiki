@@ -263,7 +263,71 @@ This NPC is using two Game Events: `"summon"` event and  `"set_value"` event. No
 
 ### Chest
 
+Chests and objects like jars, boxes, etc are NPCs in the engine. They use the `"chest"` Game Event to work along with storage variables manipulation.
+
 #### Standard chest
+
+After registering the chest NPC with its sprites, you can add a chest to the map like the below example:
+
+```json
+{
+  "key_name": "chest",
+  "storage_keys": {
+    "animation": "pound_cube_chest"
+  },
+  "x": 28,
+  "y": 10,
+  "npc_type": "normal",
+  "movement_type": "idle",
+  "base_collision_layer": 2,
+  "events": [
+    {
+      "type": "branch",
+      "condition": "=",
+      "left_comparator_value": {
+        "type": "storage",
+        "value": {
+          "key_name": "pound_cube_chest"
+        }
+      },
+      "right_comparator_value": {
+        "type": "value",
+        "value": "closed"
+      },
+      "events": [
+        {
+          "type": "chest",
+          "item": "pound_cube",
+          "finish_events": [
+            {
+              "type": "set_value",
+              "event_value": {
+                "type": "storage",
+                "value": {
+                  "key_name": "pound_cube_chest",
+                  "value": "empty"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "else_events": [
+        {
+          "type": "dialog",
+          "dialog_info": {
+            "text": "${HERO} checked the chest...${BREAK}but the chest was empty."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+Notice that `"pound_cube_chest"` storage variable is the one that controls the state of this chest. Without it, every time you return to the map where this chest is, you'll find it open. So first we check with `"branch"` Game Event whether `"pound_cube_chest"` variable is equal to `"closed"`. If yes, it will fire the `"chest"` Game Event, then set `"pound_cube_chest"` variable to `"empty"`. So next time the hero interacts with this chest, `"pound_cube_chest"` will be `"empty"`, then the `"branch"` event else condition will be fired which is just a `"dialog"` Game Event telling that this chest is empty.
+
+Notice that this NPC has the `"storage_keys"` property set. Inside it, the `"animation"` property is set to `"pound_cube_chest"`, which means that the `"animation"` property of this NPC will also be controlled by the `"pound_cube_chest"` variable value. See more info about it [here](https://github.com/jjppof/goldensun_html5/wiki/NPCs-%28Map%29).
 
 #### Jars, boxes, etc
 
