@@ -28,3 +28,19 @@ You'll probably drag and drop the action directory into the texture packer app a
 - Check *Prepend folder names*.
 - Click on *Add folder* button to select the action folder and load content into Free texture packer.
 - Save your spritesheet.
+
+## Saving a sprite with Golden Sun Editor:
+
+- Load our GS ROM and go to `Sprites` section:
+
+[[assets/sprites_tutorial/sprites_section.png]]
+
+- Click on a spritesheet on the left, then double-click on a specific sprite on the right:
+
+[[assets/sprites_tutorial/choose_sprite.png]]
+
+- In the new window, click on `Options`, then on `Save sprite as image`:
+
+[[assets/sprites_tutorial/save.png]]
+
+
