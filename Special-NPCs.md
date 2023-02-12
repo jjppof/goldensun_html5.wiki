@@ -414,3 +414,39 @@ It's pretty much an empty NPC, no collision structures, no spritesheet. That's b
 Notice that we can force this NPC to assume a different sritesheet with the `"sprite_misc_db_key"` property. For this example, it's that little shiny particle that appears over the boxes, jars, etc that has an item inside of it when you cast Reveal. When an NPC has the `"affected_by_reveal"` property set, it will have its active state toggled. `"affected_by_reveal"` is controlled by `"herb_box_madra"` variable in this example, so if this variable is set to true, the particle over the box will be shown because this NPC has its initial active state set to false as seen in `"active"` property.
 
 ### Psynergy stone
+
+In order to place a psynergy stone you just need to create an NPC like below:
+
+```json
+{
+  "key_name": "psynergy_stone",
+  "storage_keys": {
+    "active": "psy_stone_madra_active"
+  },
+  "x": 33,
+  "y": 15,
+  "npc_type": "normal",
+  "movement_type": "idle",
+  "animation": "normal",
+  "base_collision_layer": 1,
+  "events": [
+    {
+      "type": "psynergy_stone",
+      "finish_events": [
+        {
+          "type": "set_value",
+          "event_value": {
+            "type": "storage",
+            "value": {
+              "key_name": "psy_stone_madra_active",
+              "value": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+It's an NPC controlled by the `"psy_stone_madra_active"` storage variable and the event of grabbing the psynergy stone is handled by the `"psynergy_stone"` Game Event.
