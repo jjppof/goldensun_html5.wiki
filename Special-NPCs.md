@@ -331,4 +331,86 @@ Notice that this NPC has the `"storage_keys"` property set. Inside it, the `"ani
 
 #### Jars, boxes, etc
 
+This category of NPCs is very similar to the chest ones. See below:
+
+```json
+{
+  "key_name": "foo",
+  "x": 25,
+  "y": 15,
+  "base_collision_layer": 1,
+  "storage_keys": {
+    "affected_by_reveal": "herb_box_madra"
+  },
+  "npc_type": "sprite",
+  "movement_type": "idle",
+  "animation": "hidden_item",
+  "sprite_misc_db_key": "psynergy_particle",
+  "action": "psynergy_particle",
+  "allow_interaction_when_inactive": "true",
+  "active": false,
+  "events": [
+    {
+      "type": "branch",
+      "condition": "=",
+      "left_comparator_value": {
+        "type": "storage",
+        "value": {
+          "key_name": "herb_box_madra"
+        }
+      },
+      "right_comparator_value": {
+        "type": "value",
+        "value": true
+      },
+      "events": [
+        {
+          "type": "chest",
+          "custom_init_text": "${HERO} checked the wooden box...",
+          "item": "herb",
+          "no_chest": true,
+          "hide_on_finish": true,
+          "finish_events": [
+            {
+              "type": "set_value",
+              "check_npc_storage_values": true,
+              "event_value": {
+                "type": "storage",
+                "value": {
+                  "key_name": "herb_box_madra",
+                  "value": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "else_events": [
+        {
+          "type": "dialog",
+          "dialog_info": {
+            "text": "${HERO} checked the wooden box...${BREAK}but didn't find anything."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+The above example is for an herb inside a wooden box. The behavior is very similar to the chest, but it has a little bit more details. First of all, the NPC for this wooden box was registered like this:
+
+```json
+{
+  "key_name": "foo",
+  "interaction_pattern": "simple_interaction",
+  "no_shadow": true,
+  "ignore_physics": true
+}
+```
+
+It's pretty much an empty NPC, no collision structures, no spritesheet. That's because the box image belongs to the map, and its collision structure also belongs to the map, so we just need something empty that we can interact with.
+
+Notice that we can force this NPC to assume a different sritesheet with the `"sprite_misc_db_key"` property. For this example, it's that little shiny particle that appears over the boxes, jars, etc that has an item inside of it when you cast Reveal. When an NPC has the `"affected_by_reveal"` property set, it will have its active state toggled. `"affected_by_reveal"` is controlled by `"herb_box_madra"` variable in this example, so if this variable is set to true, the particle over the box will be shown because this NPC has its initial active state set to false as seen in `"active"` property.
+
 ### Psynergy stone
