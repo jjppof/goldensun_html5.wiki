@@ -6,6 +6,7 @@
   - [[Adding NPCs to the map]]
   - [[Adding Interactable Objects to the map]]
   - [[Special NPCs]]
+  - [[Random battles]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
