@@ -1,4 +1,4 @@
-## Animated tiles
+## Animated Tiles
 
 In this tutorial, we'll see how to add animated tiles in gshtml5 using Tiled.
 
