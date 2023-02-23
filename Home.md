@@ -18,6 +18,7 @@ In order to start editing the assets to create your game, please follow some tut
 - [[Adding Interactable Objects to the map]]
 - [[Special NPCs]]
 - [[Random battles]]
+- [[Animated Tiles]]
 
 ### Introduction for developers
 
