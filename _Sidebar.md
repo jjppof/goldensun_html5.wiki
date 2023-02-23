@@ -7,7 +7,7 @@
   - [[Adding Interactable Objects to the map]]
   - [[Special NPCs]]
   - [[Random battles]]
-  - [[Animated Tiles]
+  - [[Animated Tiles]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
