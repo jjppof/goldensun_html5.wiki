@@ -1,5 +1,7 @@
 Welcome to the **Golden Sun HTML5** wiki!
 
+GSHTML5 is an engine to build games like Golden Sun 1 and 2. It's 100% open source and free (MIT licensed). Build a GS-like game without programming/hack skills.
+
 Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.md) section to see general info about the project.
 
 ### Introduction for users
