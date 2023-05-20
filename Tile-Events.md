@@ -53,6 +53,7 @@ Use this event to trigger a list of [Game Events](https://github.com/jjppof/gold
 #### Properties
 
 * **`events`** `[array]`: a list of Game Events that will be fired when the hero touches this event. Optional property.
+* **`remove_from_field`** `[boolean]`: if true, this event will be removed from map after activation. Optional property. Default is `false`.
 
 ### `"ice_slide"` event:
 
