@@ -283,17 +283,19 @@ After registering the chest NPC with its sprites, you can add a chest to the map
   "events": [
     {
       "type": "branch",
-      "condition": "=",
-      "left_comparator_value": {
-        "type": "storage",
-        "value": {
-          "key_name": "pound_cube_chest"
+      "comparator_pairs": [{
+        "condition": "=",
+        "left_comparator_value": {
+          "type": "storage",
+          "value": {
+            "key_name": "pound_cube_chest"
+          }
+        },
+        "right_comparator_value": {
+          "type": "value",
+          "value": "closed"
         }
-      },
-      "right_comparator_value": {
-        "type": "value",
-        "value": "closed"
-      },
+      }],
       "events": [
         {
           "type": "chest",
@@ -352,17 +354,19 @@ This category of NPCs is very similar to the chest ones. See below:
   "events": [
     {
       "type": "branch",
-      "condition": "=",
-      "left_comparator_value": {
-        "type": "storage",
-        "value": {
-          "key_name": "herb_box_madra"
+      "comparator_pairs": [{
+        "condition": "=",
+        "left_comparator_value": {
+          "type": "storage",
+          "value": {
+            "key_name": "herb_box_madra"
+          }
+        },
+        "right_comparator_value": {
+          "type": "value",
+          "value": true
         }
-      },
-      "right_comparator_value": {
-        "type": "value",
-        "value": true
-      },
+      }],
       "events": [
         {
           "type": "chest",

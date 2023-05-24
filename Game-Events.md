@@ -65,21 +65,25 @@ Starts a battle.
 Checks and compare many kinds of values in the engine. The values to be checked can be literals, storage values, tile event, main char, hero, NPC, and interactable object properties values.
 
 #### Properties
-* **`condition`** `[string]`: the type of comparison that will be done between parties. Required property. Must be one of these:
-  * `"="`: equal
-  * `">="`: equal or greater
-  * `"<="`: equal or less
-  * `">"`: greater
-  * `"<"`: less
-  * `"!="`: different
-* **`left_comparator_value`** `[object]`: the left side of the comparison. Required property.
-  * **`type`** `[string]`: the type of the value: `"value"`, `"storage"`, `"game_info"`. Required property.
-  * **`value`** `[string|boolean|number|object]`: the actual value. Required property. If you set the above `"type"` property as `"value"`, then you can set here a literal value of string, boolean, or number types. Otherwise, set an object with below properties:
-    * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
-    * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
-    * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
-    * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
-* **`right_comparator_value`** `[object]`: the right side of the comparison. Required property. For details, check `left_comparator_value` property description.
+* **`combination`** `[string]`: the boolean operator that will be used to combine the list of comparisons set in `"comparator_pairs"` property. Optional property. Default is `"or"`. Must be one of these:
+  * `"or"`
+  * `"and"`
+* **`comparator_pairs`** `[array]`: the list of comparisons that this event will perform. This list items is combined by what's set in `"combination"` property. Required property.
+  * **`condition`** `[string]`: the type of comparison that will be done between parties. Required property. Must be one of these:
+    * `"="`: equal
+    * `">="`: equal or greater
+    * `"<="`: equal or less
+    * `">"`: greater
+    * `"<"`: less
+    * `"!="`: different
+  * **`left_comparator_value`** `[object]`: the left side of the comparison. Required property.
+    * **`type`** `[string]`: the type of the value: `"value"`, `"storage"`, `"game_info"`. Required property.
+    * **`value`** `[string|boolean|number|object]`: the actual value. Required property. If you set the above `"type"` property as `"value"`, then you can set here a literal value of string, boolean, or number types. Otherwise, set an object with below properties:
+      * **`type`** `[string]`: the type of object you want to retrieve the value from. It's only valid if you set the above `"type"` property as `"game_info"`. It must be one of the following values: `"char"` for main char info, `"hero"` for hero info, `"npc"` for NPC info, `"event"` for Tile Event info, and `"interactable_object"` for Interactable Object info. Optional property.
+      * **`key_name`** `[string]`: the main char key name if you set the just above `"type"` property as `"char"`. Otherwise, if you set the topmost `"type"` property as `"storage"`, you have to set the storage key name. Optional property.
+      * **`label`** `[string]`: the NPC, Interactable Object, or Tile Event unique key name if you set the just above `"type"` property as `"npc"`, `"event"` or `"interactable_object"`. Optional property.
+      * **`property`** `[string]`: the property name that you want to retrieve if you're not getting a storage value. Examples: it can be `"max_hp"` if you dealing with main chars, it can be `"jumping"` if you're dealing with NPC or hero, or it can also be `"x"` if you're dealing with Tile Events. Optional property. See the list of accessible properties [here](https://github.com/jjppof/goldensun_html5/wiki/Game-Events/_edit#accessible-properties).
+  * **`right_comparator_value`** `[object]`: the right side of the comparison. Required property. For details, check `left_comparator_value` property description.
 * **`events`** `[array]`: a list of Game Events that will be fired if the comparison gets satisfied. Required property.
 * **`else_events`** `[array]`: a list of Game Events that will be fired if the comparison does not get satisfied. Optional property.
 
@@ -88,17 +92,19 @@ Checks if the storage key `alex_walked` is equal to `false`:
 ```json
 {
     "type": "branch",
-    "condition": "=",
-    "left_comparator_value": {
-        "type": "storage",
-        "value": {
-            "key_name": "alex_walked"
-        }
-    },
-    "right_comparator_value": {
-        "type": "value",
-        "value": false
-    },
+    "comparator_pairs": [{
+      "condition": "=",
+      "left_comparator_value": {
+          "type": "storage",
+          "value": {
+              "key_name": "alex_walked"
+          }
+      },
+      "right_comparator_value": {
+          "type": "value",
+          "value": false
+      }
+    }],
     "events": [{}],
     "else_events": [{}]
 }
@@ -108,23 +114,25 @@ Checks if Isaac's attack is greater than Garet's defense:
 ```json
 {
     "type": "branch",
-    "condition": ">",
-    "left_comparator_value": {
-        "type": "game_info",
-        "value": {
-            "type": "char",
-            "key_name": "isaac",
-            "property": "atk"
-        }
-    },
-    "right_comparator_value": {
-        "type": "game_info",
-        "value": {
-            "type": "char",
-            "key_name": "garet",
-            "property": "def"
-        }
-    },
+    "comparator_pairs": [{
+      "condition": ">",
+      "left_comparator_value": {
+          "type": "game_info",
+          "value": {
+              "type": "char",
+              "key_name": "isaac",
+              "property": "atk"
+          }
+      },
+      "right_comparator_value": {
+          "type": "game_info",
+          "value": {
+              "type": "char",
+              "key_name": "garet",
+              "property": "def"
+          }
+      }
+    }],
     "events": [{}],
     "else_events": [{}]
 }
@@ -134,23 +142,25 @@ Checks if Alex NPC y position is different from Tile Event labeled by `init_even
 ```json
 {
     "type": "branch",
-    "condition": "!=",
-    "left_comparator_value": {
-        "type": "game_info",
-        "value": {
-            "type": "npc",
-            "label": "alex",
-            "property": "y"
-        }
-    },
-    "right_comparator_value": {
-        "type": "game_info",
-        "value": {
-            "type": "event",
-            "label": "init_event_mars_lighthouse",
-            "property": "y"
-        }
-    },
+    "comparator_pairs": [{
+      "condition": "!=",
+      "left_comparator_value": {
+          "type": "game_info",
+          "value": {
+              "type": "npc",
+              "label": "alex",
+              "property": "y"
+          }
+      },
+      "right_comparator_value": {
+          "type": "game_info",
+          "value": {
+              "type": "event",
+              "label": "init_event_mars_lighthouse",
+              "property": "y"
+          }
+      }
+    }],
     "events": [{}],
     "else_events": [{}]
 }
@@ -348,17 +358,19 @@ Madra standard chest:
   "base_collision_layer": 2,
   "events": [{
     "type": "branch",
-    "condition": "=",
-    "left_comparator_value": {
-      "type": "storage",
-      "value": {
-        "key_name": "adepts_clothes_chest"
+    "comparator_pairs": [{
+      "condition": "=",
+      "left_comparator_value": {
+        "type": "storage",
+        "value": {
+          "key_name": "adepts_clothes_chest"
+        }
+      },
+      "right_comparator_value": {
+        "type": "value",
+        "value": "closed"
       }
-    },
-    "right_comparator_value": {
-      "type": "value",
-      "value": "closed"
-    },
+    }],
     "events": [{
       "type": "chest",
       "item": "adepts_clothes",
@@ -916,10 +928,144 @@ Tints a char by filling its sprite area with a solid color.
 
 ### Hero
 
+- `key_name`
+- `is_npc`
+- `tile_x_pos`
+- `tile_y_pos`
+- `x`
+- `y`
+- `width`
+- `height`
+- `body_radius`
+- `active`
+- `current_direction`
+- `required_direction`
+- `transition_direction`
+- `ice_slide_direction`
+- `trying_to_push_direction`
+- `current_speed`
+- `temp_speed`
+- `force_diagonal_speed`
+- `extra_speed`
+- `extra_speed_force`
+- `current_action`
+- `current_animation`
+- `is_interactable_object`
+- `shapes_collision_active`
+- `stop_by_colliding`
+- `force_direction`
+- `dashing`
+- `climbing`
+- `pushing`
+- `jumping`
+- `sliding`
+- `misc_busy`
+- `casting_psynergy`
+- `on_reveal`
+- `teleporting`
+- `idle_climbing`
+- `ice_sliding_active`
+- `sliding_on_ice`
+- `trying_to_push`
+- `walking_over_rope`
+- `climbing_rope`
+
 ### NPC
+
+Same as hero plus:
+
+- `move_freely_in_event`
+- `movement_type`
+- `message`
+- `thought_message`
+- `back_interaction_message`
+- `avatar`
+- `label`
+- `voice_key`
+- `interaction_pattern`
+- `talk_range`
+- `base_collision_layer`
+- `affected_by_reveal`
+- `ignore_world_map_scale`
+- `npc_type`
+- `shop_key`
+- `inn_key`
+- `healer_key`
+- `map_index`
+- `allow_interaction_when_inactive`
+- `ignore_physics`
 
 ### Interactable Object
 
+- `key_name`
+- `tile_x_pos`
+- `tile_y_pos`
+- `x`
+- `y`
+- `label`
+- `base_collision_layer`
+- `active`
+- `pushable`
+- `is_rope_dock`
+- `rollable`
+- `breakable`
+- `enable`
+- `entangled_by_bush`
+- `width`
+- `height`
+- `is_interactable_object`
+- `has_shadow`
+- `current_animation`
+- `current_action`
+- `shapes_collision_active`
+- `map_index`
+- `affected_by_reveal`
+
 ### Tile Event
 
+- `type`
+- `x`
+- `y`
+- `location_key`
+- `id`
+- `affected_by_reveal`
+- `key_name`
+- `allow_active_in_diagonal`
+
 ### Main Char
+
+- `key_name`
+- `name`
+- `battle_scale`
+- `battle_shadow_key`
+- `status_sprite_shift`
+- `fighter_type`
+- `elemental_current.<level|power|resist>.<element>`
+- `elemental_base.<level|power|resist>.<element>`
+- `elemental_before_buff.<level|power|resist>.<element>`
+- `elemental_buff.<level|power|resist>.<element>`
+- `turns`
+- `base_turns`
+- `extra_turns`
+- `max_hp`
+- `current_hp`
+- `max_pp`
+- `current_pp`
+- `hp_recovery`
+- `pp_recovery`
+- `atk`
+- `def`
+- `agi`
+- `luk`
+- `level`
+- `current_exp`
+- `paralyzed_by_effect`
+- `extra_stats.<main_stat>`
+- `before_buff_stats.<main_stat>`
+- `buff_stats.<main_stat>`
+- `element_afinity`
+- `special_class_type`
+- `weapon_sprite_shift`
+- `class.name`
+- `granted_class_type`
+- `inventory_is_full`
