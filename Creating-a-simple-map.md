@@ -104,6 +104,7 @@ Third collision layer example, I used a polygon and a rectangle:
 * Avoid polygons structures with a lot of vertices.
 * Don't create multiple structures that result in overlapping edges.
 * Avoid edge inclination angles different than multiples of 45°.
+* Don't use self-intersecting polygon.
 
 ### Adding Tile Events
 
