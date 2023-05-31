@@ -53,4 +53,6 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`sprite_misc_db_key`** `[string]`: if this property is defined, this NPC will use a sprite info from `misc_animation_db` database instead of `npc_db` database.
 * **`visible`** `[boolean]`: if set to true, this NPC will be visible. Default is `true`.
 * **`allow_interaction_when_inactive`** `[boolean]`: if set to true, the hero will be able to interact with this NPC even if it's inactive. Default is `false`.
-* **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) be shown. See Game Event section to have more info.
+* **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) is shown. See Game Event section to have more info. Optional property.
+* **`psynergies_info`** `[object]`: an object of psynergy keys that is associated with a list of Game Events. If the specified psynergy is cast on this NPC, the associated list of Game Events will be fired. Optional property.
+  * **`[psynergy key name]`** `[array]`: list of Game Events that will be fired after the specified psynergy is cast. Required property.
