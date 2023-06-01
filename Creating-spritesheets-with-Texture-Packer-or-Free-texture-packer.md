@@ -1,4 +1,4 @@
-You can use Atrius [Golden Sun Editor](http://forum.goldensunhacking.net/index.php?action=downloads;sa=view;down=124) to export sprites or create your own ones to build a spritesheet that Phaser understands using [Texture Packer](https://www.codeandweb.com/texturepacker) or [Free texture packer](http://free-tex-packer.com/). Free texture packer also has an [online version](https://free-tex-packer.com/app/).
+You can use Atrius [Golden Sun Editor](https://drive.google.com/file/d/1NafC8KpM1VJ21o6IqRg3WrpU4ur7NwbN/view?usp=sharing) to export sprites or create your own ones to build a spritesheet that Phaser understands using [Texture Packer](https://www.codeandweb.com/texturepacker) or [Free texture packer](http://free-tex-packer.com/). Free texture packer also has an [online version](https://free-tex-packer.com/app/).
 
 ## Folder organization to generate the sheet
 The spritesheets must be created per action (one spritesheet for walk action, another one for dash, idle and so on). The frames must be organized like below. Example for `felix/idle/down/03.png` frame:
