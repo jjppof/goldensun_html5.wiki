@@ -71,7 +71,7 @@ This event will allow the hero to jump one tile distance. In order for this even
 
 #### Properties
 
-This event has no extra properties.
+* **`ignore_destination_rule`** `[boolean]`: when set to true, this event will ignore the rule that obliges having a jump event in the destination of this event in the opposite direction. Optional property. Default value is `false`.
 
 ### `"rope"` event:
 
