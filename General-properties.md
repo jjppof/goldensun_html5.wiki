@@ -31,6 +31,7 @@ Here is the description of the general properties of maps, layers, objects, and 
 * **`over`** `[boolean|number]`: if it's a boolean and it's true, will set this layer always over the middle layer group, otherwise below. If it's a number, it represents a collision layer index, after this specified collision layer index (including it), this layer will be under the hero.
 * **`blend_mode`** `[string]`: specifies the blend mode of this layer. It can be `SCREEN` or `NORMAL`.
 * **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
+* **`hidden`** `[boolean]`: if set to true, this layer will be initially invisible. Default is false.
 
 ### Tiled -> Tile properties
 
