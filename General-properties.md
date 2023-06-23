@@ -33,7 +33,7 @@ Here is the description of the general properties of maps, layers, objects, and 
 * **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
 * **`hidden`** `[boolean]`: if set to true, this layer will be initially invisible. Default is false.
 
-### Tiled -> Tile properties
+### Tile properties
 
 * **`disable_footprint`** `[boolean]`: if true and footprints are enabled for this map, the hero won't show footprints when walking over the tile that this property is set.
 * **`half_crop`** `[boolean]`: if true and the current map is a world map type, the hero will have the lower half of his body cropped when walking over the tile that this property is set.
