@@ -710,6 +710,26 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
   * **`tile_y`** `[number]`: the y tile position destination. If position in px is defined, this one won't be used. Optional property. Default value is the char current position.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the jump is finished. Optional property.
 
+### `"layer_tween"` event:
+
+Moves a specific map layer by a given x/y offset.
+
+#### Properties
+* **`map_layer_name`** `[string]`: the Tiled layer name that will be moved. Required property.
+* **`duration`** `[number]`: the duration of the tween in ms. Required property.
+* **`destination_offset`** `[object]`: object containing the x/y offsets. Required property.
+  * **`x`** `[number]`: the x direction offset in px. Optional property.
+  * **`y`** `[number]`: the y direction offset in px. Optional property.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
+
+### `"layer_visibility"` event:
+
+Sets the visibility of a layer.
+
+#### Properties
+* **`map_layer_name`** `[string]`: the Tiled layer name that will be moved. Required property.
+* **`visible`** `[boolean]`: if true, it will enable the visibility of the selected layer. Required property.
+
 ### `"look"` event:
 
 Forces a char to keep looking at another char wherever it moves.
