@@ -712,7 +712,7 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
 
 ### `"layer_tween"` event:
 
-Moves a specific map layer by a given x/y offset.
+Moves a specific Tiled map layer by a given x/y offset.
 
 #### Properties
 * **`map_layer_name`** `[string]`: the Tiled layer name that will be moved. Required property.
@@ -724,7 +724,7 @@ Moves a specific map layer by a given x/y offset.
 
 ### `"layer_visibility"` event:
 
-Sets the visibility of a layer.
+Sets the visibility of a Tile map layer.
 
 #### Properties
 * **`map_layer_name`** `[string]`: the Tiled layer name that will be moved. Required property.
