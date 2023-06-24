@@ -35,11 +35,11 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`walk_speed`** `[number]`: the NPC walk speed.
 * **`dash_speed`** `[number]`: the NPC dash speed.
 * **`climb_speed`** `[number]`: the NPC climb speed.
-* **`max_distance`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max distance to step from starting point.
+* **`max_distance`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max distance to step from starting point. Optional property. Value is in px.
 * **`step_duration`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC step duration in ms.
 * **`wait_duration`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC wait duration in ms till start next step.
-* **`base_step`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC base/minimal step size.
-* **`step_max_variation`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max step size variation, this will be added to `"base_step"`.
+* **`base_step`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC base/minimal step size. Optional property. Value is in px.
+* **`step_max_variation`** `[number]`: only works if this NPC movement type is `"random"`. Sets this NPC max step size variation, this will be added to `"base_step"`. Optional property. Value is in px.
 * **`action`** `[string]`: initial action key name. Examples: `"idle"`, `"walk"`, `"dash"`...
 * **`animation`** `[string]`: initial animation key name. Examples `"right"`, `"up"`, `"down"`...
 * **`message`** `[string]`: the dialog message that this NPC will begin when interacting with it. This text can be enhanced with [placeholders](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#dialog-text-placeholders)
