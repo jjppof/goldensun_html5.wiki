@@ -19,9 +19,17 @@ Example of a `"emoticon"` event followed by a `"dialog"` event:
 
 A Game Event always has to have the `type` property set to specify which type of event the engine is dealing with. Also, optionally, you can set the `key_name` property to give the event you're creating a unique name, so you can identify this event by this key name.
 
-By default, a game event when fired stops the Reveal psynergy. If you don't want this behavior, you can optionally set `keep_reveal` to `true`.
-
 If for some reason you want to start a game event deactivated, you can set the `active` optional property to `false`. You can use `"event_caller"` event later to fire this event at an appropriate time.
+
+## Common properties
+
+These are the properties that are common among all Game Event types.
+
+#### Properties
+* **`type`** `[string]`: the game event type key name. Required property.
+* **`key_name`** `[string]`: sets a unique key name to identify this particular game event. Optional property.
+* **`keep_reveal`** `[boolean]`: by default, a game event when fired stops the Reveal psynergy. If you don't want this behavior, you can optionally set this property to `true`. Optional property. Default is `false`.
+* **`active`** `[boolean]`: whether this game event is initially active or not. Optional property. Default is `true.`
 
 ## Event types
 
