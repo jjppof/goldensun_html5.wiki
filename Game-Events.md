@@ -255,7 +255,7 @@ Changes the collision layer of the current map.
 #### Properties
 * **`target_collision_layer`** `[number]`: the target collision layer index. Required property.
 
-### `"char_anim_play"` event:
+### `"char_animation_play"` event:
 
 Starts or stops a char animation.
 
