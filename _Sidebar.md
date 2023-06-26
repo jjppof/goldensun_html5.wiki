@@ -35,7 +35,7 @@
   - [Camera shake event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#camera_shake-event)
   - [Casting aura event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#casting_aura-event)
   - [Change collision layer event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#change_collision_layer-event)
-  - [Char anim play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_anim_play-event)
+  - [Char animation play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_animation_play-event)
   - [Char blend mode event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_blend_mode-event)
   - [Char exp event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_exp-event)
   - [Char hue event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_hue-event)
