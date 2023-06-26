@@ -263,7 +263,7 @@ Starts or stops a char animation.
 * **`is_npc`** `[boolean]`: if true, it will set animation in an NPC, otherwise, the hero. Required property.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`action`** `[string]`: the animation action key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
-* **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`.
+* **`animation`** `[string]`: the animation key. Optional property. Only valid if `stop_animation` is not set or it's `false`. Remembering that this field accepts `"up"`, `"down"`, `"left"`, etc.
 * **`frame_rate`** `[number]`: the animation frame rate. Optional property. Only valid if `stop_animation` is not set or it's `false`. Default value is the animation default frame rate value.
 * **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. If not set, will use animation default value.
 * **`stop_animation`** `[boolean]`: if true, the animation will be stopped instead of getting started. Optional property. Default value is `false`.
