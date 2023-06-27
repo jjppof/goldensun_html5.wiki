@@ -7,7 +7,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`key_name`** `[string]`: the NPC unique key name.
 * **`label`** `[string]`: a unique key name for this npc instance.
 * **`npc_type`** `[string]`: the type of the npc, it can be `"normal"`, `"inn"`, `"shop"`, `"healer"` or `"sprite"`.
-* **`storage_keys`** `[object]`: some properties can also be set by storage values. The properties specified on this `storage_keys` property override the other ones.
+* **`storage_keys`** `[object]`: some properties can also be set by storage values. The value of each property below should receive a storage value key name as value. The properties specified on this `storage_keys` property override the other ones.
     * **`active`**: `[storage_key_name]`: whether this NPC is active or not.
     * **`position`**: `[storage_key_name]`: the `x` and `y` position of this NPC.
     * **`action`**: `[storage_key_name]`: the NPC action, examples: `"idle"`, `"walk"`, `"dash"`...
@@ -17,6 +17,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
     * **`visible`**: `[storage_key_name]`: whether this NPC is visible or not.
     * **`movement_type`**: `[storage_key_name]`: see `movement_type` in this doc to see what this property does.
     * **`move_freely_in_event`**: `[storage_key_name]`: see `move_freely_in_event` in this doc to see what this property does.
+    * **`interaction_pattern`**: `[storage_key_name]`: see `interaction_pattern` in this doc to see what this property does.
 * **`active`** `[boolean]`: if true, this npc is enabled, it will be shown on the map and also be able to interact with. Default is `true`.
 * **`voice_key`** `[string]`: the NPC voice key. These keys are set in SFX json db file.
 * **`avatar`** `[string]`: the NPC avatar image key name.
