@@ -7,7 +7,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`key_name`** `[string]`: the NPC unique key name.
 * **`label`** `[string]`: a unique key name for this npc instance.
 * **`npc_type`** `[string]`: the type of the npc, it can be `"normal"`, `"inn"`, `"shop"`, `"healer"` or `"sprite"`.
-* **`storage_keys`** `[object]`: some properties can also be set by storage values. The value of each property below should receive a storage value key name as value. The properties specified on this `storage_keys` property override the other ones.
+* **`storage_keys`** `[object]`: some properties can also be set by storage values. The value of each property below should receive a storage value key name as value. The properties specified on this `storage_keys` property override the original ones set outside of it.
     * **`active`**: `[storage_key_name]`: whether this NPC is active or not.
     * **`position`**: `[storage_key_name]`: the `x` and `y` position of this NPC.
     * **`action`**: `[storage_key_name]`: the NPC action, examples: `"idle"`, `"walk"`, `"dash"`...
