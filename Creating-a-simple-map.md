@@ -26,6 +26,10 @@ Set the size of the map and the size of the tile:
 
 [[assets/map_tutorial/map_size.png]]
 
+#### Tip for choosing tile size
+
+The best tile size for gshtml5 engine is 16x16. Everything will work as expected with this size. But if your tileset uses 8x8 tiles, for example, you may want to choose 8x8 here, then in map properties you define `real_tile_width` and `real_tile_height` to 16, so in-game, tiles will have 16x16 size. Please check more details [here](https://github.com/jjppof/goldensun_html5/wiki/General-properties#map-properties).
+
 Click on `Save As...`, choose a location to save the map, and make sure you selected `JSON map files [Tiled 1.1] (*.json)` as the file format. **You need to make sure that this option is set every time you save the map.** Normally, if you set it and keep the map file open, you don't need to set it again, but if you close the map in Tiled, then open it again, you need to reset it on `Save As`.
 
 [[assets/map_tutorial/save_map.png]]
