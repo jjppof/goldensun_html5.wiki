@@ -6,7 +6,7 @@ These are the properties that can be set when creating an Interactable Object in
 
 * **`key_name`** `[string]`: the interactable object key name.
 * **`label`** `[string]`: a unique key name for this interactable object instance.
-* **`storage_keys`** `[object]`: some interactable object properties can also be set by storage values. The properties specified on this `storage_keys` property override the other ones.
+* **`storage_keys`** `[object]`: some properties can also be set by storage values. The value of each property below should receive a storage value key name as value. The properties specified on this `storage_keys` property override the original ones set outside of it.
   * **`position`**: `[storage_key_name]`: the `x` and `y` position of this interactable object.
   * **`base_collision_layer`**: `[storage_key_name]`: see `base_collision_layer` in this doc to see what this property does.
   * **`enable`**: `[storage_key_name]`: see `enable` in this doc to see what this property does.
