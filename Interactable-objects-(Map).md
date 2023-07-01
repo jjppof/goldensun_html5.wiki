@@ -10,6 +10,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`position`**: `[storage_key_name]`: the `x` and `y` position of this interactable object.
   * **`base_collision_layer`**: `[storage_key_name]`: see `base_collision_layer` in this doc to see what this property does.
   * **`enable`**: `[storage_key_name]`: see `enable` in this doc to see what this property does.
+  * **`animation`**: `[storage_key_name]`: see `animation` in this doc to see what this property does.
   * **`entangled_by_bush`**: `[storage_key_name]`: see `entangled_by_bush` in this doc to see what this property does.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
