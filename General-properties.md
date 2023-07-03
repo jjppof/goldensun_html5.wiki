@@ -56,4 +56,4 @@ By default, object layers are treated as collision layers, so every object you a
 * **`background_key`** `[string]`: this is only valid if `encounter_zone` property is set to true in the layer that this object is in. The object that this property is set represents an encounter zone. It specifies a custom battle background for this zone.
 * **`affected_by_reveal`** `[boolean]`: if set to true, this object can have its collision activation toggled by Reveal psynergy.
 * **`collide_on_reveal`** `[boolean]`: this is only valid if `affected_by_reveal` property is set to true. If set to true, this object will start with collision disabled and then enabled when casting Reveal psynergy.
-* **`controller_variable`** `[string]`: set in this property a boolean storage variable key name in order to control the collision of this object. If this variable is true, this object will collide with the hero.
+* **`controller_variable`** `[string]`: set in this property a boolean storage variable key name in order to control the collision of this object. If this variable is true, this object will collide with the hero. This property has precedence over `affected_by_reveal` property.
