@@ -349,6 +349,7 @@ This event type manages item-get through standard chests or boxes, pots, etc. It
 * **`hide_on_finish`** `[boolean]`: if true, the NPC that originated this event will be hidden. Optional property. Default value is `false`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the entire process is done and the party received the item. Optional property.
 * **`inventory_full_events`** `[array]`: a list of Game Events that will be fired when the inventory of all party is full. Optional property.
+* **`standard_chest`** `[boolean]`: if true, this event will consider that a standard chest NPC is firing this event and its `storage_keys.animation` property is properly set. In this case, it will automatically manipulate this storage key and retrieve the item if this storage key holds `"closed"` value. Optional property. Default value is `false`.
 
 #### Examples
 
