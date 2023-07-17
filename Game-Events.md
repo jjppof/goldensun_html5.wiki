@@ -901,6 +901,7 @@ Sets many kinds of values in the engine. The values to be set can be storage val
     * **`value`** `[string|boolean|number|object]`: the actual value. Required property. You can set here a literal value of string, boolean, or number types. Otherwise, if setting a storage value of `"position"` type, set an object with `"x"` and `"y"` properties designating the position values.
 * **`check_npc_storage_values`** `[boolean]`: if true, will force the storage values update of the NPC that originated this event or specified in `npc_label` property. Optional property. Default is `false`.
 * **`check_collision_structures`** `[boolean]`: if true, this storage variable change will trigger a check whether collision structures with `controller_variable` property set should collide or not with the hero. Optional property. Default is `false`.
+* **`check_layers_visibility`** `[boolean]`: if true, this storage variable change will trigger a check whether Tiled tile layers with `hidden` property set to a string value corresponding to this storage value that's being modified should be visible or not. Optional property. Default is `false`.
 * **`npc_label`** `[string]`: the NPC unique key name to have its storage values checked if `check_npc_storage_values` is true. Optional property.
 * **`increment`** `[boolean]`: if true, it will incrementally set the value passed. Optional property. Default is `false`.
 
