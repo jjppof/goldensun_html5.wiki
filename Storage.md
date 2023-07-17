@@ -14,3 +14,5 @@ This file must contain an object. Example:
 ```
 
 Storage values can only be one of the types: `string`, `boolean`, `number`, or an object designating a position like this: `{"x": 10, "y": 22.5}`.
+
+When using storage keys to build maps and events, you can reference a boolean variable prepending a `not:` on its name in order to retrieve the inverted value of it. Example: `not:value_3_key_name`.
