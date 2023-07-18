@@ -4,6 +4,8 @@ Here is the description of the general properties of maps, layers, objects, and 
 
 ### Map properties
 
+In order to set the below properties in Tiled editor, click on `Map > Map Properties...`, then add your properties in `Custom Properties` panel.
+
 * **`world_map`** `[boolean]`: if true, will set this map as a World Map style. It basically activates mode7 and relevant scale factors.
 * **`footprint`** `[boolean]`: if true, the hero will leave footprints on the floor.
 * **`background_key`** `[string]`: the battle background key name in the case of a battle on this map.
@@ -28,6 +30,8 @@ Here is the description of the general properties of maps, layers, objects, and 
 
 ### Tile Layer properties
 
+In order to set the below properties in Tiled editor, click on a tile layer in Layers panel, then add your properties in `Custom Properties` panel.
+
 * **`over`** `[boolean|number]`: if it's a boolean and it's true, will set this layer always over the middle layer group, otherwise below. If it's a number, it represents a collision layer index, after this specified collision layer index (including it), this layer will be under the hero.
 * **`blend_mode`** `[string]`: specifies the blend mode of this layer. It can be `SCREEN` or `NORMAL`.
 * **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
@@ -35,11 +39,15 @@ Here is the description of the general properties of maps, layers, objects, and 
 
 ### Tile properties
 
+In order to set the below properties in Tiled editor, click on a tile in Tilesets panel, then add your properties in `Custom Properties` panel.
+
 * **`disable_footprint`** `[boolean]`: if true and footprints are enabled for this map, the hero won't show footprints when walking over the tile that this property is set.
 * **`half_crop`** `[boolean]`: if true and the current map is a world map type, the hero will have the lower half of his body cropped when walking over the tile that this property is set.
 * **`background_key`** `[string]`: sets the battle background that will be displayed if a battle starts when the hero is walking over the tile that this property is set.
 
 ### Object Layer properties
+
+In order to set the below properties in Tiled editor, click on a object layer in Layers panel, then add your properties in `Custom Properties` panel.
 
 By default, object layers are treated as collision layers, so every object you add to it will become a collision structure. If no property is passed, the object layer must have its name set as a value convertible to a number, this number will represent the collision index of the layer.
 * **`encounter_zone`** `[boolean]`: if set to true, this layer will specify some encounter zones of the map. The zones by themselves are rectangular objects created in this layer.
@@ -49,6 +57,8 @@ By default, object layers are treated as collision layers, so every object you a
 * **`join_with_layer`** `[number]`: specifies which collision layer index you want to join this collision layer with. Can't be used with `layer_index` property. This is useful when you have a lot of collision objects in a collision layer index, then you separate them into different object layers to better organize your map.
 
 ### Object properties
+
+In order to set the below properties in Tiled editor, click on an object in the map, then add your properties in `Custom Properties` panel.
 
 * **`split_polygon`** `[boolean]`: this property can only be applied to polygon objects. If set to true, it will split this polygon into chunks of the size of a tile. By doing this, the engine knows how to disable or enable collision in a particular tile. This is useful, for example, when you have moving jump events, like the ones over a pillar, so when moving a pillar, the new position where you can jump on will have the collision disabled, the old one will be enabled.
 * **`base_rate`** `[number]`: this is only valid if `encounter_zone` property is set to true in the layer that this object is in. The object that this property is set represents an encounter zone. It specifies the base encounter rate of this zone. This base rate has priority over the layer base rate.
