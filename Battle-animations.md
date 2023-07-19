@@ -117,6 +117,16 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
 
+* **`blink_sequence`** `[array]`: blink a sprite by tinting it multiple times given an interval.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+   * **`count`** `[number]`: the number of times this sprite will blink. Required property.
+   * **`interval`** `[number]`: the blink interval in ms. Required property.
+   * **`color`** `[object]`: the RGB color of the blink. Default is white.
+     * **`r`** `[number]`: the red component ranging from 0 to 1.
+     * **`g`** `[number]`: the green component ranging from 0 to 1.
+     * **`b`** `[number]`: the blue component ranging from 0 to 1.
+
 * **`colorize_sequence`** `[array]`: colorize a sprite.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
