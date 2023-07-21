@@ -67,6 +67,7 @@
   - [Layer tween event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#layer_tween-event)
   - [Layer visibility event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#layer_visibility-event)
   - [Look event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#look-event)
+  - [Main chars join split event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#main_chars_join_split-event)
   - [Map blend mode event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#map_blend_mode-event)
   - [Map opacity event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#map_opacity-event)
   - [Move event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#move-event)
