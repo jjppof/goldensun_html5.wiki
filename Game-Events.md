@@ -406,6 +406,31 @@ Madra standard chest:
 
 [[assets/game_events/chest.gif]]
 
+The engine also supports a simplified version for standard chests. Please find it below:
+
+```json
+{
+  "key_name": "chest",
+  "storage_keys": {
+    "animation": "pound_cube_chest"
+  },
+  "x": 28,
+  "y": 10,
+  "npc_type": "normal",
+  "movement_type": "idle",
+  "base_collision_layer": 2,
+  "events": [
+    {
+      "type": "chest",
+      "item": "pound_cube",
+      "standard_chest": true
+    }
+  ]
+}
+```
+
+You can replace almost everything from previous example by `"standard_chest": true`. Please notice that `"storage_keys.animation": "pound_cube_chest"` needs to be properly set with `closed` or `open` values in the storage db file.
+
 ### `"colorize_char"` event:
 
 Colorizes the char in a given color. It can also mix with grayscale levels in order to create a saturation effect.
@@ -750,6 +775,23 @@ Forces a char to keep looking at another char wherever it moves.
 * **`looker_npc_label`** `[string]`: the looker NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false. 
 * **`target_is_npc`** `[boolean]`: if true, it will select an NPC as target, otherwise, the hero. Optional property. Only valid if `look` property was set to true.
 * **`target_npc_label`** `[string]`: the target NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false. Only valid if `look` property was set to true.
+
+### `"main_chars_join_split"` event:
+
+This event facilitates the main chars split or join from main hero in cut scenes. It allows a main char to split from hero to a specific place or to join a main char with the hero. This event will create an NPC on-the-fly with `[main_char_key_name]/join_split_event` label when splitting and will destroy the first NPC it finds with this label when joining.
+
+#### Properties
+* **`mode`** `[string]`: whether it's splitting or joining. Must be one of the following: `"split"` or `"join"`. Required property.
+* **`main_char_key_name`** `[string]`: the main char key name. Required property.
+* **`destination`** `[object]`: only valid if `mode` property is `split`. Required property if `mode` is `split`. The destination position object when the main char is splitting. Optional property.
+  * **`x`** `[number]`: the `x` position destination. Optional property.
+  * **`y`** `[number]`: the `y` position destination. Optional property.
+* **`destination_incremental`** `[boolean]`: only valid if `mode` property is `split`. Whether the value passed in `destination` property will be incremented from main hero position or if it's an absolute value, for the latest, set this property to `false`. Optional property. Default is `true`.
+* **`destination_type`** `[string]`: only valid if `mode` property is `split`. Whether the value passed in `destination` property will be in pixel units or tile units. Must be one of the following: `"tile"` or `"px"`. Optional property. Default is `tile`.
+* **`wait_after`** `[number]`: the amount of time to be waited for after the split/join finished in ms. Optional property.
+* **`final_direction`** `[string]`: only valid if `mode` property is `split`. The final direction of the main char after it reached its final position. Must be one of the following: `"up"`, `"down"`, `"left"`, `"right"`, `"up_left"`, `"up_right"`, `"down_left"`, or `"down_right"`. Optional property.
+* **`keep_npc_collision_disable`** `[boolean]`: this event disables collision between NPCs and main hero while it's running, then it enables again on finish. If you want to keep it disabled, set this property to `true`. Optional property. Default is `false`.
+* **`dash`** `[boolean]`: if `true`, the main char will dash while it's moving instead of walk. Optional property. Default is `false`.
 
 ### `"map_blend_mode"` event:
 
