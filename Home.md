@@ -26,7 +26,7 @@ In order to start editing the assets to create your game, please follow some tut
 
 - Press G to enable grid mode (useful to check events position and tile numbers).
 - Press D to enable collision structures debug mode.
-- Find log files in `gshtml5-win32-x64\resources\app\logs` to check user input error.
+- Find log files in `gshtml5-win32-x64/resources/app/logs` to check user input error.
 - Press 1, 2, 3, or 4 keyboard keys to change screen size.
 
 ### Introduction for developers
