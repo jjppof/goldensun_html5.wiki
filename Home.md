@@ -22,6 +22,13 @@ In order to start editing the assets to create your game, please follow some tut
 - [[Random battles]]
 - [[Animated Tiles]]
 
+#### Helpful tips for debugging your game
+
+- Press G to enable grid mode (useful to check events position and tile numbers).
+- Press D to enable collision structures debug mode.
+- Find log files in `gshtml5-win32-x64\resources\app\logs` to check user input error.
+- Press 1, 2, 3, or 4 keyboard keys to change screen size.
+
 ### Introduction for developers
 
 The project has basically two important folders: `assets` and `base`. All the source code is located inside `base` folder. All the game assets (images, database files, sounds, etc) are located inside `assets` folder. An engine user will only modify the `assets` folder. Any modification in `assets` folder files will automatically be reflected in the game after a single restart, at least.
