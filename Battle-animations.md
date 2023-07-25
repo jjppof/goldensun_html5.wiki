@@ -85,6 +85,11 @@ The characters are placed along an ellipse. For the following properties, consid
   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
   * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's an instant change, set it to `"instantly"`.
 
+* **`set_frame_sequence`** `[array]`: plays a sprite animation.
+  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
+  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`frame_name`** `[string]`: the frame name to be set.
+
 * **`play_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
