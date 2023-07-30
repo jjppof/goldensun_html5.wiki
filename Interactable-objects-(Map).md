@@ -37,7 +37,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`y0`** `[number]`: the initial y position of the rect range. Only required if `type` was set with `"rect"`.
   * **`x1`** `[number]`: the final x position of the rect range. Only required if `type` was set with `"rect"`.
   * **`y1`** `[number]`: the final y position of the rect range. Only required if `type` was set with `"rect"`.
-  * **`collision_layer`** `[number]`: the collision layer index that the posision(s) set are allowed.
+  * **`collision_layer`** `[number]`: the collision layer index that the posision(s) set are allowed. Required property.
 * **`not_allowed_tiles`** `[array]`: array of tiles where related events won't be created:
   * **`x`** `[number]`: the tile x position.
   * **`y`** `[number]`: the tile y position.
