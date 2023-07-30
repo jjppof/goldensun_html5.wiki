@@ -155,7 +155,7 @@ The characters are placed along an ellipse. For the following properties, consid
 
 #### Common properties for all sequences:
 
-* **`ignore_if_dodge`** `[boolean]`: is true, this animation sequence will be ignored. Optional property. Default is `false`.
+* **`ignore_if_dodge`** `[boolean]`: is true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
 
 #### Some builtin custom filters:
 * `flame`: flame coloring the sprite. Value is boolean. True if you want to activate.
