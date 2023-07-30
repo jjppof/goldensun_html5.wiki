@@ -30,8 +30,14 @@ These are the properties that can be set when creating an Interactable Object in
 * **`collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that need an upper layer will use this property.
 * **`block_climb_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. If this property is set, a collision block will be created in the resulting collision layer.
 * **`allowed_tiles`** `[array]`: array of allowed tiles that the object can be positioned in:
-  * **`x`** `[number]`: the tile x position.
-  * **`y`** `[number]`: the tile y position.
+  * **`type`** `[string]`: whether this tile specification is for a single tile or a rectangular range. Optional property. Default is `"tile"`.
+  * **`x`** `[number]`: the tile x position. Only required if `type` was set with `"tile"`.
+  * **`y`** `[number]`: the tile y position. Only required if `type` was set with `"tile"`.
+  * **`x0`** `[number]`: the initial x position of the rect range. Only required if `type` was set with `"rect"`.
+  * **`y0`** `[number]`: the initial y position of the rect range. Only required if `type` was set with `"rect"`.
+  * **`x1`** `[number]`: the final x position of the rect range. Only required if `type` was set with `"rect"`.
+  * **`y1`** `[number]`: the final y position of the rect range. Only required if `type` was set with `"rect"`.
+  * **`collision_layer`** `[number]`: the collision layer index that the posision(s) set are allowed.
 * **`not_allowed_tiles`** `[array]`: array of tiles where related events won't be created:
   * **`x`** `[number]`: the tile x position.
   * **`y`** `[number]`: the tile y position.
