@@ -29,7 +29,7 @@ These are the properties that can be set when creating an Interactable Object in
 * **`intermediate_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that need an intermediate layer will use this property.
 * **`collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. Any related events that need an upper layer will use this property.
 * **`block_climb_collision_layer_shift`** `[number]`: this number will be added to `base_collision_layer`. If this property is set, a collision block will be created in the resulting collision layer.
-* **`allowed_tiles`** `[array]`: array of allowed tiles that the object can be positioned in:
+* **`allowed_tiles`** `[array]`: array of objects that specifies allowed tiles that this interactable object can be positioned in:
   * **`type`** `[string]`: whether this tile specification is for a single tile or a rectangular range. Must be one of the following: `"tile"` or `"rect"`. Optional property. Default is `"tile"`.
   * **`x`** `[number]`: the tile x position. Only required if `type` was set with `"tile"`.
   * **`y`** `[number]`: the tile y position. Only required if `type` was set with `"tile"`.
