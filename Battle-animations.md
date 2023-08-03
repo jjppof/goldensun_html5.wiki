@@ -33,7 +33,7 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 * **`x_sequence`** `[array]`: controlling the `x` property of a sprite in pixels.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"allies"` if you're referring to allies, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the previous action for the current sprite. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this property is of `object` type, you can use it to define a range of numbers:
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this property is of `object` type, you can use it to define a range of numbers:
     * **`starting_value`** `[number]`: the initial number of the range. Required property.
     * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
     * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optiional property. Default is `false`.
