@@ -41,8 +41,8 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
   * **`to_expression`** `[string]`: for whatever is the resulting value of `to` property, this property modifies its final value by a given math expression. Use `v` to reference the to value. Example: `"v * 2 / (v ^ 3) + sqrt(v)"`. Optional property.
   * **`shift`** `[number|array|object]`: the value to be added to the resulting value from `to` property. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this project is set as an `object`, the behavior will be just like `start_delay` property, please check it.
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
-  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
-  * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's an instant change, set it to `"instantly"`.
+  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
+  * **`duration`** `[number]`: how low this animation is going to last in ms.
   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to its initial value.
 
 * **`y_sequence`** `[array]`: controlling the `y` property of a sprite in pixels. Same properties as `x_sequence`.
@@ -72,8 +72,8 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
   * **`to`** `[number|string]`: the value you're targeting. It can also be `"default"` to return to default position or `"cast_position"` to go to the cast position (allies or opponent, it depends on who is casting).
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
   * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
-  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`. In the case you're setting an instantly initial animation, set it to `"initial"`.
-  * **`duration`** `[number|string]`: how low this animation is going to last in ms. If it's an instant change, set it to `"instantly"`.
+  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
+  * **`duration`** `[number]`: how low this animation is going to last in ms.
 
 * **`set_frame_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
