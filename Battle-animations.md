@@ -64,16 +64,6 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 * **`hue_angle_sequence`** `[array]`: controls the hue angle of a sprite in rad. Same properties as `rotation_sequence`.
 
-The characters are placed along an ellipse. For the following properties, consider this image:
-
-![goldedn_sun_html5_ellipse_axes](https://i.ibb.co/sq8DP8Z/ellipse.png)
-
-* **`x_ellipse_axis_factor_sequence`** `[array]`: this property controls the major axis of the ellipses (green line in the picture) of a sprite that has its movement bound to this ellipse. Default value: 70. Same properties as `x_sequence` plus the one below.
-  * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
-
-* **`y_ellipse_axis_factor_sequence`** `[array]`: this property controls the minor axis of the ellipses (blue line in the picture) of a sprite that has its movement bound to this ellipse. Default value: 3.2. Same properties as `x_sequence` plus the one below.
-  * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
-
 * **`center_shift_sequence`** `[array]`: this property controls how far a fighter sprite will be from the center of the stage. Default value: 0. Same properties as `x_sequence` plus the one below.
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
 
