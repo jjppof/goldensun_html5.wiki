@@ -124,6 +124,8 @@ We'll now set the value of the `interactable_object/pillar_01` property. It expe
 }
 ```
 
+It's good practice to always set `"base_collision_layer"` value. But if not passed, the default value is `0`.
+
 Please notice that in the `"allowed_tiles"` property, we set all allowed tiles that this IO can be in, it corresponds to the following area:
 
 [[assets/io_tutorial/allowed_tiles.png]]
