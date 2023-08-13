@@ -93,6 +93,8 @@ We'll now set the value of the `npc/alex` property. It expects a json object con
 }
 ```
 
+It's good practice to always set `"base_collision_layer"` value. But if not passed, the default value is `0`.
+
 The result:
 
 [[assets/npc_tutorial/talking_to_alex.png]]
