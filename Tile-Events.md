@@ -36,15 +36,15 @@ Use this event to toggle the hero state between climbing and not climbing. Anima
 
 #### Properties
 
-* **`change_to_collision_layer`** `[number]`: the destination collision layer after this event take effect. Optional property. Default value is current collision layer.
+* **`change_to_collision_layer`** `[number]`: the destination collision layer after this event takes effect. Optional property. Default value is current collision layer.
 
 ### `"collision"` event:
 
-Use this event to change the collision layer of the map. This event is fired when the hero leaves this event position based on the activation direction. The activation direction of this event must be one of the following: `"right"`, `"left"`, `"up"` or `"down"`.
+Use this event to change the collision layer of the map. This event is fired when the hero leaves this event position based on the activation direction. The activation direction can be one or a list of the following: `"right"`, `"left"`, `"up"`, `"down"`, `"up_left"`, `"down_left"`, `"up_right"`, `"down_right"`.
 
 #### Properties
 
-* **`dest_collision_layer`** `[number]`: the destination collision layer after this event take effect. Required property.
+* **`dest_collision_layer`** `[number]`: the destination collision layer after this event takes effect. Required property.
 
 ### `"event_trigger"` event:
 
