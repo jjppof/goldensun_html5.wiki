@@ -76,6 +76,8 @@ GSHTML5 can have different collision layers, when building a map, you may want t
 
 [[assets/map_tutorial/buildings_over_property.png]]
 
+For full explanation regarding the `over` property, please check this [page](https://github.com/jjppof/goldensun_html5/wiki/General-properties).
+
 ### Collision layers
 
 As explained earlier, GSHTML5 can have different collision layers. By default, object layers are treated as collision layers, so every object you add to it will become a collision structure. If no extra property is passed to these layers, the object layer must have its name set as a value convertible to a number, this number will represent the collision index of the layer. Always start from 0 index.
