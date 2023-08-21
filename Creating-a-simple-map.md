@@ -153,7 +153,7 @@ Now our example map is done!
 
 ### Final setup and testing
 
-Now you just need to register your map in `maps_db.json`, you can check details about this file [here](https://github.com/jjppof/goldensun_html5/wiki/%5BDatabase%5D-Maps). But for now, just adding the below is enough:
+Now you just need to register your map in `maps_db.json`, you can check details about this file [here](https://github.com/jjppof/goldensun_html5/wiki/Maps). But for now, just adding the below is enough:
 
 ```json
 {
