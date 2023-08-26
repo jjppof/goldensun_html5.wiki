@@ -70,6 +70,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`on_enable`** `[boolean]`: if true, this event will be fired on this interactable object enable.
   * **`event`** `[object]`: the Game Event description. See Game Event section to have more info.
 * **`entangled_by_bush`** `[boolean]`: if true, this interactable object will be entangled by a bush.
+* **`affected_by_reveal`** `[boolean]`: if true, this interactable object will be affected by Reveal. Reveal psynergy will toggle this IO enableness.
 * **`after_push_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated when this interactable object is manually pushed, not by psynergy. Optional property.
 * **`psynergies_info`** `[object]`: an object of psynergy keys that this Interactable Object interacts with and the associated settings of the specified psynergy.
   * **`[ability key name]`** `[object]`: ability key name as the object key
