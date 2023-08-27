@@ -139,7 +139,7 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`open_door`** `[boolean]`: starts an open dor animation before teleporting. Optional property. Default value is `false`.
 * **`door_settings`** `[object]`: a set of configurations to tell how to properly replace closed-door tiles with open-door tiles. Only valid if `open_door` property was set to `true`. Optional property.
   * **`door_open_sfx`** `[string]`: the sfx to be played when the door is open. Optional property. Default value is `"door/open_door"`.
-  * **`replace_map`** `[array]`: list of settings telling how to replace each tile of the door. The size of this list is the same as the size of tiles the teleport door has. Required property. For tile ids in below properties, you can get them from Tiled by clicking on a tile in the Tileset widget then the id will appear in the clicked tile properties.
+  * **`replace_map`** `[array]`: list of settings telling how to replace each tile of the door. The size of this list is the same as the size of tiles the teleport door has. Required property. All the tile positions and offsets passed on this property have to be in terms of Tiled map tile size.. For tile ids in below properties, you can get them from Tiled by clicking on a tile in the Tileset widget then the id will appear in the clicked tile properties.
     * **`tile_layer`** `[string]`: the tile layer name where this door tile is. Required property.
     * **`from_tile_id`** `[number]`: the current/closed door tile id. Required property.
     * **`to_tile_id`** `[number]`: the open door tile id. Required property.
