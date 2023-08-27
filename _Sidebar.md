@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Introduction for developers]]
 - Tutorials
   - [[What's a JSON file]]
   - [[Creating spritesheets with Texture Packer or Free texture packer]]
