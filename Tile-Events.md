@@ -139,12 +139,14 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`open_door`** `[boolean]`: starts an open dor animation before teleporting. Optional property. Default value is `false`.
 * **`door_settings`** `[object]`: a set of configurations to tell how to properly replace closed-door tiles with open-door tiles. Only valid if `open_door` property was set to `true`. Optional property.
   * **`door_open_sfx`** `[string]`: the sfx to be played when the door is open. Optional property. Default value is `"door/open_door"`.
-  * **`replace_map`** `[array]`: list of settings telling how to replace each tile of the door. The size of this list is the same as the size of tiles the teleport door has. Required property.
+  * **`replace_map`** `[array]`: list of settings telling how to replace each tile of the door. The size of this list is the same as the size of tiles the teleport door has. Required property. For tile ids in below properties, you can get them from Tiled by clicking on a tile in the Tileset widget then the id will appear in the clicked tile properties.
     * **`tile_layer`** `[string]`: the tile layer name where this door tile is. Required property.
     * **`from_tile_id`** `[number]`: the current/closed door tile id. Required property.
     * **`to_tile_id`** `[number]`: the open door tile id. Required property.
     * **`offset_x`** `[number]`: the x tile offset number of this door tile from event x position. Required property.
     * **`offset_y`** `[number]`: the y tile offset number of this door tile from event y position. Required property.
+    * **`origin_x`** `[number]`: the x origin Tiled tile position where above offset properties will be applied. This property is useful when your Tiled map tile size is different than in-game tile size. Optional property. If not passed, the engine will try to infer the Tiled tile position from event in-game position.
+    * **`origin_y`** `[number]`: the y origin Tiled tile position where above offset properties will be applied. This property is useful when your Tiled map tile size is different than in-game tile size. Optional property. If not passed, the engine will try to infer the Tiled tile position from event in-game position.
 * **`start_climbing`** `[boolean]`: fires a climbing-start animation before teleporting and starts in the climbing mode in the target map. Optional property. Default value is `false`.
 * **`stop_climbing`** `[boolean]`: stops climbing after teleporting. Starts in the non-climbing mode (idle mode) in the target map. Optional property. Default value is `false`.
 * **`keep_encounter_cumulator`** `[boolean]`: if true, it will keep the encounter accumulator value when teleporting. It only keeps when teleporting between maps with same key name. Optional property. Default value is `true`.
