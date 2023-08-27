@@ -43,4 +43,71 @@ You'll probably drag and drop the action directory into the texture packer app a
 
 [[assets/sprites_tutorial/save.png]]
 
+## Animations setup in GSHTML5
+
+Sprites animations are mainly set under database json files. Examples: `interactable_objects_db.json`, `npc_db.json`, and `misc_animations_db.json`. If we get an NPC, for example, it can have multiple actions and each action can have multiple animations. Currently, each action should have it's own spritesheet files (json file and image with sprites). By definition, an **action** is a set of animations, and an **animation** is a set of frames. For our NPC, `walk` could be an action that will contain multiple animations like `up`, `down`, `right`, `left`, etc, each animation will have a certain number of frames. This example in database file:
+
+```json
+"actions": {
+    "walk": {
+        "spritesheet": {
+            "json": "assets/images/spritesheets/main_chars/isaac_walk.json",
+            "image": "assets/images/spritesheets/main_chars/isaac_walk.png"
+        },
+        "animations": [
+            "down",
+            "up",
+            "left",
+            "right",
+            "down_left",
+            "down_right",
+            "up_left",
+            "up_right"
+        ],
+        "frames_count": 6,
+        "frame_rate": 8
+    }
+}
+```
+
+In above example, `walk` action will have multiple animations, one for each direction. All animations have six frames and a rate of 8 frames per second. By default, animations will loop forever.
+
+But we may face some situations in which we want different settings per animation, so instead of setting a number in `frames_count`, `frame_rate`, or `loop`, we can set an array. The indexes of the array have to match with the index of the animation in `animations` property. The following is the interactable object for Frost psynergy where we have a pool and a ice pillar:
+
+```json
+"actions": {
+    "frost_pool": {
+        "animations": ["pool", "pillar"],
+        "frame_rate": [5, 8],
+        "frames_count": [2, 6],
+        "loop": [true, false],
+        "spritesheet": {
+            "image": "assets/images/interactable_objects/psynergy_frost.png",
+            "json": "assets/images/interactable_objects/psynergy_frost.json"
+        }
+    }
+}
+```
+
+The frost pool has a frame count of 2, frame rate of 5 and will loop. While the ice pillar has a frame count of 6, frame rate of 8 and won't loop. The pillar animation here is for when the pool is getting frozen and becoming the pillar itself.
+
+Now, if you want even more control, you can set per-frame `frame_rate`, so instead of setting a number for an animation, you set an array for it. Growth sprout example:
+
+```json
+"actions": {
+    "growth": {
+        "animations": ["sprout", "growing", "no_target"],
+        "frame_rate": [[0.4, 2], 8, 10],
+        "frames_count": [2, 6, 7],
+        "loop": [true, false, false],
+        "spritesheet": {
+            "image": "assets/images/interactable_objects/psynergy_growth.png",
+            "json": "assets/images/interactable_objects/psynergy_growth.json"
+        }
+    }
+}
+```
+
+While animations `"growing"` and `"no_target"` have a fixed `frame_rate` of 8 and 10, respectively, `"sprout"` animation of 2 frames count, has a rate of 0.4 for the first frame, and 2 for the second frame.
+
 
