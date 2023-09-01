@@ -39,6 +39,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
     * `"climb"`: create four climb events corresponding to top/bottom entrance/exit.
     * `"rope"`: create four rope events around this object, which is a rope dock, so the hero can jump into it.
   * **`active`** `[bool]`: if it's initially active or not.
+  * **`dont_propagate_affected_by_reveal`** `[bool]`: if true and if this interactable object is affected by Reveal psynergy, this event won't be sensible to Reveal. Optional property. Default is `false`.
   * **`x_shift`** `[number]`: the amount of x shift in tile size of the event position.
   * **`y_shift`** `[number]`: the amount of y shift in tile size of the event position.
   * **`dynamic`** `[bool]`: only for `"climb"` type. If true, collision blocks will be created to limit the climbing area.
