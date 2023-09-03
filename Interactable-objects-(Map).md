@@ -66,7 +66,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`dust_animation`** `[boolean]`: whether some dust will be shown when the interactable object touches the ground.
   * **`water_animation`** `[boolean]`: whether this interactable object will fall in the water.
 * **`active`** `[boolean]`: if false, this interactable object won't be visible, won't have a collision body and the hero can't interact with it. Default is `true`.
-* **`enable`** `[boolean]`: if true, this interactable object is enabled, it will be shown on the map and also be able to interact. Default is `true`.
+* **`enable`** `[boolean]`: if false, this interactable object is on the map, but the hero can't interact with it. Default is `true`.
 * **`toggle_enable_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated on this interactable object enabling or disabling.
   * **`on_enable`** `[boolean]`: if true, this event will be fired on this interactable object enable.
   * **`event`** `[object]`: the Game Event description. See Game Event section to have more info.
