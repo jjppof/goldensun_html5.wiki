@@ -38,9 +38,10 @@ These are the properties that can be set when creating an Interactable Object in
   * **`x1`** `[number]`: the final x position of the rect range. Only required if `type` was set with `"rect"`.
   * **`y1`** `[number]`: the final y position of the rect range. Only required if `type` was set with `"rect"`.
   * **`collision_layer`** `[number]`: the collision layer index that the posision(s) set are allowed. Required property.
-* **`not_allowed_tiles`** `[array]`: array of tiles where related events won't be created:
-  * **`x`** `[number]`: the tile x position.
-  * **`y`** `[number]`: the tile y position.
+* **`not_allowed_tiles`** `[array]`: array of tiles where related events won't be created. Optional property.
+  * **`x`** `[number]`: the tile x position. Required property.
+  * **`y`** `[number]`: the tile y position. Required property.
+  * **`control_key`** `[string]`: a storage variable key name of boolean type. If this property is set, the `not_allowed_tiles` property effect will only be applied if the passed storage key has its value set to true. Required property.
 * **`events_info`** `[object]`: some extra properties to be defined when describing the events that this object creates. These events are defined in the interactable objects database file by the `events` property. This database property is an array, so in order to identify which event an extra property that will be set here belongs, is necessary to specify the index of the event of the `event` array in database file. Example: `"events_info": {"0": "collision_layer_shift": 2}}`, so the event of index `0` will have the `collision_layer_shift` property set to `2`.
   * **`active`** `[bool]`: if it's initially active or not.
   * **`x_shift`** `[number]`: the amount of x shift in tile size relative to the event position.
