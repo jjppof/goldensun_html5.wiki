@@ -56,6 +56,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`walk_over_rope`** `[bool]`: property only for `"rope"` type. If true, the hero will walk over the rope instead of climb.
   * **`rope_collision_layer`** `[number]`: property only for `"rope"` type. The rope specific collision layer.
   * **`dock_exit_collision_layer`** `[number]`: property only for `"rope"` type. The collision layer that the hero will be on exit of rope.
+  * **`dont_propagate_affected_by_reveal`** `[boolean]`: if true and if this interactable object is affected by Reveal psynergy, this event won't be sensible to Reveal. Optional property. Default is `false`.
 * **`allow_jumping_over_it`** `[boolean]`: if true, a jump event won't be stopped if the jump target location has this interactable object. Default if `false`.
 * **`allow_jumping_through_it`** `[boolean]`: if true, a jump event won't be stopped if the location between the jump start and target locations has this interactable object. Default if `false`.
 * **`object_drop_tiles`** `[object]`: property only valid for `pushable` interactable objects. This property is an object that defines the behavior of an interactable object drop when pushing it.
