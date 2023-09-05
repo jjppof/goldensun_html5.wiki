@@ -909,6 +909,14 @@ Controls a char collision body. Enables, disables, or destroys it.
   * `"enable"`: enables collision for this char.
   * `"remove"`: destroys this char collision body.
 
+### `"set_io_activation"` event:
+
+Controls an Interactable Object activation. If an IO is deactivated, it won't be visible, won't have a collision body, and won't be able to interact with it.
+
+#### Properties
+* **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
+* **`io_active`** `[boolean]`: if true, the IO will be activated. Optional property. Default is true.
+
 ### `"set_io_collision"` event:
 
 Controls an Interactable Object collision body. Enables, disables, or destroys it.
@@ -919,6 +927,14 @@ Controls an Interactable Object collision body. Enables, disables, or destroys i
   * `"disable"`: disables collision for this interactable object.
   * `"enable"`: enables collision for this interactable object.
   * `"remove"`: destroys this interactable object collision body.
+
+### `"set_io_visibility"` event:
+
+Controls an Interactable Object visibility. Even if it's not visible, the IO will have a collision body and the hero will be able to interact with it.
+
+#### Properties
+* **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
+* **`visible`** `[boolean]`: if true, the IO will be visible. Optional property. Default is true.
 
 ### `"set_party_coins"` event:
 
