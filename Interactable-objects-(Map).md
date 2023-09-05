@@ -12,6 +12,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`enable`**: `[storage_key_name]`: see `enable` in this doc to see what this property does.
   * **`animation`**: `[storage_key_name]`: see `animation` in this doc to see what this property does.
   * **`entangled_by_bush`**: `[storage_key_name]`: see `entangled_by_bush` in this doc to see what this property does.
+  * **`affected_by_reveal`**: `[storage_key_name]`: see `affected_by_reveal` in this doc to see what this property does.
 * **`x`** `[number]`: the tile x position.
 * **`y`** `[number]`: the tile y position.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
