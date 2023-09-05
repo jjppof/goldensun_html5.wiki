@@ -69,6 +69,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`water_animation`** `[boolean]`: whether this interactable object will fall in the water.
 * **`active`** `[boolean]`: if false, this interactable object won't be visible, won't have a collision body and the hero can't interact with it. Default is `true`.
 * **`enable`** `[boolean]`: if false, this interactable object is on the map, but the hero can't interact with it. Default is `true`.
+* **`visible`** `[boolean]`: if false, this interactable object is not initially visible, but the hero can interact with it and its collision body is active. Default is `true`.
 * **`toggle_enable_events`** `[array]`: this property is an array of objects that will hold Game Events that will be activated on this interactable object enabling or disabling.
   * **`on_enable`** `[boolean]`: if true, this event will be fired on this interactable object enable.
   * **`event`** `[object]`: the Game Event description. See Game Event section to have more info.
