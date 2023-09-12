@@ -328,15 +328,6 @@ Sets the level of a char to a given value.
 * **`target_char_key`** `[string]`: the main char key name to have his/her level changed. Required property.
 * **`target_level_value`** `[number]`: the level value to be set. Required property.
 
-### `"char_set_activation"` event:
-
-Activates or deactivates an NPC or hero.
-
-#### Properties
-* **`is_npc`** `[boolean]`: if true, it will toggle activation in an NPC, otherwise, the hero. Required property.
-* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
-* **`active`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
-
 ### `"chest"` event:
 
 This event type manages item-get through standard chests or boxes, pots, etc. It executes the item-get animation and shows the appropriate dialog boxes. When using the standard chest, it must be an NPC with `"chest"` key name. The event must be fired by NPC interaction in this case.
@@ -888,14 +879,14 @@ Game event to get psynergy stones. The psynergy stone must be an NPC with `"psyn
 
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the stone shatters. Optional property.
 
-### `"set_char_visibility"` event:
+### `"set_char_activation"` event:
 
-Controls a char sprite visibility.
+Activates or deactivates an NPC or hero.
 
 #### Properties
-* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`is_npc`** `[boolean]`: if true, it will toggle activation in an NPC, otherwise, the hero. Required property.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
-* **`visible`** `[boolean]`: if true, the char will be visible. Required property.
+* **`active`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
 
 ### `"set_char_collision"` event:
 
@@ -908,6 +899,15 @@ Controls a char collision body. Enables, disables, or destroys it.
   * `"disable"`: disables collision for this char.
   * `"enable"`: enables collision for this char.
   * `"remove"`: destroys this char collision body.
+
+### `"set_char_visibility"` event:
+
+Controls a char sprite visibility.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`visible`** `[boolean]`: if true, the char will be visible. Required property.
 
 ### `"set_io_activation"` event:
 
