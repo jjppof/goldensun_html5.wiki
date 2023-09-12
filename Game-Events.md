@@ -335,7 +335,7 @@ Activates or deactivates an NPC or hero.
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will toggle activation in an NPC, otherwise, the hero. Required property.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
-* **`activate`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
+* **`active`** `[boolean]`: if true, it will activate the char, otherwise it will deactivate. Required property.
 
 ### `"chest"` event:
 
