@@ -26,7 +26,9 @@ You'll probably drag and drop the action directory into the texture packer app a
 - Use *JSON (hash)* as *Format*.
 - Check *Remove file ext*.
 - Check *Prepend folder names*.
+- Uncheck *Allow rotation*.
 - Click on *Add folder* button to select the action folder and load content into Free texture packer.
+- Fill *Texture name* and *Save path* fields.
 - Save your spritesheet.
 
 ## Saving a sprite with Golden Sun Editor:
