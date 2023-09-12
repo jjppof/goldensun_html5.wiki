@@ -276,6 +276,7 @@ Starts or stops a char animation.
 * **`loop`** `[boolean]`: if true, the animation will loop. Optional property. Only valid if `stop_animation` is not set or it's `false`. If not set, will use animation default value.
 * **`stop_animation`** `[boolean]`: if true, the animation will be stopped instead of getting started. Optional property. Default value is `false`.
 * **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
+* **`reset_before_start`** `[boolean]`: if true, the animation will return to the first frame before being played. Optional property. Only valid if `stop_animation` is set to `false`. Default value is `true`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
 
 ### `"char_blend_mode"` event:
