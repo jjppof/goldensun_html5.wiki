@@ -784,6 +784,7 @@ This event facilitates the main chars split or join from main hero in cut scenes
 * **`final_direction`** `[string]`: only valid if `mode` property is `split`. The final direction of the main char after it reached its final position. Must be one of the following: `"up"`, `"down"`, `"left"`, `"right"`, `"up_left"`, `"up_right"`, `"down_left"`, or `"down_right"`. Optional property.
 * **`keep_npc_collision_disable`** `[boolean]`: this event disables collision between NPCs and main hero while it's running, then it enables again on finish. If you want to keep it disabled, set this property to `true`. Optional property. Default is `false`.
 * **`dash`** `[boolean]`: if `true`, the main char will dash while it's moving instead of walk. Optional property. Default is `false`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the join/split is finished. Optional property.
 
 ### `"map_blend_mode"` event:
 
