@@ -24,9 +24,11 @@ In order to set the below properties in Tiled editor, click on `Map > Map Proper
 * **`real_tile_width`** `[number]`: the map tile width to be considered in the engine. This is useful when the tile size in Tiled is different from the desired one in the engine.
 * **`real_tile_height`** `[number]`: the map tile height to be considered in the engine. This is useful when the tile size in Tiled is different from the desired one in the engine.
 * **`game_events`** `[array]`: an array containing Game Event objects info. These events will be fired on map load. See [[Game Events]] section to see how to fill this property.
-* **`tile_event/[key_name]`** `[object]`: an object containing info about a Tile Event. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [TileEvents] section to see how to fill this property.
-* **`npc/[key_name]`** `[object]`: an object containing info about a NPC. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [NPCs] section to see how to fill this property.
-* **`interactable_object/[key_name]`** `[object]`: an object containing info about an Interactable Object. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [InteractableObjects] section to see how to fill this property.
+* **`before_config_game_events`** `[array]`: an array containing Game Event objects info. These events will be fired on map load, but before layers configuration and NPC/IO creation, so be careful when using it. This property is generally useful when changing storage vars that will affect IO or an NPC. See [[Game Events]] section to see how to fill this property.
+* **`tile_event/[key_name]`** `[object]`: an object containing info about a Tile Event. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [[Tile Events]] section to see how to fill this property.
+* **`npc/[key_name]`** `[object]`: an object containing info about a NPC. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [[NPCs (Map)]] section to see how to fill this property.
+* **`interactable_object/[key_name]`** `[object]`: an object containing info about an Interactable Object. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [[Interactable objects (Map)]] section to see how to fill this property.
+* **`game_event/[key_name]`** `[object]`: an object containing info about a single Game Event. The event set here won't be fired automatically, it needs to be explicitly called. `[key_name]` in property name can be replaced by anything. Repeat this property as much as needed. See [[Game Events]] section to see how to fill this property.
 
 ### Tile Layer properties
 
