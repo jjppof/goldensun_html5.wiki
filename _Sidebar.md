@@ -86,6 +86,7 @@
   - [Set value event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_value-event)
   - [Storage change event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#storage_change-event)
   - [Summon event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#summon-event)
+  - [Teleport event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#teleport-event)
   - [Tile event manage event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#tile_event_manage-event)
   - [Timer event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#timer-event)
   - [Tint char event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#tint_char-event)
