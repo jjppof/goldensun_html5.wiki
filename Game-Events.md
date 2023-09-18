@@ -986,6 +986,18 @@ Game Event to get a summon. If getting a summon with animation, the summon stone
 * **`animate`** `[string]`: is true, the standard animation to get a summon will be played. In order for this to happen, this event must be fired by NPC interaction. Optional property. Default is `true`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the summon is gotten. Optional property.
 
+### `"teleport"` event:
+
+Teleports to another map. Please notice that after this event is called, the current map will be unmounted. Use it wisely.
+
+#### Properties
+* **`target_map_key`** `[string]`: the target map key name. Required property.
+* **`target_tile_position`** `[object]`: the x and y target position in the target map. Required property.
+  * **`x`** `[number]`: the x tile position. Required property.
+  * **`y`** `[number]`: the y tile position. Required property.
+* **`target_collision_layer`** `[string]`: the destination collision layer index. Required property.
+* **`target_direction`** `[string]`: the hero direction after teleporting. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Required property.
+
 ### `"tile_event_manage"` event:
 
 Manages some properties of a selected Tile Event.
