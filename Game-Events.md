@@ -602,7 +602,8 @@ Shows an emoticon above the char.
 
 #### Properties
 * **`emoticon`** `[string]`: the unique key name of the emoticon to be shown. Required property.
-* **`duration`** `[number]`: for how long the emoticon will be shown in ms. Optional property. Default value is `800`.
+* **`duration`** `[number]`: for how long the emoticon will be shown in ms. Pass `-1` if you want the emoticon to be shown for an undetermined amount of time, in this case, you'll need to call this event one more time with `destroy_emoticon` set to true to remove the emoticon. Optional property. Default value is `800`.
+* **`destroy_emoticon`** `[boolean]`: destroys the emoticon. This is useful if you set `duration` to `-1` in a previous call of this event. If this property is set to true, events in `finish_events` won't be called. Optional property. Default value is `false`.
 * **`sound_effect`** `[string]`: an SFX key name to be played on emoticon show. Optional property.
 * **`is_npc`** `[boolean]`: if true, it will show an emoticon over an NPC, otherwise, the hero. Required property.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
@@ -611,7 +612,7 @@ Shows an emoticon above the char.
   * **`y`** `[number]`: the y position in px. Optional property. If not set, it will use the default location (above the char).
 * **`face_hero`** `[boolean]`: if true and target char is not the hero, it will force the target char to face the hero. Optional property. Default is `false`.
 * **`reset_direction`** `[boolean]`: if true and target char is not the hero, it will return that target char direction to the previous one before this event. Optional property. Default is `true`. Only valid if `face_hero` was set to `true`.
-* **`finish_events`** `[array]`: a list of Game Events that will be fired after the emoticon hides. Optional property.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired after the emoticon hides. This property is only valid if `destroy_emoticon` is set to false. Optional property.
 
 ### `"event_activation"` event:
 
