@@ -309,10 +309,10 @@ Changes the char sprite HUE angle.
 
 ### `"char_item_manipulation"` event:
 
-Adds, removes, equips an item, or sets it broken or non-broken for a char.
+Adds, removes, equips an item, or sets it broken or non-broken for a char. If a char is not specified will apply the chosen action for the first char in the sequence that can have this action applied.
 
 #### Properties
-* **`char_key`** `[string]`: the main char key name to have his/her items manipulated. Required property.
+* **`char_key`** `[string]`: the main char key name to have his/her items manipulated. If it's not specified, the action will be applied in the first char in the sequence that can have this action applied. Optional property.
 * **`control_type`** `[string]`: sets what type of item manipulation it's going to be. It must be `"add"`, `"set_equip"`, `"remove"`, or `"set_broken"`. Required property.
 * **`item_key`** `[string]`: will add an item with this item key if `control_type` was set as `"add"`, otherwise will try to find the first item in inventory with this item key. Optional property. This property should not be set with `equip_slot` and `slot_index`.
 * **`slot_index`** `[number]`: will try to select an item in the index given by this property. Optional property. This property should not be set with `equip_slot` and `item_key`.
@@ -320,6 +320,8 @@ Adds, removes, equips an item, or sets it broken or non-broken for a char.
 * **`equip`** `[boolean]`: whether it's to equip or not the selected item. Optional property. Only valid if `control_type` was set with `"set_equip"` or `"add"`.
 * **`broken`** `[boolean]`: whether it's to set the selected item as broken or not. Optional property. Only valid if `control_type` was set with `"set_broken"`.
 * **`amount`** `[number]`: the number of items to be added or removed. Optional property. Only valid if `control_type` was set with `"remove"` or `"add"`.
+* **`manipulation_done_events`** `[array]`: a list of Game Events that will be fired if the chosen action succeeds. This list will only be called if `control_type` property is set to `"add"` or `"remove"` and, in the case of `"remove"`, it will only be called if `char_key` property wasn't specified. Optional property.
+* **`manipulation_fail_events`** `[array]`: a list of Game Events that will be fired if the chosen action fails. This list will only be called if `control_type` property is set to `"add"` or `"remove"` and, in the case of `"remove"`, it will only be called if `char_key` property wasn't specified. Optional property.
 
 ### `"char_level_change"` event:
 
@@ -710,11 +712,11 @@ Starts or stops an Interactable Object animation.
 
 ### `"item_checks"` event:
 
-Do some checks related to items. Check if char has item, if item is broken, if it's equipped, or if char has a specific quantity of an item.
+Do some checks related to items. Check if char has item, if item is broken, if it's equipped, or if char has a specific quantity of an item. If a char is not specified, the check will be done in all chars in sequence.
 
 #### Properties
 * **`control_type`** `[string]`: the type of check to be done. Must be one of the following: `"has_item"`, `"is_broken"`, `"equipped"`, or `"quantity_check"`. Required property.
-* **`char_key`** `[string]`: the key name of the char to have his/her items analyzed. Required property.
+* **`char_key`** `[string]`: the key name of the char to have his/her items analyzed. If this property is not specified, the chosen check will be applied to all chars in sequence. Optional property.
 * **`item_key`** `[string]`: will try to find the first item in inventory with this item key. Optional property. This property should not be set with `slot_index`.
 * **`slot_index`** `[number]`: will try to select an item in the index given by this property. Optional property. This property should not be set with `item_key`.
 * **`quantity`** `[number]`: the number of items to be checked. Optional property. Default value is `1`. Only valid if `control_type` property was set with `"quantity_check"`;
