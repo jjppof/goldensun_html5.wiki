@@ -82,6 +82,7 @@
   - [Set IO activation event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_io_activation-event)
   - [Set IO collision event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_io_collision-event)
   - [Set IO visibility event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_io_visibility-event)
+  - [Set NPC collision event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_npc_collision-event)
   - [Set party coins event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_party_coins-event)
   - [Set value event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#set_value-event)
   - [Storage change event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#storage_change-event)
