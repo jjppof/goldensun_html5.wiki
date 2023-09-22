@@ -944,6 +944,13 @@ Controls an Interactable Object visibility. Even if it's not visible, the IO wil
 * **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
 * **`visible`** `[boolean]`: if true, the IO will be visible. Optional property. Default is true.
 
+### `"set_npc_collision"` event:
+
+Defines whether the collision between all NPCs and the hero is active or not. Please be aware that some other game events may control this same switch, these events may have `keep_npc_collision_disable` property, for example.
+
+#### Properties
+* **`collision_active`** `[boolean]`: if true, the collision between NPCs and the hero is active. Required property.
+
 ### `"set_party_coins"` event:
 
 Control the party coins number.
