@@ -42,6 +42,8 @@
   - [Char hue event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_hue-event)
   - [Char item manipulation event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_item_manipulation-event)
   - [Char level change event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_level_change-event)
+  - [Char rotation event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_rotation-event)
+  - [Char tween position event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_tween_position-event)
   - [Chest event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#chest-event)
   - [Colorize char event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#colorize_char-event)
   - [Colorize map event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#colorize_map-event)
