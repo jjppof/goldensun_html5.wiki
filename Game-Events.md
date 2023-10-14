@@ -331,6 +331,66 @@ Sets the level of a char to a given value.
 * **`target_char_key`** `[string]`: the main char key name to have his/her level changed. Required property.
 * **`target_level_value`** `[number]`: the level value to be set. Required property.
 
+### `"char_rotation"` event:
+
+Toggles NPC or hero rotation on z-axis.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will rotate an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`rotate`** `[boolean]`: if true, this char will rotate on z-axis. Required property.
+* **`interframe_interval`** `[number]`: defines, in ms, the inverval between each frame change. Set -1 if you want that rotation animation changes the char frame in every game tick. Optional property. Default value is -1.
+* **`frame_index`** `[number]`: set the frame index of current animation that will be kept while the char is rotating. Optional property.
+
+### `"char_tween_position"` event:
+
+Tweens an NPC or hero to a given position. Please notice that this is different from `"move"` event where the char will walk or dash.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will tween an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`duration`** `[number]`: the tween duration in ms. Required property.
+* **`ease`** `[string]`: the type of easing that the tween will follow. Optional property. Default value is `Linear.None` which is a linear tween. Available values for this property:
+  * `"Linear.None"`
+  * `"Quadratic.In"`
+  * `"Quadratic.Out"`
+  * `"Quadratic.InOut"`
+  * `"Cubic.In"`
+  * `"Cubic.Out"`
+  * `"Cubic.InOut"`
+  * `"Quartic.In"`
+  * `"Quartic.Out"`
+  * `"Quartic.InOut"`
+  * `"Quintic.In"`
+  * `"Quintic.Out"`
+  * `"Quintic.InOut"`
+  * `"Sinusoidal.In"`
+  * `"Sinusoidal.Out"`
+  * `"Sinusoidal.InOut"`
+  * `"Exponential.In"`
+  * `"Exponential.Out"`
+  * `"Exponential.InOut"`
+  * `"Circular.In"`
+  * `"Circular.Out"`
+  * `"Circular.InOut"`
+  * `"Elastic.In"`
+  * `"Elastic.Out"`
+  * `"Elastic.InOut"`
+  * `"Back.In"`
+  * `"Back.Out"`
+  * `"Back.InOut"`
+  * `"Bounce.In"`
+  * `"Bounce.Out"`
+  * `"Bounce.InOut"`
+* **`repeat`** `[number]`: the number of times this tween will repeat. Optional property. Default value is 0.
+* **`yoyo`** `[boolean]`: if true, this tween will go and back (yoyo effect). Optional property. Default value is false.
+* **`incremental`** `[boolean]`: if true, the value passed to `"position"` property will be incrementally added to char current position. Optional property. Default value is false.
+* **`is_px`** `[boolean]`: if true, the value passed to `"position"` property will be in px units instead of tile units. Optional property. Default value is true.
+* **`position`** `[object]`: an object containing the destination position of the tween. Required property.
+  * **`x`** `[number]`: the x position destination. Optional property.
+  * **`y`** `[number]`: the y position destination. Optional property.  
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
+
 ### `"chest"` event:
 
 This event type manages item-get through standard chests or boxes, pots, etc. It executes the item-get animation and shows the appropriate dialog boxes. When using the standard chest, it must be an NPC with `"chest"` key name. The event must be fired by NPC interaction in this case.
