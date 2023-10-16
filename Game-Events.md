@@ -388,7 +388,10 @@ Tweens an NPC or hero to a given position. Please notice that this is different 
 * **`is_px`** `[boolean]`: if true, the value passed to `"position"` property will be in px units instead of tile units. Optional property. Default value is true.
 * **`position`** `[object]`: an object containing the destination position of the tween. Required property.
   * **`x`** `[number]`: the x position destination. Optional property.
-  * **`y`** `[number]`: the y position destination. Optional property.  
+  * **`y`** `[number]`: the y position destination. Optional property.
+* **`hide_shadow`** `[boolean]`: if true, it will hide char's shadow on tween start. Optional property. Default value is false.
+* **`keep_shadow_hidden`** `[boolean]`: if true, it will keep char's shadow hidden on tween finish if `hide_shadow` property is true. Optional property. Default value is false.
+* **`shadow_follow_char`** `[boolean]`: if true, the char's shadow will follow it on tween. Optional property. Default value is true.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
 
 ### `"chest"` event:
