@@ -342,6 +342,15 @@ Toggles NPC or hero rotation on z-axis.
 * **`interframe_interval`** `[number]`: defines, in ms, the inverval between each frame change. Set -1 if you want that rotation animation changes the char frame in every game tick. Optional property. Default value is -1.
 * **`frame_index`** `[number]`: set the frame index of current animation that will be kept while the char is rotating. Optional property.
 
+### `"char_shadow_visibility"` event:
+
+Controls an NPC or hero shadow visibility.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will control the visibility of the shadow of an NPC, otherwise, of the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`visible`** `[boolean]`: if true, the shadow won't be visible, otherwise it will be visible. Required property.
+
 ### `"char_tween_position"` event:
 
 Tweens an NPC or hero to a given position. Please notice that this is different from `"move"` event where the char will walk or dash.
@@ -392,6 +401,7 @@ Tweens an NPC or hero to a given position. Please notice that this is different 
 * **`hide_shadow`** `[boolean]`: if true, it will hide char's shadow on tween start. Optional property. Default value is false.
 * **`keep_shadow_hidden`** `[boolean]`: if true, it will keep char's shadow hidden on tween finish if `hide_shadow` property is true. Optional property. Default value is false.
 * **`shadow_follow_char`** `[boolean]`: if true, the char's shadow will follow it on tween. Optional property. Default value is true.
+* **`keep_char_collision_disable`** `[boolean]`: this char collision is disabled while the tween is happening. If this property is set to true, the collision of this char won't be activated on tween finish. Optional property. Default value is false.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
 
 ### `"chest"` event:
