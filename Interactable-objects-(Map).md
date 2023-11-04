@@ -83,3 +83,8 @@ These are the properties that can be set when creating an Interactable Object in
       * **`destination_y_pos`** `[number]`: Property only valid for Lift field psynergy. The y tile position that the target Interactable Object (probably Lift Rock) will be after it gets lifted. Default if current y tile position minus two.
       * **`before_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence before the specified psynergy gets cast. See Game Event section to have more info.
       * **`after_psynergy_cast_events`** `[array]`: list of Game Events objects that will be fired in sequence after the specified psynergy gets cast. See Game Event section to have more info.
+* **`dest_point`** `[object]`: only valid for whirlwind source IOs. Object containing the destination position of the whirlwind. Optional property.
+  * **`x`** `[number]`: the tile x position. Required property.
+  * **`y`** `[number]`: the tile y position. Required property.
+* **`emission_interval`** `[number]`: only valid for whirlwind source IOs. Whirlwind emission interval in ms. Optional property. Default is 4500 ms.
+* **`speed_factor`** `[number]`: only valid for whirlwind source IOs. Whirlwind speed factor, the greater, the faster. Optional property. Default is 0.004.
