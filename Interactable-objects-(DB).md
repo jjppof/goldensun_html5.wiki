@@ -21,6 +21,7 @@ Database file for interactable objects. See an [example](https://github.com/jjpp
 * **`rollable`** `[bool]`: if true, this object can be rolled.
 * **`breakable`** `[bool]`: if true, this object can be broken when jumping over it.
 * **`is_rope_dock`** `[bool]`: if true, this object will be a rope dock.
+* **`whirlwind_source`** `[bool]`: if true, this object will be a whirlwind source.
 * **`actions`** `[object]`: an object of objects describing the animations of this interactable object. The key of each internal object should be the action key:
   * **`animations`** `[array]`: array of animations key name.
   * **`frame_rate`** `[number|array|array of array]`: the animations frame rate. If all animations have the same frame rate, just set a number for it. If each animation has a different frame rate, set it as an array with the animations property array length indicating a frame rate for each animation. If each frame of an animation has a different frame rate, but all the animations follow the same pattern, set it as an array of an array containing a frame rate for each frame (eg. `[[x, y, z]]`, for 3 frames). Finally, if all animations have different patterns of frame rate, set it as an array with animations property array length and, in each position of this array, set an array with the frame rate for each frame (eg. `[[a, b, c], [x, y, z]]`, for 2 animations of 3 frames).
