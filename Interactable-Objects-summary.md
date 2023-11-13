@@ -1,4 +1,4 @@
-## Details on Interactable Objects
+## Interactable Objects summary
 
 This tutorial will cover details regarding available interactable objects in the engine and how to properly config them.
 
