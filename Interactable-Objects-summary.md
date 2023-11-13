@@ -1,6 +1,6 @@
 ## Interactable Objects summary
 
-This tutorial will cover details regarding available interactable objects in the engine and how to properly config them.
+This tutorial will cover some key points of available interactable objects in the engine and how to config them.
 
 ### Pushable
 
@@ -21,4 +21,11 @@ Pushables can also be dropped to a lower collision layer or even into the water.
 
 You can always fire Game Events after the hero pushes a pushable interactable object, for this, you need to set a list of events on `"after_push_events"` property, please check [this link](https://github.com/jjppof/goldensun_html5/wiki/Interactable-objects-%28Map%29) to see how to use this property.
 
+### Breakable
+
+Breakable interactable objects are the ones that when the hero jumps over them, they crack. If the hero jumps another time, they completely break.\
+When the interactable object completely breaks, the hero will fall to its `base_collision_layer` collision layer.\
+In order to make an interactable object breakable, you need to set the property `"breakable"` to `true` in the `interactable_objects_db.json` file.
+
+![image](https://github.com/jjppof/goldensun_html5/assets/7890647/c399ca07-98e5-469c-bdf8-6ff3736a9feb)
 
