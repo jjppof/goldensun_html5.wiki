@@ -21,6 +21,7 @@ In order to start editing the assets to create your game, please follow some tut
 - [[Special NPCs]]
 - [[Random battles]]
 - [[Animated Tiles]]
+- [[Interactable Objects summary]]
 
 #### Helpful tips for debugging your game
 
