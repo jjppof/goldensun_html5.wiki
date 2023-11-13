@@ -9,6 +9,7 @@
   - [[Special NPCs]]
   - [[Random battles]]
   - [[Animated Tiles]]
+  - [[Interactable Objects summary]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
