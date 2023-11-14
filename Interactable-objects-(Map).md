@@ -92,7 +92,7 @@ These are the properties that can be set when creating an Interactable Object in
   * **`x`** `[number]`: the tile x position of the contact point. Required property.
   * **`y`** `[number]`: the tile y position of the contact point. Required property.
 * **`pillar_direction`** `[string]`: only valid for rollable IOs. Whether this rollable is in horizontal or vertical direction. This property only accepts the following values: `"vertical"` or `"horizontal"`. Optional property.
-* **`falling_pos`** `[object]`: only valid for rollable IOs. The position that when reached by this IO, it will fall into the water in rolling direction. Optional property.
+* **`falling_pos`** `[object]`: only valid for rollable IOs. The position that when reached by this IO, it will fall into the water based on rolling direction. Optional property.
   * **`x`** `[number]`: the tile x position. Required property.
   * **`y`** `[number]`: the tile y position. Required property.
 * **`dest_pos_after_fall`** `[object]`: only valid for rollable IOs. The position that this IO will be when falling on water surface. Instead of immediately falling into the water, it will keep falling till this given position. This property is only valid if `falling_pos` property is set. Optional property.
