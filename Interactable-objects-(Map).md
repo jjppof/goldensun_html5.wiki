@@ -88,3 +88,14 @@ These are the properties that can be set when creating an Interactable Object in
   * **`y`** `[number]`: the tile y position. Required property.
 * **`emission_interval`** `[number]`: only valid for whirlwind source IOs. Whirlwind emission interval in ms. Optional property. Default is 4500 ms.
 * **`speed_factor`** `[number]`: only valid for whirlwind source IOs. Whirlwind speed factor, the greater, the faster. Optional property. Default is 0.004.
+* **`contact_points`** `[array]`: only valid for rollable IOs. List of positions of contact points that this IO can hit when rolling, depending on the push direction, the tool will pick the closest contact point based on this direction. Optional property.
+  * **`x`** `[number]`: the tile x position of the contact point. Required property.
+  * **`y`** `[number]`: the tile y position of the contact point. Required property.
+* **`pillar_direction`** `[string]`: only valid for rollable IOs. Whether this rollable is in horizontal or vertical direction. This property only accepts the following values: `"vertical"` or `"horizontal"`. Optional property.
+* **`falling_pos`** `[object]`: only valid for rollable IOs. The position that when reached by this IO, it will fall into the water in rolling direction. Optional property.
+  * **`x`** `[number]`: the tile x position. Required property.
+  * **`y`** `[number]`: the tile y position. Required property.
+* **`dest_pos_after_fall`** `[object]`: only valid for rollable IOs. The position that this IO will be when falling on water surface. Instead of immediately falling into the water, it will keep falling till this given position. This property is only valid if `falling_pos` property is set. Optional property.
+  * **`x`** `[number]`: the tile x position. Required property.
+  * **`y`** `[number]`: the tile y position. Required property.
+* **`dest_collision_layer`** `[number]`: only valid for rollable IOs. After falling on the water surface, set on this property the destination collision layer index that this IO will be. This property is only valid if `falling_pos` property is set. Optional property.
