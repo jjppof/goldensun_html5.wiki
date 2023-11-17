@@ -88,6 +88,8 @@ These are the properties that can be set when creating an Interactable Object in
   * **`y`** `[number]`: the tile y position. Required property.
 * **`emission_interval`** `[number]`: only valid for whirlwind source IOs. Whirlwind emission interval in ms. Optional property. Default is 4500 ms.
 * **`speed_factor`** `[number]`: only valid for whirlwind source IOs. Whirlwind speed factor, the greater, the faster. Optional property. Default is 0.004.
+* **`drop_collision_layer`** `[number]`: only valid for whirlwind source IOs. If passed, the engine will change the collision layer to the given index on whirlwind drop. Optional property.
+* **`drop_dest_y`** `[number]`: only valid for whirlwind source IOs. If passed, the hero will reach this y-tile position on whirlwind drop. Optional property.
 * **`contact_points`** `[array]`: only valid for rollable IOs. List of positions of contact points that this IO can hit when rolling, depending on the push direction, the tool will pick the closest contact point based on this direction. Optional property.
   * **`x`** `[number]`: the tile x position of the contact point. Required property.
   * **`y`** `[number]`: the tile y position of the contact point. Required property.
