@@ -50,14 +50,28 @@ Rollables can also fall on the water surface. In order for this to happen, you j
 
 ![image](https://github.com/jjppof/goldensun_html5/assets/7890647/538b250c-efe9-484f-a7d8-d1d615118b49)
 
-If you only set `"falling_pos"` property, the IO will immediately fall on water surface when passing by `"falling_pos"` position. If you need this IO keeps falling before reaching the final position, use `"dest_pos_after_fall"` to set this position.
+If you only set `"falling_pos"` property, the IO will immediately fall on water surface when passing by `"falling_pos"` position. If you need this IO to keep falling before reaching the final position, use `"dest_pos_after_fall"` to set this position.
 
 ![image](https://github.com/jjppof/goldensun_html5/assets/7890647/890036c4-e7fb-42a8-88b9-dff1c318a698)
 
 Please check detailed explanation for each rollable setting on [this link](https://github.com/jjppof/goldensun_html5/wiki/Interactable-objects-%28Map%29).
 
+### Whirlwind Source
 
+Whirlwind Source interactable objects are the ones that keep emitting whirlwinds on a regular basis. You can set the emission direction and the target destination where these whirlwinds will be dismantled. If the hero touches these whirlwinds, he will be carried by them till the target destination.\
+In order to make an interactable object Whirlwind Source, you need to set the property `"whirlwind_source"` to `true` in the `interactable_objects_db.json` file.
 
+![image](https://github.com/jjppof/goldensun_html5/assets/7890647/a4e82386-2612-445a-b606-979294ab34b8)
+
+Use `"dest_point"` property to define the target position where the whirlwind will be dismantled.
+
+You can control emission frequency and whirlwind moving speed by setting the `"emission_interval"` and `"speed_factor"` properties respectively.
+
+If you want to change the map collision layer when the hero is dropped from the whirlwind that's carrying him, you can use the `"drop_collision_layer"` property to define it.
+
+If you want to define a lower y destination for the hero to fall when he is dropped from the whirlwind that's carrying him, you can use the `"drop_dest_y"` property to define it.
+
+Please check detailed explanation for each Whirlwind Source setting on [this link](https://github.com/jjppof/goldensun_html5/wiki/Interactable-objects-%28Map%29).
 
 
 
