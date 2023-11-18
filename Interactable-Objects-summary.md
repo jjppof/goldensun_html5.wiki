@@ -1,6 +1,7 @@
 ## Interactable Objects summary
 
-This tutorial will cover some key points of available interactable objects in the engine and how to config them.
+This tutorial will cover some key points of available interactable objects in the engine and how to config them.\
+Please read [[Adding Interactable Objects to the map]] tutorial before reading this one.
 
 ### Pushable
 
