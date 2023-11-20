@@ -57,3 +57,5 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`events`** `[array]`: list of Game Events objects that will be fired in sequence after the message dialog set in `"message"` property (in the case it's set) is shown. See Game Event section to have more info. Optional property.
 * **`after_psynergy_cast_events`** `[object]`: an object of psynergy keys that is associated with a list of Game Events. If the specified psynergy is cast on this NPC, the associated list of Game Events will be fired. Optional property.
   * **`[psynergy key name]`** `[array]`: list of Game Events that will be fired after the specified psynergy is cast. Required property.
+* **`force_char_stop_in_event`** `[boolean]`: if set to true, it will force this NPC to stop while in a game event (no movement). Default is `true`.
+* **`force_idle_action_in_event`** `[boolean]`: if set to true, it will force this NPC to assume idle action if it's forced to stop while in a game event (see `force_char_stop_in_event` property). Default is `true`.
