@@ -61,6 +61,7 @@
   - [Event caller event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#event_caller-event)
   - [Event holder event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#events_holder-event)
   - [Event loop event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#events_loop-event)
+  - [Exit Sand mode event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#exit_sand_mode-event)
   - [Face direction event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#face_direction-event)
   - [Flame char event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#flame_char-event)
   - [Generic sprite event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#generic_sprite-event)
