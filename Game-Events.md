@@ -181,6 +181,7 @@ Fades the camera in and out.
 #### Properties
 * **`fade_type`** `[string]`: the type of fade the camera will do. Must be one of the following: `"in"` or `"out"`. Required property.
 * **`duration`** `[number]`: the duration of the fade transition in ms. Optional property. Default value is `500`.
+* **`color`** `[number]`: the fade color. Optional property. Default value is `0x0` (black).
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when fade is complete. Optional property.
 
 ### `"camera_follow"` event:
@@ -715,6 +716,13 @@ Will repeatedly fire a list of events at the end of a given interval. This event
 
 * **`interval`** `[number]`: the loop interval in ms. Required property.
 * **`events`** `[array]`: a list of Game Events that will be fired. Required property.
+
+### `"exit_sand_mode"` event:
+
+If the hero is melted into sand, call this event to make the hero to exit it.
+
+#### Properties
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the hero exits sand mode. Optional property.
 
 ### `"face_direction"` event:
 
