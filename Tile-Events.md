@@ -154,3 +154,4 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`destination_direction`** `[string]`: the destination hero direction. Can be one of the following: `"right"`, `"left"`, `"up"` or `"down"`. Optional property. Default value is this event activation direction.
 * **`spiral_stair`** `[string]`: if this property is set, the hero will play an animation of going in or out of a spiral stair, depending on what's set in this property. Must be one of the following values: `"up"` (if going upstairs) or `"down"` (if going downstairs). Optional property.
 * **`on_event_toggle_layers`** `[string|array]`: This property accepts a tile layer name or a list of tile layer names. These tile layers will have their visibility toggled on this teleport event fire. Optional property.
+* **`fade_color`** `[number]`: the fade-in color when teleporting. Optional property. Default is 0x0 (black).
