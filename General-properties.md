@@ -51,6 +51,7 @@ In order to set the below properties in Tiled editor, click on a tile in Tileset
 * **`disable_footprint`** `[boolean]`: if true and footprints are enabled for this map, the hero won't show footprints when walking over the tile that this property is set.
 * **`half_crop`** `[boolean]`: if true and the current map is a world map type, the hero will have the lower half of his body cropped when walking over the tile that this property is set.
 * **`background_key`** `[string]`: sets the battle background that will be displayed if a battle starts when the hero is walking over the tile that this property is set.
+* **`allow_sand`** `[boolean]`: if true, the hero will be allowed to melt into sand over this tile.
 
 ### Object Layer properties
 
@@ -74,3 +75,4 @@ In order to set the below properties in Tiled editor, click on an object in the 
 * **`affected_by_reveal`** `[boolean]`: if set to true, this object can have its collision activation toggled by Reveal psynergy.
 * **`collide_on_reveal`** `[boolean]`: this is only valid if `affected_by_reveal` property is set to true. If set to true, this object will start with collision disabled and then enabled when casting Reveal psynergy.
 * **`controller_variable`** `[string]`: set in this property a boolean storage variable key name in order to control the collision of this object. If this variable is true, this object will collide with the hero. `affected_by_reveal` property has no effect if the storage variable passed here is set to `false`. If changing the passed storage variable on the fly with `set_value` Game Event, please consider enabling `check_collision_structures` on it.
+* **`quit_sand`** `[boolean]`: if true, the hero will exit sand mode and return to normal if he collides with this object.

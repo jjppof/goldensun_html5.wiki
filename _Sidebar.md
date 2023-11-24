@@ -67,6 +67,7 @@
   - [Generic sprite event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#generic_sprite-event)
   - [Grant ability event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#grant_ability-event)
   - [IO anim play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#io_anim_play-event)
+  - [IO tween position event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#io_tween_position-event)
   - [Item checks event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#item_checks-event)
   - [Jump event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#jump-event)
   - [Layer tween event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#layer_tween-event)

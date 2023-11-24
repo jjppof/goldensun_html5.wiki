@@ -792,6 +792,60 @@ Starts or stops an Interactable Object animation.
 * **`reset_frame_on_stop`** `[boolean]`: if true, the animation will return to the first frame when stopped. Optional property. Only valid if `stop_animation` is set to `true`. Default value is `false`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation is finished. Optional property. Only valid if `stop_animation` is not set or it's `false` and `loop` is set to `false`.
 
+### `"io_tween_position"` event:
+
+Tweens an IO to a given position.
+
+#### Properties
+* **`io_label`** `[string]`: the Interactable Object unique key name. Required property.
+* **`duration`** `[number]`: the tween duration in ms. Required property.
+* **`ease`** `[string]`: the type of easing that the tween will follow. Optional property. Default value is `Linear.None` which is a linear tween. Available values for this property:
+  * `"Linear.None"`
+  * `"Quadratic.In"`
+  * `"Quadratic.Out"`
+  * `"Quadratic.InOut"`
+  * `"Cubic.In"`
+  * `"Cubic.Out"`
+  * `"Cubic.InOut"`
+  * `"Quartic.In"`
+  * `"Quartic.Out"`
+  * `"Quartic.InOut"`
+  * `"Quintic.In"`
+  * `"Quintic.Out"`
+  * `"Quintic.InOut"`
+  * `"Sinusoidal.In"`
+  * `"Sinusoidal.Out"`
+  * `"Sinusoidal.InOut"`
+  * `"Exponential.In"`
+  * `"Exponential.Out"`
+  * `"Exponential.InOut"`
+  * `"Circular.In"`
+  * `"Circular.Out"`
+  * `"Circular.InOut"`
+  * `"Elastic.In"`
+  * `"Elastic.Out"`
+  * `"Elastic.InOut"`
+  * `"Back.In"`
+  * `"Back.Out"`
+  * `"Back.InOut"`
+  * `"Bounce.In"`
+  * `"Bounce.Out"`
+  * `"Bounce.InOut"`
+* **`repeat`** `[number]`: the number of times this tween will repeat. Optional property. Default value is 0.
+* **`yoyo`** `[boolean]`: if true, this tween will go and back (yoyo effect). Optional property. Default value is false.
+* **`incremental`** `[boolean]`: if true, the value passed to `"position"` property will be incrementally added to the IO current position. Optional property. Default value is false.
+* **`is_px`** `[boolean]`: if true, the value passed to `"position"` property will be in px units instead of tile units. Optional property. Default value is true.
+* **`position`** `[object]`: an object containing the destination position of the tween. Required property.
+  * **`x`** `[number]`: the x position destination. Optional property.
+  * **`y`** `[number]`: the y position destination. Optional property.
+* **`hide_shadow`** `[boolean]`: if true, it will hide IO's shadow on tween start. Optional property. Default value is false.
+* **`keep_shadow_hidden`** `[boolean]`: if true, it will keep IO's shadow hidden on tween finish if `hide_shadow` property is true. Optional property. Default value is false.
+* **`shadow_follow_io`** `[boolean]`: if true, the IO's shadow will follow it on tween. Optional property. Default value is true.
+* **`keep_io_collision_disable`** `[boolean]`: this IO collision is disabled while the tween is happening. If this property is set to true, the collision of this IO won't be activated on tween finish. Optional property. Default value is false.
+* **`dest_collision_layer`** `[number]`: the destination collision layer index that this IO will be after the tween. Optional property.
+* **`change_collision_layer_on_init`** `[boolean]`: if true and `"dest_collision_layer"` property is set, the collision layer change of this IO will happen before the tween, otherwise after it. Optional property. Default value is false.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
+
 ### `"item_checks"` event:
 
 Do some checks related to items. Check if char has item, if item is broken, if it's equipped, or if char has a specific quantity of an item. If a char is not specified, the check will be applied to all chars in sequence till the check is satisfied.
