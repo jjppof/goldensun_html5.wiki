@@ -1142,6 +1142,7 @@ Teleports to another map. Please notice that after this event is called, the cur
   * **`y`** `[number]`: the y tile position. Required property.
 * **`target_collision_layer`** `[string]`: the destination collision layer index. Required property.
 * **`target_direction`** `[string]`: the hero direction after teleporting. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Required property.
+* **`fade_color`** `[string]`: the fade-in color when teleporting. Set the number as a string but in hexa, example: `"0xfff"`. Optional property. Default is `"0x0"` (black).
 
 ### `"tile_event_manage"` event:
 
