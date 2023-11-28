@@ -181,7 +181,7 @@ Fades the camera in and out.
 #### Properties
 * **`fade_type`** `[string]`: the type of fade the camera will do. Must be one of the following: `"in"` or `"out"`. Required property.
 * **`duration`** `[number]`: the duration of the fade transition in ms. Optional property. Default value is `500`.
-* **`color`** `[number]`: the fade color. Optional property. Default value is `0x0` (black).
+* **`color`** `[string]`: the fade color. Set the number as a string but in hexa, example: `"0xfff"`. Optional property. Default is `"0x0"` (black).
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when fade is complete. Optional property.
 
 ### `"camera_follow"` event:
