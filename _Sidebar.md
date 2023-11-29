@@ -26,6 +26,7 @@
     - [Speed event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#speed-event)
     - [Step event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#step-event)
     - [Teleport event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#teleport-event)
+    - [Fall event](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events#fall-event)
 - [[Game Events]]
   - [Add item to party event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#add_item_to_party-event)
   - [Audio play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#audio_play-event)
@@ -40,6 +41,7 @@
   - [Char animation play event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_animation_play-event)
   - [Char blend mode event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_blend_mode-event)
   - [Char exp event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_exp-event)
+  - [Char fall event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_fall-event)
   - [Char hue event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_hue-event)
   - [Char item manipulation event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_item_manipulation-event)
   - [Char level change event](https://github.com/jjppof/goldensun_html5/wiki/Game-Events#char_level_change-event)

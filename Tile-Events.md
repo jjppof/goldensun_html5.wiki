@@ -155,3 +155,24 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`spiral_stair`** `[string]`: if this property is set, the hero will play an animation of going in or out of a spiral stair, depending on what's set in this property. Must be one of the following values: `"up"` (if going upstairs) or `"down"` (if going downstairs). Optional property.
 * **`on_event_toggle_layers`** `[string|array]`: This property accepts a tile layer name or a list of tile layer names. These tile layers will have their visibility toggled on this teleport event fire. Optional property.
 * **`fade_color`** `[string]`: the fade-in color when teleporting. Set the number as a string but in hexa, example: `"0xfff"`. Optional property. Default is `"0x0"` (black).
+
+### `"fall"` event:
+
+Make the hero to fall to a specific location in this map or to another map. This event will be fired when the hero touches this event.
+
+#### Properties
+
+* **`y_destination_position`** `[number]`: the y destination the the hero will reach when falling. This value must be bigger than hero current location. Required property.
+* **`dest_collision_layer`** `[number]`: the collision layer index that the hero will be after falling. Optional property.
+* **`show_exclamation_emoticon`** `[boolean]`: if true, will show a exclamation emoticon over the hero before he falls. Optional property. Default is `false`.
+* **`splash_sweat_drops`** `[boolean]`: if true, the hero will splash sweat drops before het falls. Optional property. Default is `false`.
+* **`walking_in_the_air`** `[boolean]`: if true, the hero will "walk in the air" before he falls. Optional property. Default is `false`.
+* **`ground_hit_animation`** `[boolean]`: if true, the hero will emit some dust when hitting the ground on fall finish. Optional property. Default is `false`.
+* **`teleport`** `[object]`: property that will contain teleport info in the case the hero will fall to another map. If you don't want to teleport, simply don't set this property. Optional property.
+  * **`destination`** `[string]`: the destination map key name. Required property.
+  * **`destination_position`** `[object]`: the final destination tile position that the hero will reach when hitting the ground after falling. Required property.
+    * **`x`** `[number]`: the x tile position. Required property.
+    * **`y`** `[number]`: the y tile position. Required property.
+  * **`dest_collision_layer`** `[number]`: the final collision layer index that the hero will be on the target map after teleporting and after falling. Required property.
+  * **`send_to_front_on_teleport`** `[boolean]`: if true, the hero sprite will on the front of other sprites only while falling in the target map. Optional property. Default is `false`.
+  * **`diminish_on_transition`** `[boolean]`: if true, the hero sprite will have your scale set to zero instead of reaching the position specified in the `"y_destination_position"` property. This only happens in the current map. Optional property. Default value is `false`.
