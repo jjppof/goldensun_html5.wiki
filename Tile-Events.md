@@ -69,6 +69,9 @@ Make the hero to fall to a specific location in this map or to another map. This
 * **`ground_hit_animation`** `[boolean]`: if true, the hero will emit some dust when hitting the ground on fall finish. Optional property. Default is `false`.
 * **`teleport`** `[object]`: property that will contain teleport info in the case the hero will fall to another map. If you don't want to teleport, simply don't set this property. Optional property.
   * **`destination`** `[string]`: the destination map key name. Required property.
+  * **`origin_position`** `[object]`: The origin position that the char will be just after the teleport and before reaching `destination_position`. If not passed, the engine will try to guess this origin position. Optional property.
+    * **`x`** `[number]`: the x tile position. Required property.
+    * **`y`** `[number]`: the y tile position. Required property.
   * **`destination_position`** `[object]`: the final destination tile position that the hero will reach when hitting the ground after falling. Required property.
     * **`x`** `[number]`: the x tile position. Required property.
     * **`y`** `[number]`: the y tile position. Required property.
