@@ -41,6 +41,7 @@ In order to set the below properties in Tiled editor, click on a tile layer in L
       - If the passed number is the same as the hero's current collision layer index or smaller, this layer will be placed below the hero.
       - If the passed number is bigger than the hero's current collision layer index, this layer will be placed above the hero. 
 * **`blend_mode`** `[string]`: specifies the blend mode of this layer. It can be `SCREEN` or `NORMAL`.
+* **`opacity`** `[number]`: controls the opacity of this layer in-game. Values between 0 and 1. Default is 1.
 * **`reveal_layer`** `[boolean]`: if set to true, this layer will be initially invisible when mounting this map. When casting Reveal psynergy, this layer visibility will be toggled.
 * **`hidden`** `[boolean|string]`: if set to true, this layer will be initially invisible. You may want to combine this property with teleport tile event `on_event_toggle_layers` property or `"layer_visibility"` game event. This property also accepts a string value, in this case, it must be a storage value key, and the value of this boolean storage value will be read on map load. Default is false. If you passed a storage variable to it and changed its value on the fly with `set_value` Game Event, please consider enabling `check_layers_visibility` on it.
 
