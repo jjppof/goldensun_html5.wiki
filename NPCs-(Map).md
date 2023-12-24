@@ -59,3 +59,4 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
   * **`[psynergy key name]`** `[array]`: list of Game Events that will be fired after the specified psynergy is cast. Required property.
 * **`force_char_stop_in_event`** `[boolean]`: if set to true, it will force this NPC to stop while in a game event (no movement). Default is `true`.
 * **`force_idle_action_in_event`** `[boolean]`: if set to true, it will force this NPC to assume idle action if it's forced to stop while in a game event (see `force_char_stop_in_event` property). Default is `true`.
+* **`allow_only_front_interaction`** `[boolean]`: if set to true, the hero will only be able to interact with this NPC when he's in front of it. Default is `false`.
