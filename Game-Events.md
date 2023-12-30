@@ -1176,8 +1176,8 @@ Teleports to another map. Please notice that after this event is called, the cur
 Manages some properties of a selected Tile Event or all Tile Events from an Interactable Object.
 
 #### Properties
-* **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Optional property if `io_label` property is not set.
-* **`io_label`** `[string]`: the unique Interactable Object key name to be retrieved all Tile Events. Optional property if `tile_event_key` property is not set.
+* **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Optional property if `io_label` property is set.
+* **`io_label`** `[string]`: the unique Interactable Object key name to be retrieved all Tile Events. Optional property if `tile_event_key` property is set.
 * **`activate_at`** `[object]`: this object can define in which directions the selected event will be activated. Optional property. The keys of this object must be the following directions: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Optionally, you can set `"all"`, if you want to set for all directions at once.
   * **`<direction>`** `[boolean]`: whether this direction is going to be activated or not. Directions are optional property in general, but at least one direction must be set.
 * **`pos`** `[object]`: this object can define the x and/or y position(s) of the selected tile event. Optional property.
