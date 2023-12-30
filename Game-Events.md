@@ -1138,6 +1138,7 @@ Sets many kinds of values in the engine. The values to be set can be storage val
 * **`check_layers_visibility`** `[boolean]`: if true, this storage variable change will trigger a check whether Tiled tile layers with `hidden` property set to a string value corresponding to this storage value that's being modified should be visible or not. Optional property. Default is `false`.
 * **`npc_label`** `[string]`: the NPC unique key name to have its storage values checked if `check_npc_storage_values` is true. Optional property.
 * **`increment`** `[boolean]`: if true, it will incrementally set the value passed. Optional property. Default is `false`.
+* **`dismiss_checks`** `[boolean]`: if true, it won't check whether a given IO/NPC/Hero/Event property exists before setting. Optional property. Default is `false`.
 
 ### `"storage_change"` event:
 
@@ -1172,10 +1173,11 @@ Teleports to another map. Please notice that after this event is called, the cur
 
 ### `"tile_event_manage"` event:
 
-Manages some properties of a selected Tile Event.
+Manages some properties of a selected Tile Event or all Tile Events from an Interactable Object.
 
 #### Properties
-* **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Required property.
+* **`tile_event_key`** `[string]`: the unique tile event key name to be managed. Optional property if `io_label` property is not set.
+* **`io_label`** `[string]`: the unique Interactable Object key name to be retrieved all Tile Events. Optional property if `tile_event_key` property is not set.
 * **`activate_at`** `[object]`: this object can define in which directions the selected event will be activated. Optional property. The keys of this object must be the following directions: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, and/or `"down_right"`. Optionally, you can set `"all"`, if you want to set for all directions at once.
   * **`<direction>`** `[boolean]`: whether this direction is going to be activated or not. Directions are optional property in general, but at least one direction must be set.
 * **`pos`** `[object]`: this object can define the x and/or y position(s) of the selected tile event. Optional property.
