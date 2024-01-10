@@ -532,24 +532,24 @@ Colorizes the char in a given color. It can also mix with grayscale levels in or
 #### Properties
 * **`is_npc`** `[boolean]`: if true, it will colorize an NPC, otherwise, the hero. Required property.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
-* **`color_key`** `[string]`: determines which color will be applied to the char. The value varies between 0 and 1 which represents the below color range. Optional property.
+* **`color_key`** `[number]`: determines which color will be applied to the char. The value varies between 0 and 1 which represents the below color range. Optional property.
 
 [[assets/game_events/color_range.png]]
 
-* **`intensity`** `[string]`: the intensity of the colorization. The value varies between 0 and 1. Optional property.
-* **`gray`** `[string]`: controls the saturation of the char. The value varies between 0 and 1. Optional property.
+* **`intensity`** `[number]`: the intensity of the colorization. The value varies between 0 and 1. Optional property. Set it to 0 in order to reset to default.
+* **`gray`** `[number]`: controls the saturation of the char. The value varies between 0 and 1. Optional property. Set it to 0 in order to reset to default.
 
 ### `"colorize_map"` event:
 
 Colorizes the map in a given color. It can also mix with grayscale levels in order to create a saturation effect.
 
 #### Properties
-* **`color_key`** `[string]`: determines which color will be applied to the map. The value varies between 0 and 1 which represents the below color range. Optional property.
+* **`color_key`** `[number]`: determines which color will be applied to the map. The value varies between 0 and 1 which represents the below color range. Optional property.
 
 [[assets/game_events/color_range.png]]
 
-* **`intensity`** `[string]`: the intensity of the colorization. The value varies between 0 and 1. Optional property.
-* **`gray`** `[string]`: controls the saturation of the map. The value varies between 0 and 1. Optional property.
+* **`intensity`** `[number]`: the intensity of the colorization. The value varies between 0 and 1. Optional property. Set it to 0 in order to reset to default.
+* **`gray`** `[number]`: controls the saturation of the map. The value varies between 0 and 1. Optional property. Set it to 0 in order to reset to default.
 * **`duration`** `[number]`: the duration to transition to the specified `intensity` and/or `gray` properties in ms. Optional property. Default is `500`.
 * **`layer`** `[string]`: specify a Tiled layer name if you want to apply the effects only in this layer. Optional property.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the transition is done. Optional property.
