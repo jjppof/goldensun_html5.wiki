@@ -1184,6 +1184,7 @@ Manages some properties of a selected Tile Event or all Tile Events from an Inte
   * **`x`** `[number]`: the x tile position of the event. Optional property. Default is the current position.
   * **`y`** `[number]`: the y tile position of the event. Optional property. Default is the current position.
 * **`collision_layers`** `[number|array]`: sets the new collision layers that the select tile event will be activated. It can be a number representing a collision layer or list of these. Optional property.
+* **`remove_from_field`** `[boolean]`: if `true`, the selected Tile Event will be removed from the map. Optional property. Default value is `false`.
 
 ### `"timer"` event:
 
