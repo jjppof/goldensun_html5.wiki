@@ -181,3 +181,7 @@ Teleports the hero to another location. A fade transition is done while the hero
 * **`fade_color`** `[string]`: the fade-in color when teleporting. Set the number as a string but in hexa, example: `"0xfff"`. Optional property. Default is `"0x0"` (black).
 * **`custom_sfx`** `[string]`: sets a custom sfx key to be played on teleport init. Optional property.
 * **`particles_info`** `[array]`: to be documented. Optional property.
+* **`custom_advance_time`** `[array]`: only valid if `open_door` or `particles_info` properties are set. The time in ms that the hero will take to walk up before teleporting. Optional property. Default value is `400`.
+* **`custom_advance_shift`** `[array]`: only valid if `open_door` or `particles_info` properties are set. The distance in px that the hero will walk before teleporting. Optional property. Default value is `15`.
+* **`fade_on_advance`** `[array]`: only valid if `open_door` or `particles_info` properties are set. If true, the hero sprite will fade out while walking up before teleporting. Optional property. Default value is `false`.
+* **`watery_filter_on_advance`** `[array]`: only valid if `open_door` or `particles_info` properties are set. If true, the hero sprite will get watery colors while walking up before teleporting. This is useful when entering through a waterfall. Optional property. Default value is `false`.
