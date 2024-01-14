@@ -101,3 +101,5 @@ These are the properties that can be set when creating an Interactable Object in
   * **`x`** `[number]`: the tile x position. Required property.
   * **`y`** `[number]`: the tile y position. Required property.
 * **`dest_collision_layer`** `[number]`: only valid for rollable IOs. After falling on the water surface, set on this property the destination collision layer index that this IO will be. This property is only valid if `falling_pos` property is set. Optional property.
+* **`on_rolling_start_events`** `[array]`: only valid for rollable IOs. This property is an array of objects that will hold Game Events that will be activated when this IO starts to roll.
+* **`after_rolling_events`** `[array]`: only valid for rollable IOs. This property is an array of objects that will hold Game Events that will be activated when this IO finishes to roll.
