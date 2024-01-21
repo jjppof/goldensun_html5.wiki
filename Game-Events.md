@@ -798,6 +798,7 @@ Creates a generic sprite in the map. It has no collision body. The sprite can be
 * **`animation`** `[string]`: the animation key to be played. Optional property. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
 * **`frame_rate`** `[number]`: the animation frame rate. Optional property. If not set, uses the default frame rate of the animation. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
 * **`loop`** `[boolean]`: whether the animation will loop. Optional property. If not set, will use the default value of the animation. Not valid if `control_type` was set with `"remove"`. Only valid if `play` property was set with `true`.
+* **`send_to_back`** `[boolean]`: if true and if the sprite is in the `"middle"` group, the sprite will always be sorted under the hero and NPCs. Optional property. Default value is `false`.
 
 ### `"grant_ability"` event:
 
