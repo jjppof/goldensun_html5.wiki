@@ -54,6 +54,8 @@ Use this event to trigger a list of [Game Events](https://github.com/jjppof/gold
 
 * **`events`** `[array]`: a list of Game Events that will be fired when the hero touches this event. Optional property.
 * **`remove_from_field`** `[boolean]`: if true, this event will be removed from map after activation. Optional property. Default is `false`.
+* **`trigger_once`** `[boolean]`: if true, once you reached the position of this event, it will be triggered again only if you exit and return to this event position, in other words, it won't keep firing while you're over it, you need to exit and return. Optional property. Default is `false`.
+* **`trigger_on_exit`** `[boolean]`: if true, this event will be fired on this event position exit instead of this event position enter. Optional property. Default is `false`.
 
 ### `"fall"` event:
 
