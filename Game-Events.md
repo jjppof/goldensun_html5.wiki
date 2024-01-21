@@ -552,6 +552,7 @@ Colorizes the map in a given color. It can also mix with grayscale levels in ord
 * **`gray`** `[number]`: controls the saturation of the map. The value varies between 0 and 1. Optional property. Set it to 0 in order to reset to default.
 * **`duration`** `[number]`: the duration to transition to the specified `intensity` and/or `gray` properties in ms. Optional property. Default is `500`.
 * **`layer`** `[string]`: specify a Tiled layer name if you want to apply the effects only in this layer. Optional property.
+* **`detach_transition`** `[boolean]`: if true, the game won't remain locked while the color transition happens. Optional property. Default is `false`.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the transition is done. Optional property.
 
 ### `"control_bgm"` event:
