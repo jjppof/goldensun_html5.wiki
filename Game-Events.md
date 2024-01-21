@@ -624,6 +624,8 @@ Creates a sequence of dialogs. Yes/No confirmation can also be set.
   * **`yes`** `[array]`: a list of Game Events that will be fired when Yes is selected. Optional property.
   * **`no`** `[array]`: a list of Game Events that will be fired when No is selected. Optional property.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the all dialogs finished. Optional property. Only valid if `end_with_yes_no` wasn't set or set to `false`.
+* **`mind_read_window`** `[boolean]`: if true, the window type is going to be the same as for the Mind Read psynergy. Optional property. Default value is `false`.
+* **`pos_relative_to_canvas`** `[boolean]`: if true, the window position will always be relative to the game canvas. Optional property. Default value is `false`.
 
 #### Examples
 
