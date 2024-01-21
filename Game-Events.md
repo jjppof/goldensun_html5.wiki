@@ -1074,6 +1074,15 @@ Controls a char collision body. Enables, disables, or destroys it.
   * `"enable"`: enables collision for this char.
   * `"remove"`: destroys this char collision body.
 
+### `"set_char_hp_pp"` event:
+
+Sets HP or PP for a main char or entire party.
+
+#### Properties
+* **`char_key`** `[string]`: that main char key that you want to set the points. Set `"all"` if you want to set for the entire party. Required property.
+* **`points_type`** `[string]`: the point type. Set `"pp"` or `"hp"`. Required property.
+* **`value`** `[number|string]`: the points number to be set. Must be greater than zero and integer. Set `"full"` for full points recovery. Required property.
+
 ### `"set_char_visibility"` event:
 
 Controls a char sprite visibility.
