@@ -64,6 +64,7 @@ By default, object layers are treated as collision layers, so every object you a
 * **`bounding_box`** `[boolean]`: if set to true, this layer will specify the bounding boxes of this map. This is useful when a single Tiled map file has multiple maps on it. So if you want to lock the camera inside a map on this file, just create a rectangle object for this map delimiting its area.
 * **`layer_index`** `[number]`: explicitly specifies the collision layer index of this layer. Can't be used with `join_with_layer` property. This is useful when you want to give a custom name for the layer that's not a number.
 * **`join_with_layer`** `[number]`: specifies which collision layer index you want to join this collision layer with. Can't be used with `layer_index` property. This is useful when you have a lot of collision objects in a collision layer index, then you separate them into different object layers to better organize your map.
+* **`bgm_regions`** `[boolean]`: if set to true, this layer must contain objects of rectangle type that will delimit regions that if the hero is inside it, some specified BGMs will start playing. Otherwise, if the hero is outside these regions, the BGMs will stop. Please check `"bgms_list"` property under "Object properties" section.
 
 ### Object properties
 
@@ -77,3 +78,4 @@ In order to set the below properties in Tiled editor, click on an object in the 
 * **`collide_on_reveal`** `[boolean]`: this is only valid if `affected_by_reveal` property is set to true. If set to true, this object will start with collision disabled and then enabled when casting Reveal psynergy.
 * **`controller_variable`** `[string]`: set in this property a boolean storage variable key name in order to control the collision of this object. If this variable is true, this object will collide with the hero. `affected_by_reveal` property has no effect if the storage variable passed here is set to `false`. If changing the passed storage variable on the fly with `set_value` Game Event, please consider enabling `check_collision_structures` on it.
 * **`quit_sand`** `[boolean]`: if true, the hero will exit sand mode and return to normal if he collides with this object.
+* **`bgms_list`** `[array]`: this is only valid if it's set on an object that belongs to a layer marked as a BGM region (please check `"bgm_regions"` under "Object Layer properties" section). This property holds an array of BGM keys registered in the database that will be played when the hero is inside this object. This object must be a rectangle.
