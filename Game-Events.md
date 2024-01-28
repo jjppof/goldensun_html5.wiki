@@ -49,8 +49,20 @@ Plays a BGM or SFX audio.
 * **`audio_type`** `[string]`: the type of audio you want to play. It must be `"sfx"` or `"bgm"`. Required property.
 * **`audio_key`** `[string]`: the audio key name. Examples: `"madra_bgm"`, `"battle/heal_1"`. Required property.
 * **`volume`** `[number]`: the execution volume. Optional property. Default value is `1`.
-* **`loop`** `[boolean]`: whether the audio will loop when execution is finished. Only works for BGM audio type. Optional property. Default value is `true`.
+* **`loop`** `[boolean]`: whether the BGM will loop when execution is finished. Only works for BGM audio type. Optional property. Default value is `true`.
+* **`fade_in`** `[boolean]`: if true, the BGM will fade in on start. Only works for BGM audio type. Optional property. Default value is `false`.
+* **`in_parallel`** `[boolean]`: if true, this BGM will be played in parallel with current BGM. Only works for BGM audio type. Optional property. Default value is `false`.
+* **`bgm_identifier`** `[string]`: give an unique name for this BGM so you can control it with `"audio_stop"` event. Only works for BGM audio type. Optional property.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when audio execution finishes. Optional property.
+
+### `"audio_stop"` event:
+
+Stops or pauses a BGM audio.
+
+#### Properties
+* **`bgm_identifier`** `[string]`: the unique name of the BGM you want to control. Please see `"bgm_identifier"` property under `"audio_play"` event. Required property.
+* **`fade_out`** `[boolean]`: if true, the BGM will fade out instead of stopping immediately. Optional property. Default value is `false`.
+* **`pause_only`** `[boolean]`: if true, this BGM will be just paused instead of a full stop. Optional property. Default value is `false`.
 
 ### `"battle"` event:
 
