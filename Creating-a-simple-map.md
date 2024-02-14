@@ -111,6 +111,7 @@ Third collision layer example, I used a polygon and a rectangle:
 * Don't create multiple structures that result in overlapping edges where the hero can contact.
 * Avoid edge inclination angles different than multiples of 45°.
 * Don't use self-intersecting polygon.
+* Avoid building huge maps. If this is the case, splitting them into multiple Tiled files can be an option.
 
 ### Adding Tile Events
 
