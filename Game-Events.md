@@ -29,6 +29,7 @@ These are the properties that are common among all Game Event types.
 * **`type`** `[string]`: the game event type key name. Required property.
 * **`key_name`** `[string]`: sets a unique key name to identify this particular game event. Optional property.
 * **`keep_reveal`** `[boolean]`: by default, a game event when fired stops the Reveal psynergy. If you don't want this behavior, you can optionally set this property to `true`. Optional property. Default is `false`.
+* **`keep_custom_psynergy`** `[boolean]`: by default, a game event when fired stops all ongoing custom psynergies. If you don't want this behavior, you can optionally set this property to `true`. Optional property. Default is `false`.
 * **`active`** `[boolean]`: whether this game event is initially active or not. Optional property. Default is `true.`
 
 ## Event types
