@@ -887,6 +887,7 @@ Tweens an IO to a given position.
 * **`keep_io_collision_disable`** `[boolean]`: this IO collision is disabled while the tween is happening. If this property is set to true, the collision of this IO won't be activated on tween finish. Optional property. Default value is false.
 * **`dest_collision_layer`** `[number]`: the destination collision layer index that this IO will be after the tween. Optional property.
 * **`change_collision_layer_on_init`** `[boolean]`: if true and `"dest_collision_layer"` property is set, the collision layer change of this IO will happen before the tween, otherwise after it. Optional property. Default value is false.
+* **`enable_collision_on_previous_pos`** `[boolean]`: if true, the previous collision blocks that were occupied by the specified IO will reactivated. Only works for rollable and pushable. Optional property. Default value is false.
 * **`finish_events`** `[array]`: a list of Game Events that will be fired when the tween is finished. Optional property.
 
 ### `"item_checks"` event:
