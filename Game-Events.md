@@ -391,6 +391,16 @@ Controls an NPC or hero shadow visibility.
 * **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
 * **`visible`** `[boolean]`: if true, the shadow won't be visible, otherwise it will be visible. Required property.
 
+### `"char_splash_sweat_drops"` event:
+
+Plays the sweat drops splash animation over the char sprite.
+
+#### Properties
+* **`is_npc`** `[boolean]`: if true, it will select an NPC, otherwise, the hero. Required property.
+* **`npc_label`** `[string]`: the NPC unique key name. Optional property. Don't set this property if `is_npc` is set to false.
+* **`times`** `[number]`: the number of times the animation will be played. Optional property. Default value is `2`.
+* **`finish_events`** `[array]`: a list of Game Events that will be fired when the animation finished. Optional property.
+
 ### `"char_tween_position"` event:
 
 Tweens an NPC or hero to a given position. Please notice that this is different from `"move"` event where the char will walk or dash.

@@ -13,6 +13,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
 * **`coins`** `[number]`: the initial number of coins the party has.
 * **`skip_start_menu`** `[boolean]`: if true, the start menu will be skipped on engine start.
 * **`ignore_system_scaling`** `[boolean]`: if true, it will ignore system scaling like browser zoom and/or system DPI scaling.
+* **`verbose_game_event_fire`** `[boolean]`: if true, it will register in log file whenever a game event is fired.
 * **`artifacts_global_list`** `[array]`: the initial list of artifact items that will be common in all shops of the game.
   * **`key_name`** `[string]`: the artifact item key name.
   * **`quantity`** `[number]`: the quantity of this item in global list.
