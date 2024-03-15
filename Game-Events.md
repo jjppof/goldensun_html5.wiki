@@ -925,6 +925,7 @@ Allows a char to jump. The char can jump in the same tile he/she's in or to anot
 * **`jump_direction`** `[number]`: the direction that the char will be while jumping. Must be one of the following: `"right"`, `"up_right"`, `"up"`, `"up_left"`, `"left"`, `"down_left"`, `"down"`, or `"down_right"`. Optional property. If not set, it will jump facing the current direction.
 * **`sfx_key`** `[number]`: the SFX sound that will be played while jumping. Optional property. If not set, it will play the default jump sound.
 * **`wait_after`** `[number]`: waits for a duration in ms after jumping. Optional property. Default is no wait time.
+* **`dont_play_jump_animation`** `[boolean]`: if true, char jump animation won't be played. Optional property. Default value is `false`.
 * **`dest`** `[object]`: some properties to define the jump position destination. Optional property. If not set, it will jump in the same place the char is in.
   * **`x`** `[number]`: the x position destination in px. This position has preference over tile position. Optional property. Default value is the char current position.
   * **`y`** `[number]`: the y position destination in px. This position has preference over tile position. Optional property. Default value is the char current position.
