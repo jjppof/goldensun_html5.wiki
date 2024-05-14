@@ -1,4 +1,4 @@
-Ideally, battle sprites must have the following animations:
+Ideally, battle sprites (chars and weapons) must have the following animations:
 
 - attack_back
 - attack_front
