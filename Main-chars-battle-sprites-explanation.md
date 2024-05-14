@@ -81,6 +81,7 @@ Here are the animations compositions:
 
 - attack_back:
   - ID 1 + ID 2
+  - GSTLA Editor ID: 7 + 9
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/8db6f71d-0719-44bc-8a77-1e827adad969)
@@ -88,6 +89,7 @@ Here are the animations compositions:
 
 - attack_front:
   - ID 3 + ID 4
+  - GSTLA Editor ID: 6 + 8 (need flip)
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/67abb837-8072-43f0-945d-bfd94424e4ce)
@@ -95,6 +97,7 @@ Here are the animations compositions:
 
 - idle_back:
   - ID 15 + ID 16 + ID 17
+  - GSTLA Editor ID: 1 + 3 + 5
   - loop true
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/d80ee432-9140-427e-a621-a82d1e65e8a5)
@@ -103,6 +106,7 @@ Here are the animations compositions:
 
 - idle_front:
   - ID 18 + ID 19 + ID 20
+  - GSTLA Editor ID: 0 + 2 + 4 (need flip)
   - loop true
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/6cd970e9-57fe-4156-9b92-d422e5d4175c)
@@ -111,6 +115,7 @@ Here are the animations compositions:
 
 - cast_back:
   - ID 5 + ID 6
+  - GSTLA Editor ID: 15 + 17
   - loop true
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/0aa78ed7-f842-4fde-a19d-124807a620bc)
@@ -118,6 +123,7 @@ Here are the animations compositions:
 
 - cast_front:
   - ID 7 + ID 8
+  - GSTLA Editor ID: 14 + 16 (need flip)
   - loop true
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/7f25f685-7054-4e49-97df-8e62db743f02)
@@ -125,6 +131,7 @@ Here are the animations compositions:
 
 - cast_init_back:
   - ID 9 + ID 5 + ID 6
+  - GSTLA Editor ID: 13 + 15 + 17
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/c72925af-5b6f-450a-9e38-3985bd6a7b09)
@@ -133,6 +140,7 @@ Here are the animations compositions:
 
 - cast_init_front:
   - ID 10 + ID 7 + ID 8
+  - GSTLA Editor ID: 12 + 14 + 16 (need flip)
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/82ab4cf3-b309-4f5f-9642-dc906a93955f)
@@ -141,36 +149,42 @@ Here are the animations compositions:
 
 - damage_back:
   - ID 11
+  - GSTLA Editor ID: 11
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/6d047de4-7266-4cb0-b9b0-5ad0e3d0bf1b)
 
 - damage_front:
   - ID 12
+  - GSTLA Editor ID: 10 (need flip)
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/a8b6cf6a-34bb-47d1-969b-87c9e3123584)
 
 - downed_back
   - ID 13
+  - GSTLA Editor ID: 19
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/423056db-9ed7-4982-b99b-81fa2c669e80)
 
 - downed_front
   - ID 14
+  - GSTLA Editor ID: 18 (need flip)
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/9de9fc07-0174-44df-be50-1bc986e08e7d)
 
 - attack_init_back
   - ID 1
+  - GSTLA Editor ID: 7
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/8db6f71d-0719-44bc-8a77-1e827adad969)
 
 - attack_init_front
   - ID 3
+  - GSTLA Editor ID: 6 (need flip)
   - loop false
 
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/67abb837-8072-43f0-945d-bfd94424e4ce)
