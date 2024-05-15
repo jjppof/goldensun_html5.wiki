@@ -79,6 +79,8 @@ ID 20:
 
 Find below the standard battle animations for GSHTML5. It's not necessary to have all the animations below in order to work, also, the frames number per animation doesn't need to be the same as below. The animations below are just for reference in order to work properly with the abilities battle animations that already come built-in in the engine.
 
+When extracting the sprites from GSTLA Editor, please notice that different chars may have these frames in different locations/IDs. Even though these IDs vary among chars, a single char with its weapons must match the IDs. So for example, Garet's battle frame 0 must match with Garet's axe battle frame 0.
+
 - attack_back:
   - ID 1 + ID 2
   - loop false
