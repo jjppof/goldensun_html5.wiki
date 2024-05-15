@@ -77,7 +77,7 @@ ID 19:
 ID 20:
 ![02](https://github.com/jjppof/goldensun_html5/assets/7890647/167a4c5c-aebf-4662-8d60-61f493bedfc8)
 
-Here are the animations compositions:
+Find below the standard battle animations for GSHTML5. It's not necessary to have all the animations below in order to work, also, the frames number per animation doesn't need to be the same as below. The animations below are just for reference in order to work properly with the abilities battle animations that already come built-in in the engine.
 
 - attack_back:
   - ID 1 + ID 2
