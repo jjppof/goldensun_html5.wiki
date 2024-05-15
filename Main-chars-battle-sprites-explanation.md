@@ -15,7 +15,7 @@ Ideally, battle sprites (chars and weapons) must have the following animations:
 - attack_init_back
 - attack_init_front
 
-Considering we have the following sprites as an example:
+Considering we have the following sprites as an example (please notice these are not GSTLA Editor IDs):
 
 ID 1:
 ![00](https://github.com/jjppof/goldensun_html5/assets/7890647/8db6f71d-0719-44bc-8a77-1e827adad969)
