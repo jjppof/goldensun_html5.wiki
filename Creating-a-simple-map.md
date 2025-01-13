@@ -117,7 +117,7 @@ Third collision layer example, I used a polygon and a rectangle:
 
 In order to jump from one house to another and also climb the ladder, it is necessary to add some tile events. This class of events is placed in some specific x-y position on the map and is generally fired when the hero reaches this position. Tile Events can be set through Map Custom properties. In top menu bar, click on  `Map > Map Properties...`. In the left side panel where are all map properties, under `Custom Properties`, add new properties of `string` type. Each property is going to be a tile event. The map property key must be in the following format: tile_event/<unique_key_name>. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events).
 
-For this example, I will place the following events (`J` for Jump Event, `C` for Climb Event, a total of 14 events):
+For this example, I will place the following events (`J` for Jump Event, `C` for Climb Event, a total of 14 events) in the below tile positions:
 
 [[assets/map_tutorial/events.png]]
 
