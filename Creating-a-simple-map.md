@@ -115,9 +115,9 @@ Third collision layer example, I used a polygon and a rectangle:
 
 ### Adding Tile Events
 
-In order to jump from one house to another and also climb the ladder, it is necessary to add some tile events. Tile Events can be set through Map Custom properties. In top menu bar, click on  `Map > Map Properties...`. In the left side panel where are all map properties, under `Custom Properties`, add new properties of `string` type. Each property is going to be a tile event. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events).
+In order to jump from one house to another and also climb the ladder, it is necessary to add some tile events. Tile Events can be set through Map Custom properties. In top menu bar, click on  `Map > Map Properties...`. In the left side panel where are all map properties, under `Custom Properties`, add new properties of `string` type. Each property is going to be a tile event. The map property key must be in the following format: tile_event/<unique_key_name>. In order to see full details about it, check this [link](https://github.com/jjppof/goldensun_html5/wiki/Tile-Events).
 
-For this example I will place the following events (J for Jump Event, C for Climb Event, a total of 14 events):
+For this example, I will place the following events (`J` for Jump Event, `C` for Climb Event, a total of 14 events):
 
 [[assets/map_tutorial/events.png]]
 
@@ -149,6 +149,8 @@ Example of a Climb Event:
 All events set:
 
 [[assets/map_tutorial/all_events_set.png]]
+
+You can always check tile x-y positions and events placement by pressing G to enable grid debug mode. Use the mouse pointer to check the tile positions in-game. Tiles that have events will be painted in yellow.
 
 Now our example map is done!
 
