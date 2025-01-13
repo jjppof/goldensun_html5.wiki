@@ -107,9 +107,9 @@ Third collision layer example, I used a polygon and a rectangle:
   * Hold CTRL when creating a structure.
   * Hold CTRL when moving a structure.
   * Hold ALT when resizing a structure.
-* Avoid complex polygons structures with a lot of vertices.
+* Avoid complex polygon structures with a lot of vertices.
 * Don't create multiple structures that result in overlapping edges where the hero can contact.
-* Avoid edge inclination angles different than multiples of 45°.
+* Avoid edge inclination angles different than 45°.
 * Don't use self-intersecting polygon.
 * Avoid building huge maps. If this is the case, splitting them into multiple Tiled files can be an option.
 
