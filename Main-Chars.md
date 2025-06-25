@@ -43,4 +43,4 @@ Database file for main chars. See an [example](https://github.com/jjppof/goldens
 * **`weapons_sprites`** `[object]`: an object of objects describing the weapons sprites of this NPC. The key of each internal object should be the weapon type:
   * **`spritesheet`** `[object]`: the spritesheet paths:
     * **`image`** `[string]`: the spritesheet image relative path.
-    * **`json`** `[string]`: the spritesheet json relative path.
+    * **`json`** `[string]`: the spritesheet json relative path. **IMPORTANT:** the action name inside this file for all frames must be the type of the weapon, example for a sword: `sword/attack_back/00`.
