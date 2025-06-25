@@ -19,7 +19,7 @@ Downed animations are not necessary for enemies. Weapons sprites are not require
 
 ### Actions and animations setup
 
-Battle sprites organization will follow the same setup as for NPCs and IOs, please check [Animations setup in GSHTML5](https://github.com/jjppof/goldensun_html5/wiki/Creating-spritesheets-with-Texture-Packer-or-Free-texture-packer#animations-setup-in-gshtml5). But it's good to point out that the char/enemy must have action set to `battle`, while weapons should have action set to it's respective weapon type, if it's a sward, for example, action should be `sword`.
+Battle sprites organization will follow the same setup as for NPCs and IOs, please check [Animations setup in GSHTML5](https://github.com/jjppof/goldensun_html5/wiki/Creating-spritesheets-with-Texture-Packer-or-Free-texture-packer#animations-setup-in-gshtml5). But it's good to point out that the char/enemy must have action set to `battle`, while weapons should have action set to it's respective weapon type, if it's a sword, for example, action should be `sword`. The actions names should also be reflected on frames names inside the sprites json files.
 
 ### Animations example
 
