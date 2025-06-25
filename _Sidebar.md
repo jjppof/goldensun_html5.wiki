@@ -10,7 +10,7 @@
   - [[Random battles]]
   - [[Animated Tiles]]
   - [[Interactable Objects summary]]
-  - [[Main chars battle sprites explanation]]
+  - [[Battle sprites explanation]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
