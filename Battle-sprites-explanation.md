@@ -1,4 +1,4 @@
-Ideally, battle sprites (chars and weapons) must have the following animations:
+Ideally, battle sprites (enemies, chars and weapons) must have the following animations:
 
 - attack_back
 - attack_front
@@ -14,6 +14,10 @@ Ideally, battle sprites (chars and weapons) must have the following animations:
 - downed_front
 - attack_init_back
 - attack_init_front
+
+Downed animations are not necessary for enemies. Weapons sprites are not required for enemies.
+
+Battle sprites organization will follow the same setup as for NPCs and IOs, please check [Animations setup in GSHTML5](https://github.com/jjppof/goldensun_html5/wiki/Creating-spritesheets-with-Texture-Packer-or-Free-texture-packer#animations-setup-in-gshtml5). But it's good to point out that the char/enemy must have action set to `battle`, while weapons should have action set to it's respective weapon type, if it's a sward, for example, action should be `sword`.
 
 Considering we have the following sprites as an example (please notice these are not GSTLA Editor IDs):
 
