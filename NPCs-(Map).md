@@ -21,7 +21,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`active`** `[boolean]`: if true, this npc is enabled, it will be shown on the map and also be able to interact with. Default is `true`.
 * **`voice_key`** `[string]`: the NPC voice key. These keys are set in SFX json db file.
 * **`avatar`** `[string]`: the NPC avatar image key name.
-* **`movement_type`** `[string]`: it determines how the npc is going to move. It can be `"idle"` or `"random"`.
+* **`movement_type`** `[string]`: it determines how the npc is going to move. It can be `"idle"`, `"random"`, or `"custom"` (check `custom_movements` property).
 * **`move_freely_in_event`** `[boolean]`: if true, the NPC can randomly walk while a game event is happening.
 * **`anchor_x`** `[number]`: x anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
 * **`anchor_y`** `[number]`: y anchor of the sprite. 0 is 0%, 1 is 100%, [see](https://phaser.io/docs/2.6.2/Phaser.Sprite.html#anchor).
@@ -60,3 +60,20 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`force_char_stop_in_event`** `[boolean]`: if set to true, it will force this NPC to stop while in a game event (no movement). Default is `true`.
 * **`force_idle_action_in_event`** `[boolean]`: if set to true, it will force this NPC to assume idle action if it's forced to stop while in a game event (see `force_char_stop_in_event` property). Default is `true`.
 * **`allow_only_front_interaction`** `[boolean]`: if set to true, the hero will only be able to interact with this NPC when he's in front of it. Default is `false`.
+* **`custom_movement`** `[array]`: this property will take effect if `movement_type` is set to `custom`. This property holds a sequence of moves that a NPC will execute, these moves can be: move to a target position, look at a specific direction, execute an animation, or wait for a given duration. Each move is an object that can be defined as follows:
+  * **`[position]`** `[object]`: defines custom move type that will move the NPC to a target position. Optional property.
+    * **`[x]`** `[number]`: the target x position in tile number. Required property.
+    * **`[y]`** `[number]`: the target y position in tile number. Required property.
+    * **`[is_px]`** `[boolean]`: if true, `x` and `y` properties will be regarded as px values instead of tile. Optional property. Default is `false`.
+    * **`[incremental]`** `[boolean]`: if true, the passed position values will be added on top of current NPC position. Optional property. Default is `false`.
+    * **`[dashing]`** `[boolean]`: if true, the NPC will dash instead of walk. Optional property. Default is `false`.
+    * **`[extra_speed]`** `[number]`: a delta movement speed to be added to the NPC default. Optional property. Default is `0`.
+  * **`[look_direction]`** `[string]`: defines custom move type that will make the NPC face a specific direction. Optional property.
+  * **`[animation]`** `[object]`: defines custom move type that will make the NPC to play a specific animation. Loop for this animation is always disabled. Optional property.
+    * **`[animation]`** `[string]`: the animation key name. Required property.
+    * **`[action]`** `[string]`: the action key name. Required property.
+    * **`[frame_rate]`** `[number]`: the animation frame rate. Optional property.
+    * **`[reset_before_start]`** `[boolean]`: if true, resets the animation frame index to zero. Optional property. Default `false`.
+    * **`[stop_char_on_finish]`** `[boolean]`: if true, sets the NPC to idle position on animation finish. Optional property. Default `false`.
+  * **`[wait]`** `[number]`: defines custom move type that will make the NPC wait for a given duration in ms. Optional property.
+* **`loop_custom_move`** `[boolean]`: this property will take effect if `movement_type` is set to `custom`. If false, the list of custom moves will be executed once. Optional property. Default `true`.
