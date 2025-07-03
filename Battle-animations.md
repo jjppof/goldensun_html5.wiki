@@ -133,6 +133,8 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
+   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
+   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `shift` value, then return to its initial value.
    * **`repeat_texture`** `[boolean]`: if `false`, it won't repeat the texture on displacement. Optional property. Default is `true`.
    * **`shift`** `[object]`: the x and/or y shift measured in px.
      * **`x`** `[number]`: the x-axis pixel shift to be applied in px.
