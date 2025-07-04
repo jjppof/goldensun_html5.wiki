@@ -33,6 +33,9 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`trails_mode`** `[string]`: the blend mode for the trails. It can be `"normal"` or `"screen"`.
   * **`trails_factor`** `[number]`: controls the number of trails that this sprite is going to have.
   * **`follow_sprite`** `[number]`: the index of a sprite that you want this one to follow the position. A sprite index is the position number of a sprite inside the above `sprite` property.
+  * **`geometry_info`** `[object]`: object to describe geometric sprites. Only valid if `type` property is set to `"circle"`, `"ring"`, or `"rectangle"`.
+  * **`background_copy_info`** `[object]`: object to describe background copies sprites. Only valid if `type` property is set to `"background_copy"`.
+  * **`initial_config`** `[object]`: object to describe basic transforms and properties of the sprite when it's created like position, anchor point, scale, etc.
 
 * **`x_sequence`** `[array]`: controlling the `x` property of a sprite in pixels.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"allies"` if you're referring to allies, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
