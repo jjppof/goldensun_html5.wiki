@@ -14,7 +14,7 @@ assets/images/abilities_animations/[battle_animation_key].json
 assets/dbs/abilities_animations/[battle_animation_key]_db.json
 ```
 
-`battle_animation_key` could be `ice` for Ice psynergy, for instance.
+Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json`, `ice.png` and `ice.json`.
 
 ### Properties
 
