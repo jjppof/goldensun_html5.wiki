@@ -30,7 +30,7 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
   * **`count`** `[number]`: set a specific number of copies for this sprite to be created. Each copy has a different index that will be incremented up to the count number.
   * **`trails`** `[boolean]`: set to true if you want this sprite to have trails.
-  * **`trails_mode`** `[string]`: the blend mode for the trails. It can be "normal" or "screen".
+  * **`trails_mode`** `[string]`: the blend mode for the trails. It can be `"normal"` or `"screen"`.
   * **`trails_factor`** `[number]`: controls the number of trails that this sprite is going to have.
   * **`follow_sprite`** `[number]`: the index of a sprite that you want this one to follow the position. A sprite index is the position number of a sprite inside the above `sprite` property.
 
