@@ -22,7 +22,8 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
 
 * **`key_name`** `[string]`: battle animation unique key name. Ideally, the same as the ability name.
 * **`sprites`** `[array|string]`: specify the sprites that will be created for this battle animation. The indexes of this array can be used on `sprite_index` property. If a string is passed to this property, it must be one of the following: `"caster"`, `"allies"`, `"targets"`, or `"background"`, by choosing one of these, you'll be able to access these sprites individually when defining animation sequences. But if it's defined as an array, it must be an array of objects that accept the following properties.
-  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `animation_key` property under `play_sequence` property below.
+  * **`type`** `[string]`: The type of this sprite, it can be a regular sprite if you pass `"sprite"` (like the thunder sprite of Plasma, the stones of Spire, etc), it can be geometric forms if you pass `"circle"`, `"ring"`, or `"rectangle"`. Or it can be a copy of a region of the background image if you pass `"background_copy"`.
+  * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `animation_key` property under `play_sequence` property below. It's only valid if `type` property is set to `"sprite"`.
   * **`frames_number`** `[number]`: the number of frames that the `key_name` animation has.
   * **`per_target`** `[boolean]`: if it's going to be one sprite per battle target.
   * **`position`** `[string]`: can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. or `"over"` if the sprite is over the two groups.
