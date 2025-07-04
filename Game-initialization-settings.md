@@ -11,9 +11,10 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
 * **`y_tile_position`** `[number]`: the initial y tile position of the hero.
 * **`collision_layer`** `[number]`: the initial map collision layer index number.
 * **`coins`** `[number]`: the initial number of coins the party has.
-* **`skip_start_menu`** `[boolean]`: if true, the start menu will be skipped on engine start.
-* **`ignore_system_scaling`** `[boolean]`: if true, it will ignore system scaling like browser zoom and/or system DPI scaling.
-* **`verbose_game_event_fire`** `[boolean]`: if true, it will register in log file whenever a game event is fired.
+* **`skip_start_menu`** `[boolean]`: if true, the start menu will be skipped on engine start. Default is false.
+* **`ignore_system_scaling`** `[boolean]`: if true, it will ignore system scaling like browser zoom and/or system DPI scaling. Default is false.
+* **`verbose_game_event_fire`** `[boolean]`: if true, it will register in log file whenever a game event is fired. Default is false.
+* **`start_battle_tester_on_init`** `[boolean]`: if true, the game will start in the mode to test battle abilities animations. Default is false.
 * **`artifacts_global_list`** `[array]`: the initial list of artifact items that will be common in all shops of the game.
   * **`key_name`** `[string]`: the artifact item key name.
   * **`quantity`** `[number]`: the quantity of this item in global list.
