@@ -34,10 +34,14 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`trails_factor`** `[number]`: controls the number of trails that this sprite is going to have.
   * **`follow_sprite`** `[number]`: the index of a sprite that you want this one to follow the position. A sprite index is the position number of a sprite inside the above `sprite` property.
   * **`geometry_info`** `[object]`: object to describe geometric sprites. Only valid if `type` property is set to `"circle"`, `"ring"`, or `"rectangle"`.
-  * **`background_copy_info`** `[object]`: object to describe background copies sprites. Only valid if `type` property is set to `"background_copy"`.
+  * **`background_copy_info`** `[object]`: object to describe background copy region, which is a rectangle sprite. Only valid if `type` property is set to `"background_copy"`. Check `type` property for details about background copies.
+    * **`x`** `[number|string]`: the x position in px of the region. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
+    * **`y`** `[number|string]`: the y position in px of the region. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
+    * **`width`** `[number]`: the width in px of the region.
+    * **`height`** `[number]`: the height in px of the region.
   * **`initial_config`** `[object]`: object to describe basic transforms and properties of the sprite when it's created like position, anchor point, scale, etc.
     * **`x`** `[number|string]`: the initial x position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
-    * **`y`** `[number|string]`: the initial x position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
+    * **`y`** `[number|string]`: the initial y position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
     * **`alpha`** `[number]`: the initial alpha channel value of the sprite, please values between 0 and 1.
     * **`scale`** `[object]`: the object containing values to define the sprite scale.
       * **`x`** `[number]`: the scale x value.
