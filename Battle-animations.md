@@ -36,7 +36,15 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`geometry_info`** `[object]`: object to describe geometric sprites. Only valid if `type` property is set to `"circle"`, `"ring"`, or `"rectangle"`.
   * **`background_copy_info`** `[object]`: object to describe background copies sprites. Only valid if `type` property is set to `"background_copy"`.
   * **`initial_config`** `[object]`: object to describe basic transforms and properties of the sprite when it's created like position, anchor point, scale, etc.
-
+    * **`x`** `[number|string]`: the initial x position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
+    * **`y`** `[number|string]`: the initial x position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
+    * **`alpha`** `[number]`: the initial alpha channel value of the sprite, please values between 0 and 1.
+    * **`scale`** `[object]`: the object containing values to define the sprite scale.
+      * **`x`** `[number]`: the scale x value.
+      * **`y`** `[number]`: the scale y value.
+    * **`anchor`** `[object]`: the object containing values to define the sprite anchor point.
+      * **`x`** `[number]`: the anchor point x value.
+      * **`y`** `[number]`: the anchor point y value.
 * **`x_sequence`** `[array]`: controlling the `x` property of a sprite in pixels.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"allies"` if you're referring to allies, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this property is of `object` type, you can use it to define a range of numbers:
