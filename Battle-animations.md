@@ -65,6 +65,7 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`to_expression`** `[string]`: for whatever is the resulting value of `to` property, this property modifies its final value by a given math expression. Use `v` to reference the to value. Example: `"v * 2 / (v ^ 3) + sqrt(v)"`. Optional property.
   * **`shift`** `[number|array|object]`: the value to be added to the resulting value from `to` property. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this project is set as an `object`, the behavior will be just like `start_delay` property, please check it.
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
+  * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
   * **`duration`** `[number]`: how low this animation is going to last in ms.
   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to its initial value.
