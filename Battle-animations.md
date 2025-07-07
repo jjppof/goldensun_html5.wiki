@@ -34,6 +34,12 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`trails_factor`** `[number]`: controls the number of trails that this sprite is going to have.
   * **`follow_sprite`** `[number]`: the index of a sprite that you want this one to follow the position. A sprite index is the position number of a sprite inside the above `sprite` property.
   * **`geometry_info`** `[object]`: object to describe geometric sprites. Only valid if `type` property is set to `"circle"`, `"ring"`, or `"rectangle"`.
+    * **`width`** `[number]`: Only valid for `"rectangle"` type. The width in px of the rectangle.
+    * **`height`** `[number]`: Only valid for `"rectangle"` type. The height in px of the rectangle.
+    * **`radius`** `[number]`: Only valid for `"ring"` and `"circle"` types. The radius of the form in px.
+    * **`color`** `[string]`: The color of the geometric form in hexadecimal. It also accepts `"element"` as a value, if it's the case, the color of the geometric form will be the same as the color that represents the element of the ability.
+    * **`thickness`** `[number]`: Only valid for `"ring"` type. The thickness of the ring.
+    * **`keep_core_white`** `[boolean]`: if true, the core area of the geometric form will be tinted with white color. Default is false.
   * **`background_copy_info`** `[object]`: object to describe background copy region, which is a rectangle sprite. Only valid if `type` property is set to `"background_copy"`. Check `type` property for details about background copies.
     * **`x`** `[number|string]`: the x position in px of the region. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
     * **`y`** `[number|string]`: the y position in px of the region. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
