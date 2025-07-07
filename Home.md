@@ -14,14 +14,13 @@ When you download gshtml5, it already comes with the demo that's available onlin
 
 In order to start editing the assets to create your game, please follow some tutorials:
 
-- [[Creating spritesheets with Texture Packer or Free texture packer]]
 - [[Creating a simple map]]
 - [[Adding NPCs to the map]]
 - [[Adding Interactable Objects to the map]]
-- [[Special NPCs]]
-- [[Random battles]]
-- [[Animated Tiles]]
 - [[Interactable Objects summary]]
+- [[Special NPCs]]
+- [[Creating spritesheets with Texture Packer or Free texture packer]]
+- [[Animated Tiles]]
 
 #### Helpful tips for debugging your game
 
