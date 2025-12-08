@@ -18,6 +18,10 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json`, `ice.png` and `ice.json`.
 
+#### Common properties for all sequences:
+
+* **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
+
 ### Properties
 
 * **`key_name`** `[string]`: battle animation unique key name. Ideally, the same as the ability name.
@@ -184,9 +188,3 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
   * **`max_input`** `[number]`: the white input of the filter. Required property.
   * **`gamma`** `[number]`: the gamma input of the filter. Required property.
 
-#### Common properties for all sequences:
-
-* **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
-
-#### Some builtin custom filters:
-* `color_blend`: blend a given color with the current one in the sprite. Value is an array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
