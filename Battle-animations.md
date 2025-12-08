@@ -171,21 +171,22 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
      * **`x`** `[number]`: the x-axis pixel shift to be applied in px.
      * **`y`** `[number]`: the y-axis pixel shift to be applied in px.
 
-* **`flame_filter_sequence`** `[array]`: applies flame filter to a sprite.
+* **`flame_filter_sequence`** `[array]`: applies flame filter to sprites.
 <img width="218" height="275" alt="image" src="https://github.com/user-attachments/assets/f4923d07-42cf-4790-8e58-dbddaf7e8f43" />
 
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before. For `object` type explanation, please check `x_sequence.sprite_index` section.
   * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. For `object` type explanation, please check `x_sequence.start_delay` section.
-  * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it.
+  * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it. Optional property. Default is `false`.
   * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
 
-* **`filter_filter_sequence`** `[array]`: any custom filter that you may want to apply for a sprite.
+* **`levels_filter_sequence`** `[array]`: control the overall contrast, gamma, and dynamic range of sprites. About [levels](https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-22-color-controls). All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
+  * **`min_input`** `[number]`: the black input of the filter. Required property.
+  * **`max_input`** `[number]`: the white input of the filter. Required property.
+  * **`gamma`** `[number]`: the gamma input of the filter. Required property.
 
 #### Common properties for all sequences:
 
 * **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
 
 #### Some builtin custom filters:
-* `flame`: flame coloring the sprite. Value is boolean. True if you want to activate.
-* `levels`: [levels of an image](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch22.html). Value is an array of `[min, max, gamma]`. -1 values disable it.
 * `color_blend`: blend a given color with the current one in the sprite. Value is an array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
