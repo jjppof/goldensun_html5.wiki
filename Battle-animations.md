@@ -49,6 +49,7 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
     * **`x`** `[number|string]`: the initial x position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
     * **`y`** `[number|string]`: the initial y position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
     * **`alpha`** `[number]`: the initial alpha channel value of the sprite, please values between 0 and 1.
+    * **`blend_mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
     * **`scale`** `[object]`: the object containing values to define the sprite scale.
       * **`x`** `[number]`: the scale x value.
       * **`y`** `[number]`: the scale y value.
