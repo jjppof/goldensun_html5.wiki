@@ -18,7 +18,16 @@ assets/dbs/abilities_animations/[battle_animation_key]_db.json
 
 Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json`, `ice.png` and `ice.json`.
 
-#### Common properties for all sequences:
+### Battle animation tester
+
+There's a small mode in GSHTML5 to test the battle animations easily. When in-game in the browser mode, press Y to enable the battle animation tester mode. This will enable the following fields below the canvas:
+
+<img width="268" height="200" alt="image" src="https://github.com/user-attachments/assets/d9fa6ddd-f8f7-4ebd-9ad9-95c9336002df" />
+
+You can set an enemy party key name or leave it empty to go with Briggs' party. Then press "Start animation tester".\
+In the bottom text field, you type your battle animation key name to test it (you can check "Hit all enemies" to hit all enemies) or use a big JSON editor on the right side, any modifications in this editor will be applied on-the-fly (you need to make sure that you're using a valid JSON).
+
+### Common properties for all sequences
 
 * **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
 
