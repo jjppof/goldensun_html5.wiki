@@ -197,3 +197,8 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`max_input`** `[number]`: the white input of the filter. Required property.
   * **`gamma`** `[number]`: the gamma input of the filter. Required property.
 
+* **`glow_filter_sequence`** `[array]`: sets glow effect in the sprites. All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
+  * **`r`** `[number]`: range 0 to 1. Sets the red component of the color. Required property.
+  * **`g`** `[number]`: range 0 to 1. Sets the green component of the color. Required property.
+  * **`b`** `[number]`: range 0 to 1. Sets the blue component of the color. Required property.
+  * **`strength`** `[number]`: sets the strength of the glow. Required property.
