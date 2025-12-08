@@ -171,11 +171,11 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
      * **`x`** `[number]`: the x-axis pixel shift to be applied in px.
      * **`y`** `[number]`: the y-axis pixel shift to be applied in px.
 
-* **`custom_filter_sequence`** `[array]`: any custom filter that you may want to apply for a sprite.
-  * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
-   * **`filter`** `[string]`: The key name of your custom filter.
-   * **`value`** `[?]`: The custom value.
+* **`flame_filter_sequence`** `[array]`: any custom filter that you may want to apply for a sprite.
+  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before. For `object` type explanation, please check `x_sequence.sprite_index` section.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. For `object` type explanation, please check `x_sequence.start_delay` section.
+  * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it.
+  * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
 
 #### Common properties for all sequences:
 
