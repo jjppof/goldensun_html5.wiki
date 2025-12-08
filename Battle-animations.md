@@ -202,3 +202,5 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`g`** `[number]`: range 0 to 1. Sets the green component of the color. Required property.
   * **`b`** `[number]`: range 0 to 1. Sets the blue component of the color. Required property.
   * **`strength`** `[number]`: sets the strength of the glow. Required property.
+
+* **`alpha_gray_filter_sequence`** `[array]`: this filter will apply transparency to the sprite based on its gray level. If pixel is black, then 100% transparent. If pixel is white, then 100% opaque. All properties from `flame_filter_sequence` apply to this one.
