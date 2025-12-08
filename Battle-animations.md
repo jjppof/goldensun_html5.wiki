@@ -114,7 +114,7 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
 
 * **`play_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before. For `object` type explanation, please check `x_sequence.sprite_index` section.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. For `object` type explanation, please check `x_sequence.start_delay` section.
   * **`reverse`** `[boolean]`: if true, reverses the animation direction.
   * **`frame_rate`** `[number]`: animation frame rate.
   * **`repeat`** `[boolean]`: if true, the animation will keep repeating.
