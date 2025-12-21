@@ -89,6 +89,7 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
   * **`duration`** `[number]`: how low this animation is going to last in ms.
   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to its initial value.
+  * **`dont_affect_shadow`** `[boolean]`: if `true`, the property will affect only the sprite of allies and/or enemies.
   * **`affect_only_shadow`** `[boolean]`: if `true`, the property will affect only the shadow of allies and/or enemies.
 
 * **`y_sequence`** `[array]`: controlling the `y` property of a sprite in pixels. Same properties as `x_sequence`.
