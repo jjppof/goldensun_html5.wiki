@@ -63,6 +63,7 @@ In the bottom text field, you type your battle animation key name to test it (yo
     * **`y`** `[number|string]`: the initial y position in px of the sprite. If a number is passed, then the absolute position in the canvas is set. If a string is passed, then it can be one of the following: `"caster"`, `"allies"`, or `"targets"`.
     * **`alpha`** `[number]`: the initial alpha channel value of the sprite, please values between 0 and 1.
     * **`blend_mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
+    * **`frame_name`** `[string]`: the initial frame name to be set.
     * **`scale`** `[object]`: the object containing values to define the sprite scale.
       * **`x`** `[number]`: the scale x value.
       * **`y`** `[number]`: the scale y value.
