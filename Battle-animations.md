@@ -11,7 +11,7 @@ assets/images/abilities_animations/[battle_animation_key].json
 ```
 #### Recipe
 
-[Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/ice_db.json) of animation recipe for Ice psynergy.
+[Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/whirlwind_db.json) of animation recipe for Whirlwind psynergy.
 ```
 assets/dbs/abilities_animations/[battle_animation_key]_db.json
 ```
