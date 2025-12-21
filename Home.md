@@ -8,7 +8,7 @@ Check the [README](https://github.com/jjppof/goldensun_html5/blob/master/README.
 
 Once you downloaded the latest version [here](https://github.com/jjppof/goldensun_html5/releases), extract the zip file and go to the extracted directory. In order to start the engine, just execute `gshtml5.exe`.
 
-The engine content is totally controlled by what is inside `resources/app/assets` directory. Here you'll find tilesets, spritesheets, BGMs, SFXs, maps, and database info. On database files, you will define items, chars, NPCs, Interactable Objects, djinn, summons, etc. Any modification in this directory will automatically be reflected in the game after at least a single restart. Most of the engine data is organized through JSON files, if you're not comfortable with it, please check this tutorial [[What's a JSON file]], it's simple.
+The engine content is totally controlled by what is inside `resources/app/assets` directory. There you'll find tilesets, spritesheets, BGMs, SFXs, maps, and database info. On database files, you will define items, chars, NPCs, Interactable Objects, djinn, summons, etc. Any modification in this directory will automatically be reflected in the game after at least a single restart. Most of the engine data is organized through JSON files, if you're not comfortable with it, please check this tutorial [[What's a JSON file]], it's simple.
 
 When you download gshtml5, it already comes with the demo that's available online. Feel free to remove and keep what is relevant to your project. Please also modify as needed some initialization settings, like hero initial position, initial map, keyboard inputs, etc, you can check these settings [here](https://github.com/jjppof/goldensun_html5/wiki/Game-initialization-settings).
 
