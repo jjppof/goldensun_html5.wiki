@@ -1,6 +1,6 @@
 * **`total`** `[number]`: the number of particles that will be emitted. Default is 1.
 * **`repeat`** `[number]`: the emitter will repeat the emission of the number of particles set in `total` by the number of times set in this property spaced out by the interval time set in `frequency`. Default is 1.
-* **`frequency`** `[number]`: the invertal time between each emission.
+* **`frequency`** `[number]`: the invertal time between each emission in ms.
 
 On its own, a single emission setup will emit just one particle. But let's say you want to emit 30 particles, then you can use the total property:
 
