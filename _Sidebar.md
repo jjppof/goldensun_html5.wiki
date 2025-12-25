@@ -117,5 +117,6 @@
   - [[Shopkeep dialog]]
   - [[Storage]]
   - [[Summons]]
+- [[Particles engine]]
 - Code reference
   - [[Windows Menus hierarchy]]
