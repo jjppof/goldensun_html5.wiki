@@ -1,7 +1,5 @@
 You can create a battle animation **WITHOUT PROGRAMMING KNOWLEDGE**, you just need to set up a **JSON file** (JSON is not a programming language, it's a data file just like CSV or XML are, check [this](https://github.com/jjppof/goldensun_html5/wiki/What%27s-a-JSON-file) tutorial to understand how JSON files work) with the animation recipe and a spritesheet for the graphics. Each animation has one json file and one spritesheet. The json file contains one object with the following properties.
 
-_[Particles information are still missing.]_
-
 ### Files names pattern
 
 #### Spritesheet
@@ -206,3 +204,6 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`strength`** `[number]`: sets the strength of the glow. Required property.
 
 * **`alpha_gray_filter_sequence`** `[array]`: this filter will apply transparency to the sprite based on its gray level. If pixel is black, then 100% transparent. If pixel is white, then 100% opaque. All properties from `flame_filter_sequence` apply to this one.
+
+* **`particles_sequence`** `[array]`: configure the particles engine to emit particles. This property expects an array of objects that describe the behavior of the particles emission. Please check [[Particles engine]] article to configure a particle emission object.
+
