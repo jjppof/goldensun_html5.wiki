@@ -1,3 +1,20 @@
+This article will cover how to configure an object that will describe an emission of particles. It contains properties explanation that will describe the behavior of your particles for an emission that the user wants to make and tell the particles engine how to achieve it.
+
+### Particles engine object properties
+
+* **`data`** `[object]`: the object that will describe the behavior of your particles after they are emitted.
+  * **`[key name]`** `[object]`: the key of this object will be the key name of the particles data that will be passed to emitter object `emitter_data_key` property. This particle data object will contain the info to describe the particles' behavior. Check [Particle properties](#Particle-properties) section.
+* **`zones`** `[object]`: the object that will describe the geometric zones that particles can interact with.
+  * **`[key name]`** `[object]`: the key of this object will be the key name of the zones data that will be passed to emitter object `zone_key` property, for example. This zone data object will contain the info to describe the zone shape. Check [Zone properties](#Zone-properties) section.
+* **`emitters`** `[array]`: the array of objects that will describe how the particles will be emitted. You can have multiple emissions objects in this array, each object will describe a particular emission. Check [Emitter properties](#Emitter-properties) section to see how to fill the emitters object.
+* **`emission_delay`** `[number]`: the amount of time all emitters will wait before start emitting in ms. Default is 0.
+* **`emission_finish`** `[number]`: the amount of time the engine will wait to kill all the emitters. Required property.
+* **`group_type`** `[string]`: only valid if emitting particles in overworld. Will tell if the particles should be in the layers below npcs (`"lower"`), in the same layer (`"middle"`), or above npcs (`"over"`). Optional property.
+
+### Zone properties
+
+### Particle properties
+
 ### Emitter properties
 
 Emitter is the source location of the particles. You can also configure how the particles will be generated and emitted.
