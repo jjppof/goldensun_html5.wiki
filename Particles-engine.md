@@ -13,6 +13,18 @@ This article will cover how to configure an object that will describe an emissio
 
 ### Zone properties
 
+Zone are geometric regions in the canvas that particles can interact with.
+
+* **`type`** `[string]`: the type of the zone. It can be `"rectangle"`, `"line"`, `"circle"`, `"ellipse"`, `"point"`. Required property.
+* **`radius`** `[number]`: the circle zone radius. Required property for circle type.
+* **`width`** `[number]`: the width of the rectangle or ellipse. Required property for rectangle and ellipse types.
+* **`height`** `[number]`: the height of the rectangle or ellipse. Required property for rectangle and ellipse types.
+* **`points`** `[array]`: array of objects containing the points info. Required property for line and point type. Line type demands two points.
+  * **`x`** `[number|string]`: the x position of the point. In case of battle, you can set it as the following strings: `"caster"`, to get the x caster position; `"targets"`, to get the average x targets position.
+  * **`y`** `[number|string]`: the y position of the point. In case of battle, you can set it as the following strings: `"caster"`, to get the y caster position; `"targets"`, to get the average y targets position.
+  * **`shift_x`** `[number]`: the shift in x axis relative to the `x` position property. Useful when  `x` is set as string. Default is 0.
+  * **`shift_y`** `[number]`: the shift in y axis relative to the `y` position property. Useful when  `y` is set as string. Default is 0.
+
 ### Particle properties
 
 ### Emitter properties
@@ -24,7 +36,7 @@ Emitter is the source location of the particles. You can also configure how the 
 * **`shift_x`** `[number]`: the shift in x axis relative to the `x` position property. Useful when  `x` is set as string. Default is 0.
 * **`shift_y`** `[number]`: the shift in y axis relative to the `y` position property. Useful when  `y` is set as string. Default is 0.
 * **`position`** `[string]`: only valid for battle. Required property if it's for battle. It can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. Or `"over"` if the sprite is over the two groups.
-* **`zone_key`** `[string]`: the zone id that this emitter will use to emit the particles. The zone anchor point will be placed on top of `x` and `y` properties.
+* **`zone_key`** `[string]`: the zone id that this emitter will use to emit the particles. The zone anchor point will be placed on top of `x` and `y` properties. If no zone is passed, the emission will start from emitter position point.
 * **`random_in_zone`** `[boolean]`: if a zone is set, this will emit the particles from random locations within the zone.
 * **`render_type`** `[string]`: the type of particle this emitter will emit. Set `"pixel"` for "bullet" particle types of a solid color. Set `"sprite"` if the particles will come from a sprite. Required property.
 * **`emitter_data_key`** `[string]`: the key name of the data object defined in particle `"data"` property that will tell which particle describer specification this emitter will use. Required property.
