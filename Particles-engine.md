@@ -27,6 +27,10 @@ Zone are geometric regions in the canvas that particles can interact with.
 
 ### Particle properties
 
+Properties that will define how a particle will behave and look like after its emission.
+
+*To be done...*
+
 ### Emitter properties
 
 Emitter is the source location of the particles. You can also configure how the particles will be generated and emitted.
