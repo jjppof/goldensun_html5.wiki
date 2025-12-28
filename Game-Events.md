@@ -1053,6 +1053,12 @@ Applys an outline effect in a char.
 
 ### `"particles"` event:
 
+Calls the particle engine to start emitting particles.
+
+#### Properties
+* **`particles_info`** `[object]`: the object containing the particles and emission behavior description. Please check [[Particles-engine]] to see how to fill it. Required property.
+* **`group`** `[string]`: The group where the particles will be inserted. Groups hold the sprites that are below the hero (`"lower"`), same level than hero (`"middle"`), and above the hero (`"over"`). Required property.
+
 ### `"party_join"` event:
 
 Adds or removes a main char into the party.
