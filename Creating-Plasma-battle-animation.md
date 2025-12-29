@@ -275,7 +275,7 @@ This is what we get when we implement everything above:
 
 ### Particles
 
-To finish, the hardest part, the particles when targets get hit.
+To finish, the hardest part, the particles emission when targets get hit. Full particles reference at [[Particles engine]].
 
 Let's start with this basic setup:
 
