@@ -11,6 +11,7 @@
   - [[Animated Tiles]]
   - [[Interactable Objects summary]]
   - [[Battle sprites explanation]]
+  - [[Creating plasma battle animation]]
 - [[Game initialization settings]]
 - Map settings
   - [[General properties]]
