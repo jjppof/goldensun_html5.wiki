@@ -162,13 +162,13 @@ The targets blink white a few times when they get hit. For this effect, we want 
   "interval": 150
 },{
   "sprite_index": "targets",
-  "start_delay": 1900,
+  "start_delay": 1800,
   "count": 2,
   "interval": 30
 }]
 ```
 
-As you can see, there are two moments the targets blink, one at 1500ms with a longer interval of 150ms. Another one at 1900ms with a smaller interval of 30ms, but it blinks twice.
+As you can see, there are two moments the targets blink, one at 1500ms with a longer interval of 150ms. Another one at 1800ms with a smaller interval of 30ms, but it blinks twice.
 
 #### Small jump after hit
 
@@ -201,3 +201,78 @@ The targets also do a small jump outwards from the stage center when they get hi
 This is what we get when we implement everything above:
 
 ![plasma_2](https://github.com/user-attachments/assets/ca948d5d-78f2-43e3-9b9e-4d929fe8c5b8)
+
+### Background effects
+
+The background also gets some effects in this animation, like darkening, colorization to a purple palette, and also a small shake due to lighting hit.
+
+#### Darkening
+
+This is a simple alpha manipulation by reducing it to 75%, then returning it back to 1.0:
+
+```json
+"alpha_sequence": [
+  {...},
+  {
+    "start_delay": 900,
+    "to": 0.75,
+    "is_absolute": true,
+    "tween": "Linear.None",
+    "sprite_index": "background",
+    "duration": 400
+  },{
+    "start_delay": 1500,
+    "to": 1.0,
+    "is_absolute": true,
+    "tween": "Linear.None",
+    "sprite_index": "background",
+    "duration": 200
+  }
+]
+```
+
+Please notice that now `sprite_index` is now set to the built-in `"background"`.
+
+#### Colorization
+
+We can use the colorize filter to change the background to something closer to purple and create that plasma atmosphere.
+
+```json
+"colorize_sequence": [{
+  "sprite_index": "background",
+  "start_delay": 1470,
+  "color": 0.1,
+  "intensity": 0.3
+},{
+  "sprite_index": "background",
+  "start_delay": 1650,
+  "remove": true
+}]
+```
+
+Please notice that we need to add it at 1470ms, then remove it at 1650ms. You can check [[Battle animations]] wiki page for more info about this sequence.
+
+#### Shaking
+
+We can use the below to do a little shake in the background when targets get hit:
+
+```json
+"shake_sequence": [{
+  "sprite_index": "background",
+  "start_delay": 1500,
+  "interval": 50,
+  "shake_count": 2,
+  "intensity": 1,
+  "direction": "y"
+}]
+```
+
+#### Final result
+
+This is what we get when we implement everything above:
+
+![plasma_3](https://github.com/user-attachments/assets/7011f33a-940f-4a37-8815-5caa5d2942b6)
+
+### Particles
+
+To finish, the hardest part, the particles when targets get hit.
