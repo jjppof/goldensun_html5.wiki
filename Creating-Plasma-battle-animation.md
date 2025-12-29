@@ -276,3 +276,270 @@ This is what we get when we implement everything above:
 ### Particles
 
 To finish, the hardest part, the particles when targets get hit.
+
+Let's start with this basic setup:
+
+```json
+"particles_sequence": [{
+  "data": {
+    "explosion": {
+      "red": 152,
+      "green": 48,
+      "blue": 240,
+      "lifespan": 1000,
+      "velocity": {
+        "initial": {"min": 0.7, "max": 6.0},
+        "radial": {"arcStart": -90, "arcEnd": 90}
+      }
+    }
+  },
+  "zones": {},
+  "emitters": [{
+    "x": "targets",
+    "y": "targets",
+    "position": "between",
+    "render_type": "pixel",
+    "emitter_data_key": "explosion"
+  }],
+  "emission_delay": 1500,
+  "emission_finish": 1800
+}]
+```
+
+In order to setup particles, we need to config the emitter and the particles themselves.
+
+If you check the emitter section, you'll see that it has source point location set in `x` and `y`. The particles are of `"pixel"` type, they'll be placed between enemies and allies, and the emitter will emit 250 particles.
+
+The particles data is labeled as `"explosion"`. And it has a purple color set by the `"red"`, `"green"`, `"blue"` properties. It has a lifespan of 1000ms. They will be emitted radially on the given arc range.
+
+This is the preliminary result:
+
+![plasma_4](https://github.com/user-attachments/assets/fd2f95ee-0485-4eef-aaf5-922ba86a7429)
+
+The particles are going up forever, but they fall a bit. For this, we add a bit of acceleration down and, for fine grain control, we also control how the velocity will behave over time with `control` property (check more details [here](https://github.com/jjppof/goldensun_html5/wiki/Particles-engine#option-3)).
+
+```json
+"particles_sequence": [{
+  "data": {
+    "explosion": {
+      "red": 152,
+      "green": 48,
+      "blue": 240,
+      "lifespan": 1000,
+      "ay": 0.04,
+      "velocity": {
+        "initial": {"min": 0.7, "max": 6.0},
+        "radial": {"arcStart": -90, "arcEnd": 90},
+        "control": [{ "x": 0, "y": 1 }, { "x": 0.5, "y": 0.75 }, { "x": 1, "y": 0.25 }]
+      }
+    }
+  },
+  "zones": {},
+  "emitters": [{
+    "x": "targets",
+    "y": "targets",
+    "position": "between",
+    "render_type": "pixel",
+    "total": 250,
+    "emitter_data_key": "explosion"
+  }],
+  "emission_delay": 1500,
+  "emission_finish": 1800
+}]
+```
+
+Then:
+
+![plasma_5](https://github.com/user-attachments/assets/8dfdd594-b7d1-4b36-8afa-1c9ed98f80e7)
+
+Now, we finally add some trails and white core to the particles, which is very characteristic of the Golden Sun games:
+
+```json
+"particles_sequence": [{
+  "data": {
+    "explosion" : {
+      "red": 152,
+      "green": 48,
+      "blue": 240,
+      "lifespan": 1000,
+      "ay": 0.04,
+      "velocity": {
+        "initial": {"min": 0.7, "max": 6.0},
+        "radial": { "arcStart": -90, "arcEnd": 90 },
+        "control": [ { "x": 0, "y": 1 }, { "x": 0.5, "y": 0.75 }, { "x": 1, "y": 0.25 } ]
+      }
+    }
+  },
+  "zones": {},
+  "emitters": [{
+    "x": "targets",
+    "y": "targets",
+    "position": "between",
+    "render_type": "pixel",
+    "show_trails": true,
+    "trails_clear_factor": 0.3,
+    "pixel_size": 8,
+    "pixel_reducing_factor": 0.027,
+    "pixel_is_rect": false,
+    "particles_display_blend_mode": "screen",
+    "render_white_core": true,
+    "core_custom_color": "rgba(255,255,255,0.85)",
+    "total": 250,
+    "emitter_data_key": "explosion"
+  }],
+  "emission_delay": 1500,
+  "emission_finish": 1800
+}]
+```
+
+We also changed the pixel size for the particle and its format to circle.
+
+### Final result
+
+#### Final recipe
+
+```json
+{
+  "key_name": "plasma",
+  "cast_type": "psynergy_cast",
+  "wait_for_cast_animation": false,
+  "sprites": [{
+    "key_name": "lighting",
+    "per_target": false,
+    "position": "between",
+    "initial_config": {
+      "x": "targets",
+      "y": "targets",
+      "blend_mode": "screen",
+      "alpha": 0,
+      "scale": {
+        "x": 1.75
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      }
+    }
+  }],
+  "play_sequence": [{
+    "animation_key": "lighting",
+    "start_delay": 1500,
+    "sprite_index": 0,
+    "frame_rate": 12,
+    "repeat": false,
+    "wait": true,
+    "hide_on_complete": true
+  },{
+    "animation_key": "damage",
+    "start_delay": 1500,
+    "sprite_index": "targets",
+    "wait": false
+  }],
+  "alpha_sequence": [{
+    "to": 0.95,
+    "is_absolute": true,
+    "start_delay": 1500,
+    "duration": 0,
+    "sprite_index": 0
+  },{
+    "start_delay": 900,
+    "to": 0.75,
+    "is_absolute": true,
+    "tween": "Linear.None",
+    "sprite_index": "background",
+    "duration": 400
+  },{
+    "start_delay": 1500,
+    "to": 1.0,
+    "is_absolute": true,
+    "tween": "Linear.None",
+    "sprite_index": "background",
+    "duration": 200
+  }],
+  "blink_sequence": [{
+    "sprite_index": "targets",
+    "start_delay": 1500,
+    "count": 1,
+    "interval": 150
+  },{
+    "sprite_index": "targets",
+    "start_delay": 1800,
+    "count": 2,
+    "interval": 30
+  }],
+  "y_sequence": [{
+    "start_delay": 1500,
+    "to": -20,
+    "is_absolute": false,
+    "tween": "Linear.None",
+    "sprite_index": "targets",
+    "duration": 150,
+    "yoyo": true
+  }],
+  "center_shift_sequence": [{
+    "start_delay": 1500,
+    "to": 15,
+    "is_absolute": false,
+    "tween": "Quadratic.Out",
+    "sprite_index": "targets",
+    "duration": 250
+  }],
+  "colorize_sequence": [{
+    "sprite_index": "background",
+    "start_delay": 1470,
+    "color": 0.1,
+    "intensity": 0.3
+  },{
+    "sprite_index": "background",
+    "start_delay": 1650,
+    "remove": true
+  }],
+  "shake_sequence": [{
+    "sprite_index": "background",
+    "start_delay": 1500,
+    "interval": 50,
+    "shake_count": 2,
+    "intensity": 1,
+    "direction": "y"
+  }],
+  "particles_sequence": [{
+    "data": {
+      "explosion" : {
+        "red": 152,
+        "green": 48,
+        "blue": 240,
+        "lifespan": 1000,
+        "ay": 0.04,
+        "velocity": {
+          "initial": {"min": 0.7, "max": 6.0},
+          "radial": { "arcStart": -90, "arcEnd": 90 },
+          "control": [ { "x": 0, "y": 1 }, { "x": 0.5, "y": 0.75 }, { "x": 1, "y": 0.25 } ]
+        }
+      }
+    },
+    "zones": {},
+    "emitters": [{
+      "x": "targets",
+      "y": "targets",
+      "position": "between",
+      "render_type": "pixel",
+      "show_trails": true,
+      "trails_clear_factor": 0.3,
+      "pixel_size": 8,
+      "pixel_reducing_factor": 0.027,
+      "pixel_is_rect": false,
+      "particles_display_blend_mode": "screen",
+      "render_white_core": true,
+      "core_custom_color": "rgba(255,255,255,0.85)",
+      "total": 250,
+      "emitter_data_key": "explosion"
+    }],
+    "emission_delay": 1500,
+    "emission_finish": 1800
+  }]
+}
+```
+
+#### Final animation
+
+![plasma_6](https://github.com/user-attachments/assets/cd2641ae-e79b-4e97-af64-be459e7adb7c)
