@@ -27,3 +27,4 @@ More tutorials are available in this wiki side menu.
 - Press D to enable collision structures debug mode.
 - Find log files in `gshtml5-win32-x64/resources/app/logs` to check user input error.
 - Press 1, 2, 3, or 4 keyboard keys to change screen size.
+- In battle animation tester mode, press O to fire an animation to aim at one target. Press P to aim at all of them.
