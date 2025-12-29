@@ -43,6 +43,37 @@ Properties that will define how a particle will behave and look after its emissi
 * **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
 * **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
 
+#### Particle properties value
+
+##### Option 1:
+
+* **`[property]:`** `[number]`: a raw number.
+
+##### Option 2:
+
+* **`[property]:`** `[object]`: random number between min & max.
+  * **`[min]:`** `[number]`: the min value.
+  * **`[max]:`** `[number]`: the max value.
+
+##### Option 3:
+
+* **`[property]:`** `[object]`: the value will follow this equation: `initial + (value + delta) * control(time)`. `time` is a variable that varies between 0 and particle `lifespan`, `control` is in function of it.
+  * **`[initial]:`** `[number|object]`: it will be added to the calculation every time this parameter is used. If an object, then it can be like [option 2](#option-2) format.
+  * **`[value]:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
+  * **`[delta]:`** `[number]`: it will be added onto the `value` every time the particle is updated. If an object, then it can be like [option 2](#option-2) format.
+  * **`[control]:`** `[list|string]`: it can be the following strings: `"linear"`, `"reverse"`, `"yoyo"`. It can also be a list of points that will multiply `value` at the specified time point. Each point is an object:
+    * **`[x]:`** `[number]`: the time point in percentage of lifespan of the particle. 0 is when the particle is just emitted, 1 is the end of lifespan.
+    * **`[y]:`** `[number]`: the factor that will multiply the `value`.
+
+##### Option 4:
+
+* **`[property]:`** `[object]`: sets a value in radial format. The value will follow this equation: `initial + random(arc.min, arc.max) * control(time)`. `time` is a variable that varies between 0 and particle `lifespan`, `control` is in function of it.
+  * **`[radial]:`** `[object]`: the start and end arc values.
+    * **`[arcStart]:`** `[number]`: the initial arc angle value in deg.
+    * **`[arcEnd]:`** `[number]`: the final arc angle value in deg.
+  * **`[value]:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
+  * **`[control]:`** `[list|string]`: see [option 3](#option-3) `control` section.
+
 ### Emitter properties
 
 Emitter is the source location of the particles. You can also configure how the particles will be generated and emitted.
