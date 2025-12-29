@@ -21,6 +21,8 @@ A Game Event always has to have the `type` property set to specify which type of
 
 If for some reason you want to start a game event deactivated, you can set the `active` optional property to `false`. You can use `"event_caller"` event later to fire this event at an appropriate time.
 
+When chaining multiple Game Events, tracking how they get fired in a complex cutscene can be tough. For this, you can enable game event firing in verbose mode by turning `verbose_game_event_fire` on in [init.json](https://github.com/jjppof/goldensun_html5/wiki/Game-initialization-settings)
+
 ## Common properties
 
 These are the properties that are common among all Game Event types.
