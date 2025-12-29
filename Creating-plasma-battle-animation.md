@@ -1,0 +1,1 @@
+This tutorial will show how to build in GSHTML5 engine the Plasma psynergy battle animation without programming skills.
