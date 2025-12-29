@@ -27,7 +27,7 @@ Zone are geometric regions in the canvas that particles can interact with.
 
 ### Particle properties
 
-Properties that will define how a particle will behave and look after its emission.
+Properties that will define how a particle will behave and look after its emission. Some properties can assume specific types described [here](#particle-properties-value).
 
 * **`image`** `[string]`: if it's a sprite particle, set the sprite key name. If in battle, the sprite key name will probably be `"<ability key name>_battle_animation"`, example: `"frost_battle_animation"`.
 * **`animations`** `[object]`: use this property to setup the animations of the particle. A particle can assume different animations.
@@ -42,8 +42,21 @@ Properties that will define how a particle will behave and look after its emissi
       * **`sufix`** `[string]`: the frame name sufix string.
 * **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
 * **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
+* **`blendMode`** `[string]`: the particle blend mode. It can be `"screen"` or `"normal"`.
+* **`lifespan`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: the life of this particle in milliseconds.
+* **`delay`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: a delay before this particle becomes active in milliseconds.
+* **`anchorX`** `[number]`: the anchor point x component for this particle (from 0 to 1).
+* **`anchorY`** `[number]`: the anchor point y component for this particle (from 0 to 1).
+* **`scale`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: this parameter is a convenience which combines `scaleX` and `scaleY`. Controls the scale of the particle.
+* **`scaleX`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the scale x component of the particle.
+* **`scaleY`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the scale y component of the particle.
+* **`velocity`** [[`option 1`](#option-1) | [`option 4`](#option-4)]: this parameter is a convenience which combines `vx` and `vy`. Controls the velocity of the particle.
+* **`vx`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the velocity x component of the particle.
+* **`vy`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the velocity y component of the particle.
 
 #### Particle properties value
+
+Many particle properties can assume one of the following value types.
 
 ##### Option 1:
 
