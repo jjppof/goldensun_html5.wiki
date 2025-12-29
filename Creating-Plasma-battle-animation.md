@@ -122,10 +122,82 @@ Now, we'll make it appear in the canvas by setting its alpha and playing the ani
 }]
 ```
 
-With the above piece of configuration, we are saying to the engine that the lighting sprite animation should start playing (`play_sequence`) after 1500ms passed since the beginning of the animation, and also set its alpha channel to 0.95 (`alpha_sequence`) at the same time.
+With the above piece of configuration, we are saying to the engine that the lighting sprite animation should start playing (`play_sequence`) after 1500ms passed since the beginning of the animation, and also set its alpha channel to 0.95 (`alpha_sequence`) at the same time. Please notice that we are referring to the lighting sprite by setting `sprite_index` to 0, since it's the first element of the `sprites` property list.
 
 This is the result we get:
 
 ![plasma_1](https://github.com/user-attachments/assets/d5006b5f-b1de-427f-bcc9-88dc9a32d7f4)
 
+### Enemies animation and effects
 
+Now we'll add some animations and effects to the enemies since they're getting electrocuted.
+
+#### Damage animation
+
+First we add the damage animation like below:
+
+```json
+"play_sequence": [
+  {...},
+  {
+    "animation_key": "damage",
+    "start_delay": 1500,
+    "sprite_index": "targets",
+    "wait": false
+  }
+]
+```
+
+Damage animation is already built-in, you just need to pass it as the `animation_key`. Also, `"targets"` can be used here as the `sprite_index`, which is also built-in.
+
+#### White blink sequence
+
+The targets blink white a few times when they get hit. For this effect, we want to use the `blink_sequence`.
+
+```json
+"blink_sequence": [{
+  "sprite_index": "targets",
+  "start_delay": 1500,
+  "count": 1,
+  "interval": 150
+},{
+  "sprite_index": "targets",
+  "start_delay": 1900,
+  "count": 2,
+  "interval": 30
+}]
+```
+
+As you can see, there are two moments the targets blink, one at 1500ms with a longer interval of 150ms. Another one at 1900ms with a smaller interval of 30ms, but it blinks twice.
+
+#### Small jump after hit
+
+The targets also do a small jump outwards from the stage center when they get hit. In order to reproduce this, we do the following:
+
+```json
+"y_sequence": [{
+  "start_delay": 1500,
+  "to": -20,
+  "is_absolute": false,
+  "tween": "Linear.None",
+  "sprite_index": "targets",
+  "duration": 150,
+  "yoyo": true
+}],
+"center_shift_sequence": [{
+  "start_delay": 1500,
+  "to": 15,
+  "is_absolute": false,
+  "tween": "Quadratic.Out",
+  "sprite_index": "targets",
+  "duration": 250
+}]
+```
+
+`y_sequence` will do the movement in the y-axis, notice that `yoyo` is set to true, hence the targets will go up, then down. `center_shift_sequence` translates the targets outward from the center of the stage, this setting is special because it doesn't need the `yoyo` property. Every time a battle animation finishes, the battle system resets for all players the center shift value.
+
+#### Final result
+
+This is what we get when we implement everything above:
+
+![plasma_2](https://github.com/user-attachments/assets/ca948d5d-78f2-43e3-9b9e-4d929fe8c5b8)
