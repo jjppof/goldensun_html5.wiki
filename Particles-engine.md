@@ -27,9 +27,21 @@ Zone are geometric regions in the canvas that particles can interact with.
 
 ### Particle properties
 
-Properties that will define how a particle will behave and look like after its emission.
+Properties that will define how a particle will behave and look after its emission.
 
-*To be done...*
+* **`image`** `[string]`: if it's a sprite particle, set the sprite key name. If in battle, the sprite key name will probably be `"<ability key name>_battle_animation"`, example: `"frost_battle_animation"`.
+* **`animations`** `[object]`: use this property to setup the animations of the particle. A particle can assume different animations.
+  * **`[animation key name]`** `[object]`: use this property to setup a particular animation of a particle. Set the animation key name as this object key.
+    * **`frameRate`** `[number]`: the animation frame rate.
+    * **`loop`** `[boolean]`: if the animation will loop or not.
+    * **`frames`** `[object]`: object that will config how the frame names should be interpreted by the engine.
+      * **`start`** `[number]`: the initial frame index.
+      * **`stop`** `[number]`: the final frame index.
+      * **`zeroPad`** `[number]`: the zero pad number to be added to the index.
+      * **`prefix`** `[string]`: the frame name prefix string.
+      * **`sufix`** `[string]`: the frame name sufix string.
+* **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
+* **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
 
 ### Emitter properties
 
