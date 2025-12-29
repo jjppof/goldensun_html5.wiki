@@ -63,6 +63,10 @@ Properties that will define how a particle will behave and look after its emissi
 * **`sendToBack`** `[boolean]`: if true, will send the particle to back in current group.
 * **`bringToFront`** `[boolean]`: if true, will bring the particle to front in current group.
 * **`hsv`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the hue channel of the particle. Values in deg.
+* **`target`** `[object]`: particles can reach specific targets like a specific point or zones.
+  * **`x`** `[number]`: in case of a specific point, the x location.
+  * **`y`** `[number]`: in case of a specific point, the y location.
+  * **`zone_key`** `[string]`: the zone key corresponding to the zone that will anchor on top of `x` and `y` location.
 
 #### Particle properties value
 
