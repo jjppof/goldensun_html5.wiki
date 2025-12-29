@@ -42,7 +42,7 @@ Properties that will define how a particle will behave and look after its emissi
       * **`sufix`** `[string]`: the frame name sufix string.
 * **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
 * **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
-* **`blendMode`** `[string]`: the particle blend mode. It can be `"screen"` or `"normal"`.
+* **`blendMode`** `[string]`: the particle blend mode. It can be `"SCREEN"` or `"NORMAL"`.
 * **`lifespan`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: the life of this particle in milliseconds.
 * **`delay`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: a delay before this particle becomes active in milliseconds.
 * **`anchorX`** `[number]`: the anchor point x component for this particle (from 0 to 1).
@@ -53,6 +53,16 @@ Properties that will define how a particle will behave and look after its emissi
 * **`velocity`** [[`option 1`](#option-1) | [`option 4`](#option-4)]: this parameter is a convenience which combines `vx` and `vy`. Controls the velocity of the particle.
 * **`vx`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the velocity x component of the particle.
 * **`vy`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the velocity y component of the particle.
+* **`ax`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the acceleration x component of the particle.
+* **`ay`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the acceleration y component of the particle.
+* **`rotation`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the rotation of the particle. Values in deg.
+* **`red`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the red channel of the pixel particle. Values 0 to 255.
+* **`green`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the green channel of the pixel particle. Values 0 to 255.
+* **`blue`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the blue channel of the pixel particle. Values 0 to 255.
+* **`alpha`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the alpha channel of the particle. Values 0 to 1.
+* **`sendToBack`** `[boolean]`: if true, will send the particle to back in current group.
+* **`bringToFront`** `[boolean]`: if true, will bring the particle to front in current group.
+* **`hsv`** [[`option 1`](#option-1) | [`option 2`](#option-2) | [`option 3`](#option-3)]: controls the hue channel of the particle. Values in deg.
 
 #### Particle properties value
 
@@ -65,27 +75,27 @@ Many particle properties can assume one of the following value types.
 ##### Option 2:
 
 * **`[property]:`** `[object]`: random number between min & max.
-  * **`[min]:`** `[number]`: the min value.
-  * **`[max]:`** `[number]`: the max value.
+  * **`min:`** `[number]`: the min value.
+  * **`max:`** `[number]`: the max value.
 
 ##### Option 3:
 
 * **`[property]:`** `[object]`: the value will follow this equation: `initial + (value + delta) * control(time)`. `time` is a variable that varies between 0 and particle `lifespan`, `control` is in function of it.
-  * **`[initial]:`** `[number|object]`: it will be added to the calculation every time this parameter is used. If an object, then it can be like [option 2](#option-2) format.
-  * **`[value]:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
-  * **`[delta]:`** `[number]`: it will be added onto the `value` every time the particle is updated. If an object, then it can be like [option 2](#option-2) format.
-  * **`[control]:`** `[list|string]`: it can be the following strings: `"linear"`, `"reverse"`, `"yoyo"`. It can also be a list of points that will multiply `value` at the specified time point. Each point is an object:
-    * **`[x]:`** `[number]`: the time point in percentage of lifespan of the particle. 0 is when the particle is just emitted, 1 is the end of lifespan.
-    * **`[y]:`** `[number]`: the factor that will multiply the `value`.
+  * **`initial:`** `[number|object]`: it will be added to the calculation every time this parameter is used. If an object, then it can be like [option 2](#option-2) format.
+  * **`value:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
+  * **`delta:`** `[number]`: it will be added onto the `value` every time the particle is updated. If an object, then it can be like [option 2](#option-2) format.
+  * **`control:`** `[list|string]`: it can be the following strings: `"linear"`, `"reverse"`, `"yoyo"`. It can also be a list of points that will multiply `value` at the specified time point. Each point is an object:
+    * **`x:`** `[number]`: the time point in percentage of lifespan of the particle. 0 is when the particle is just emitted, 1 is the end of lifespan.
+    * **`y:`** `[number]`: the factor that will multiply the `value`.
 
 ##### Option 4:
 
 * **`[property]:`** `[object]`: sets a value in radial format. The value will follow this equation: `initial + random(arc.min, arc.max) * control(time)`. `time` is a variable that varies between 0 and particle `lifespan`, `control` is in function of it.
-  * **`[radial]:`** `[object]`: the start and end arc values.
-    * **`[arcStart]:`** `[number]`: the initial arc angle value in deg.
-    * **`[arcEnd]:`** `[number]`: the final arc angle value in deg.
-  * **`[value]:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
-  * **`[control]:`** `[list|string]`: see [option 3](#option-3) `control` section.
+  * **`radial:`** `[object]`: the start and end arc values.
+    * **`arcStart:`** `[number]`: the initial arc angle value in deg.
+    * **`arcEnd:`** `[number]`: the final arc angle value in deg.
+  * **`value:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
+  * **`control:`** `[list|string]`: see [option 3](#option-3) `control` section.
 
 ### Emitter properties
 
