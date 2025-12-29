@@ -15,7 +15,7 @@ You can set whatever the names of the frames you want. But frames index should a
 ```json
 {"frames": {
 
-"cast/000":
+"lighting/000":
 {
 	"frame": {"x":1,"y":1,"w":48,"h":112},
 	"rotated": false,
@@ -23,7 +23,7 @@ You can set whatever the names of the frames you want. But frames index should a
 	"spriteSourceSize": {"x":0,"y":0,"w":48,"h":112},
 	"sourceSize": {"w":48,"h":112}
 },
-"cast/001":
+"lighting/001":
 {
 	"frame": {"x":1,"y":115,"w":48,"h":112},
 	"rotated": false,
@@ -63,4 +63,69 @@ We need to specify the animation key name by setting it at `key_name` property.\
 When warriors are casting abilities, they generally play specific types of casting animation before it. You define it at `cast_type`. For psynergy ability types, we want to set `"psynergy_cast"`. For this recipe animation, you can check it [here](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/common_abilities_animations/psynergy_cast_db.json). The property `wait_for_cast_animation` will tell if we want to wait for this cast animation to finish before starting Plasma. In our case, we don't want it.
 
 This is enough to start the engine in the battle animation tester mode. In order to do this, set `start_battle_tester_on_init` to true in [init.json](https://github.com/jjppof/goldensun_html5/blob/master/assets/init.json) and then start the engine.\
-The engine will start in battle mode with an editor on the right side. Paste the plasma_db.json recipe there, we'll modify this JSON on the fly and test while we add features in the recipe. In order to fire the animation to aim at one target, press O; multiple targets, press P. Please notice that changes in this editor won't reflect in plasma_db.json, you need to copy the content and paste in the original file to save it.
+The engine will start in battle mode with an editor on the right side. Paste the plasma_db.json recipe there, we'll modify this JSON on the fly and test while we add features in the recipe. In order to fire the animation to aim at one target, press O; multiple targets, press P.\
+Please notice that changes in this editor won't reflect in plasma_db.json, you need to copy the content and paste in the original file to save it.
+
+<img width="917" height="359" alt="image" src="https://github.com/user-attachments/assets/37c8d2de-d29f-4bbc-9938-d362579bae0f" />
+
+### Lighting configuration and animation
+
+In order to use the lighting sprite, we need to config it in the recipe like the following:
+
+```json
+"sprites": [{
+  "key_name": "cast",
+  "per_target": false,
+  "position": "between",
+  "initial_config": {
+    "x": "targets",
+    "y": "targets",
+    "blend_mode": "screen",
+    "alpha": 0,
+    "scale": {
+      "x": 1.75
+    },
+    "anchor": {
+      "x": 0.5,
+      "y": 1.0
+    }
+  }
+}]
+```
+
+Just append the above to the main object of the recipe.
+
+The `sprites` key will hold all the sprites configuration you may use in the recipe you're mounting. It expects a list of objects, each object a sprite configuration. Later, we want to reference these sprites by their index inside this list. In this example, the index for the plasma lighting is `0`.
+
+`key_name` is the name of the set of frames (animation) you want to use, in our case, we are calling it `"lighting"` as we set in plasma.json. `per_target` is whether we want one sprite for each target, this is not the case here, independently of the number of targets, we always want only one sprite. `position` is whether we want to place this sprite below all battle sprites (allies and enemies), between them (which is this case), or above all of them.
+
+We can also set some initialization properties for the sprite using `initial_config`. As you can notice in `x` and `y` properties, it's possible to set the values relative to targets' position, so we don't need to pass a raw number.
+
+Now, we'll make it appear in the canvas by setting its alpha and playing the animation. For this, we have `sequence` battle animation properties, where we can control many aspects of the battle stage over time.
+
+```json
+"play_sequence": [{
+  "animation_key": "lighting",
+  "start_delay": 1500,
+  "sprite_index": 0,
+  "frame_rate": 12,
+  "repeat": false,
+  "wait": true,
+  "hide_on_complete": true
+}],
+"alpha_sequence": [{
+  "to": 0.95,
+  "is_absolute": true,
+  "start_delay": 1500,
+  "duration": 0,
+  "sprite_index": 0
+}]
+```
+
+With the above piece of configuration, we are saying to the engine that the lighting sprite animation should start playing (`play_sequence`) after 1500ms passed since the beginning of the animation, and also set its alpha channel to 0.95 (`alpha_sequence`) at the same time.
+
+This is the result we get:
+
+![plasma_1](https://github.com/user-attachments/assets/d5006b5f-b1de-427f-bcc9-88dc9a32d7f4)
+
+
