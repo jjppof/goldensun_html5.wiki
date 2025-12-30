@@ -196,14 +196,6 @@ Please notice that changes in this editor won't reflect the original JSON recipe
      * **`g`** `[number]`: the green component ranging from 0 to 1.
      * **`b`** `[number]`: the blue component ranging from 0 to 1.
 
-* **`colorize_sequence`** `[array]`: colorize a sprite.
-  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-   * **`color`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue.
-   * **`intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
-
-Value range:\
-<img width="208" height="65" alt="image" src="https://github.com/user-attachments/assets/df7b7b03-6e5f-4f42-9537-a07e4ada7224" />
-
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
@@ -221,10 +213,18 @@ Value range:\
 <img width="218" height="275" alt="image" src="https://github.com/user-attachments/assets/f4923d07-42cf-4790-8e58-dbddaf7e8f43" />
 
 * **`tint_sequence`** `[array]`: tint a sprite with a given solid color. All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
-  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
   * **`r`** `[number]`: range 0 to 1. Sets the red component of the color. Required property.
   * **`g`** `[number]`: range 0 to 1. Sets the green component of the color. Required property.
   * **`b`** `[number]`: range 0 to 1. Sets the blue component of the color. Required property.
+
+* **`colorize_sequence`** `[array]`: colorize a sprite on a given color. All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
+   * **`color`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue.
+   * **`intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorization.
+   * **`tween`** `[string]`: you can ease the `intensity` property. Set easing type here. Please check `x_sequence.tween` section on this page.
+   * **`duration`** `[number]`: you can ease the `intensity` property. Set the duration of it in ms.
+
+Value range:\
+<img width="208" height="65" alt="image" src="https://github.com/user-attachments/assets/df7b7b03-6e5f-4f42-9537-a07e4ada7224" />
 
 * **`levels_filter_sequence`** `[array]`: control the overall contrast, gamma, and dynamic range of sprites. About [levels](https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-22-color-controls). All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
   * **`min_input`** `[number]`: the black input of the filter. Required property.
