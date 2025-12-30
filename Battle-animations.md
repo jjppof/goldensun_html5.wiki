@@ -84,8 +84,39 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`shift`** `[number|array|object]`: the value to be added to the resulting value from `to` property. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this project is set as an `object`, the behavior will be just like `start_delay` property, please check it.
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
   * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
-  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
-  * **`duration`** `[number]`: how low this animation is going to last in ms.
+  * **`tween`** `[string]`: the easing type of the animation. Available options:
+    * `"Linear.None"`
+    * `"Quadratic.In"`
+    * `"Quadratic.Out"`
+    * `"Quadratic.InOut"`
+    * `"Cubic.In"`
+    * `"Cubic.Out"`
+    * `"Cubic.InOut"`
+    * `"Quartic.In"`
+    * `"Quartic.Out"`
+    * `"Quartic.InOut"`
+    * `"Quintic.In"`
+    * `"Quintic.Out"`
+    * `"Quintic.InOut"`
+    * `"Sinusoidal.In"`
+    * `"Sinusoidal.Out"`
+    * `"Sinusoidal.InOut"`
+    * `"Exponential.In"`
+    * `"Exponential.Out"`
+    * `"Exponential.InOut"`
+    * `"Circular.In"`
+    * `"Circular.Out"`
+    * `"Circular.InOut"`
+    * `"Elastic.In"`
+    * `"Elastic.Out"`
+    * `"Elastic.InOut"`
+    * `"Back.In"`
+    * `"Back.Out"`
+    * `"Back.InOut"`
+    * `"Bounce.In"`
+    * `"Bounce.Out"`
+    * `"Bounce.InOut"`
+  * **`duration`** `[number]`: how long this animation is going to last in ms.
   * **`yoyo`** `[boolean]`: if `true`, the property will reach the `to` value, then return to its initial value.
   * **`dont_affect_shadow`** `[boolean]`: if `true`, the property will affect only the sprite of allies and/or enemies.
   * **`affect_only_shadow`** `[boolean]`: if `true`, the property will affect only the shadow of allies and/or enemies.
@@ -117,8 +148,8 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`to`** `[number|string]`: the value you're targeting. It can also be `"default"` to return to default position or `"cast_position"` to go to the cast position (allies or opponent, it depends on who is casting).
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
   * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
-  * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
-  * **`duration`** `[number]`: how low this animation is going to last in ms.
+  * **`tween`** `[string]`: the easing type of the animation. Please check `x_sequence.tween` section on this page.
+  * **`duration`** `[number]`: how long this animation is going to last in ms.
 
 * **`set_frame_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
@@ -180,7 +211,7 @@ Value range:\
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
-   * **`tween`** `[string]`: the easing type of the animation. Types can be found [here](https://phaser.io/docs/2.6.2/Phaser.Easing.html). Example: `"Elastic.Out"`.
+   * **`tween`** `[string]`: the easing type of the animation. Please check `x_sequence.tween` section on this page.
    * **`yoyo`** `[boolean]`: if `true`, the property will reach the `shift` value, then return to its initial value.
    * **`repeat_texture`** `[boolean]`: if `false`, it won't repeat the texture on displacement. Optional property. Default is `true`.
    * **`shift`** `[object]`: the x and/or y shift measured in px.
