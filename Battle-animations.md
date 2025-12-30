@@ -196,6 +196,13 @@ Please notice that changes in this editor won't reflect the original JSON recipe
      * **`g`** `[number]`: the green component ranging from 0 to 1.
      * **`b`** `[number]`: the blue component ranging from 0 to 1.
 
+* **`shake_sequence`** `[array]`: shakes a sprite for a given time and intensity. May interfere with x and y sequences.
+  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
+   * **`shake_count`** `[number]`: the number of times this sprite will shake. Required property.
+   * **`interval`** `[number]`: one shake duration in ms.
+   * **`direction`** `[string]`: the direction of the shake: set `"x"` or `"y"`. Required property.
+   * **`intensity`** `[number]`: the shake intensity in px. Required property.
+
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
@@ -238,6 +245,12 @@ Value range:\
   * **`strength`** `[number]`: sets the strength of the glow. Required property.
 
 * **`alpha_gray_filter_sequence`** `[array]`: this filter will apply transparency to the sprite based on its gray level. If pixel is black, then 100% transparent. If pixel is white, then 100% opaque. All properties from `flame_filter_sequence` apply to this one.
+
+* **`color_blend_filter_sequence`** `[array]`: blends a given color with the selected wprite. All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
+  * **`r`** `[number]`: range 0 to 1. Sets the red component of the color. Required property.
+  * **`g`** `[number]`: range 0 to 1. Sets the green component of the color. Required property.
+  * **`b`** `[number]`: range 0 to 1. Sets the blue component of the color. Required property.
+  * **`fake_blend`** `[boolean]`: if true, will also blend alpha channel. Default is false
 
 * **`particles_sequence`** `[array]`: configure the particles engine to emit particles. This property expects an array of objects that describe the behavior of the particles emission. Please check [[Particles engine]] article to configure a particle emission object.
 
