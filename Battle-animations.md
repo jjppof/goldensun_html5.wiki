@@ -13,12 +13,15 @@ assets/images/abilities_animations/[battle_animation_key].json
 ```
 #### Recipe
 
-[Example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/whirlwind_db.json) of animation recipe for Whirlwind psynergy.
+This is an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/dbs/abilities_animations/whirlwind_db.json) of animation recipe for Whirlwind psynergy.
+
+Recipe file name pattern:
+
 ```
 assets/dbs/abilities_animations/[battle_animation_key]_db.json
 ```
 
-Example: `battle_animation_key` could be `whirlwind` for Whirlwind psynergy, so `whirlwind_db.json`, `whirlwind.png` and `whirlwind.json`.
+In short: `battle_animation_key` could be `whirlwind` for Whirlwind psynergy, so `whirlwind_db.json`, `whirlwind.png` and `whirlwind.json`.
 
 ### Battle animation tester
 
