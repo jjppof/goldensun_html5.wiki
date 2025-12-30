@@ -4,6 +4,8 @@ Check [[Creating Plasma battle animation]] tutorial for a step-by-step battle an
 
 ### Files names pattern
 
+Below is how you define your animation spritesheet and animation recipe.
+
 #### Spritesheet
 ```
 assets/images/abilities_animations/[battle_animation_key].png
