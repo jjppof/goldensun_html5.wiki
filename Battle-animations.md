@@ -18,26 +18,20 @@ Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json
 
 ### Battle animation tester
 
-There's a small mode in GSHTML5 to test the battle animations easily. When in-game in the browser mode, press Y to enable the battle animation tester mode. This will enable the following fields below the canvas:
+There's a small mode in GSHTML5 to test the battle animations easily. In order to start it, set `start_battle_tester_on_init` to true in [init.json](https://github.com/jjppof/goldensun_html5/blob/master/assets/init.json) and then start the engine.\
+The engine will start in battle mode with an editor on the right side. Paste your JSON recipe there. You can modify this JSON on the fly and test while adding features in the recipe. In order to fire the animation to aim at one target, press O; multiple targets, press P.\
+Please notice that changes in this editor won't reflect the original JSON recipe, you need to copy the modified content and paste it into the original file to save it.
 
-<img width="268" height="200" alt="image" src="https://github.com/user-attachments/assets/d9fa6ddd-f8f7-4ebd-9ad9-95c9336002df" />
+<img width="917" height="359" alt="image" src="https://github.com/user-attachments/assets/37c8d2de-d29f-4bbc-9938-d362579bae0f" />
 
-You can set an enemy party key name or leave it empty to go with Briggs' party. Then press "Start animation tester".\
-In the bottom text field, you type your battle animation key name to test it (you can check "Hit all enemies" to hit all enemies) or use a big JSON editor on the right side, any modifications in this editor will be applied on-the-fly (you need to make sure that you're using a valid JSON).
+### General properties
 
-### Common properties for all sequences
+* **`key_name`** `[string]`: battle animation unique key name. The same as the ability name. Required property.
+* **`cast_type`** `[string]`: when warriors are casting abilities, they generally play specific types of casting animation before it. Use this property to identify which casting animation this ability should use. List of cast types can be found at `assets\dbs\common_abilities_animations\abilities_cast_db.json`. Optional property.
+* **`wait_for_cast_animation`** `[boolean]`: will tell if we want to wait for the cast animation to finish before starting the main ability animation.
 
-* **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
-* **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
-* **`start_delay`** `[number|array|object]`: the initial delay in ms for this action to take place. The delay is always relative to the battle animation start. It can optionally be an array of values if you set an array for `sprite_index`, each item in `sprite_index` should have an equivalent item in `start_delay` in the same index, in other words, if using an array for `start_delay`, its length should match with `sprite_index` array. If this property is of `object` type, you can use it to define a range of numbers:
-  * **`starting_value`** `[number]`: the initial number of the range. Required property.
-  * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
-  * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optional property. Default is `false`.
-  * **`amount`** `[number|string]`: the number of elements that will be affected after this object gets expanded in the engine. You can also set string values as `"allies"` or `"targets"` to pass the number of these as the amount. Optional property. Default value is automatically inferred.
+### Sprites configuration properties
 
-### Properties
-
-* **`key_name`** `[string]`: battle animation unique key name. The same as the ability name.
 * **`sprites`** `[array|string]`: specify the sprites that will be created for this battle animation. The indices of this array can be used on `sprite_index` property. If a string is passed to this property, it must be one of the following: `"caster"`, `"allies"`, `"targets"`, or `"background"`, by choosing one of these, you'll be able to access these sprites individually when defining animation sequences. But if it's defined as an array, it must be an array of objects that accept the following properties.
   * **`type`** `[string]`: The type of this sprite, it can be a regular sprite if you pass `"sprite"` (like the thunder sprite of Plasma, the stones of Spire, etc), it can be geometric forms if you pass `"circle"`, `"ring"`, or `"rectangle"`. Or it can be a copy of a region of the background image if you pass `"background_copy"`.
   * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `animation_key` property under `play_sequence` property below. It's only valid if `type` property is set to `"sprite"`.
@@ -74,6 +68,19 @@ In the bottom text field, you type your battle animation key name to test it (yo
     * **`anchor`** `[object]`: the object containing values to define the sprite anchor point.
       * **`x`** `[number]`: the anchor point x value.
       * **`y`** `[number]`: the anchor point y value.
+
+### Common properties for all sequences
+
+* **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
+* **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
+* **`start_delay`** `[number|array|object]`: the initial delay in ms for this action to take place. The delay is always relative to the battle animation start. It can optionally be an array of values if you set an array for `sprite_index`, each item in `sprite_index` should have an equivalent item in `start_delay` in the same index, in other words, if using an array for `start_delay`, its length should match with `sprite_index` array. If this property is of `object` type, you can use it to define a range of numbers:
+  * **`starting_value`** `[number]`: the initial number of the range. Required property.
+  * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
+  * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optional property. Default is `false`.
+  * **`amount`** `[number|string]`: the number of elements that will be affected after this object gets expanded in the engine. You can also set string values as `"allies"` or `"targets"` to pass the number of these as the amount. Optional property. Default value is automatically inferred.
+
+### Sequences properties
+
 * **`x_sequence`** `[array]`: controlling the `x` property of a sprite in pixels.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"allies"` if you're referring to allies, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before. If this property is of `object` type, you can use it to define a range of numbers:
     * **`starting_value`** `[number]`: the initial number of the range. Required property.
