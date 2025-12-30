@@ -14,7 +14,7 @@ assets/images/abilities_animations/[battle_animation_key].json
 assets/dbs/abilities_animations/[battle_animation_key]_db.json
 ```
 
-Example: `battle_animation_key` could be `ice` for Ice psynergy, so `ice_db.json`, `ice.png` and `ice.json`.
+Example: `battle_animation_key` could be `whirlwind` for Whirlwind psynergy, so `whirlwind_db.json`, `whirlwind.png` and `whirlwind.json`.
 
 ### Battle animation tester
 
