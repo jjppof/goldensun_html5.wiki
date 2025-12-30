@@ -144,7 +144,7 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`force_stage_update`** `[boolean]`: if true, the stage will be updated while this property is changing.
 
 * **`stage_angle_sequence`** `[array]`: controls the rotation of the stage in rad. Default position value is 0.7551327.
-  * **`start_delay`** `[number]`: the initial delay in ms to this action takes place. The delay is always relative to the previous action.
+  * **`start_delay`** `[number]`: the initial delay in ms for this action takes place. The delay is always relative to the previous action.
   * **`to`** `[number|string]`: the value you're targeting. It can also be `"default"` to return to default position or `"cast_position"` to go to the cast position (allies or opponent, it depends on who is casting).
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
   * **`direction`** `[string]`: it can be `"clockwise"`, `"counter_clockwise"` or `"closest"`.
@@ -153,18 +153,18 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`set_frame_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`frame_name`** `[string]`: the frame name to be set.
 
 * **`play_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. For `object` type explanation, please check `x_sequence.start_delay` section.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`reverse`** `[boolean]`: if true, reverses the animation direction.
   * **`frame_rate`** `[number]`: animation frame rate.
   * **`repeat`** `[boolean]`: if true, the animation will keep repeating.
   * **`hide_on_complete`** `[boolean]`: if true, the sprite will be hidden after animation end.
   * **`wait`** `[boolean]`: if true, waits for this animation end before unsetting the current battle animation.
-  * **`animation_key`** `[string]`: the sprite `key_name` that wat set in the `sprite` property. In the case `sprite_index` is `"caster"` or `"targets"`, you can use the following keys:
+  * **`animation_key`** `[string]`: the sprite `key_name` that is set in the `sprite` property. In the case `sprite_index` is `"caster"` or `"targets"`, you can use the following keys:
     * `"attack"`
     * `"cast"`
     * `"cast_init"`
@@ -174,23 +174,23 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`blend_mode_sequence`** `[array]`: controls a sprite blend mode.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
 
 * **`sfx_sequence`** `[array]`: plays an sfx during the battle animation.
   * **`sfx_key`** `[string]`: the sfx key to be played.
-  * **`start_delay`** `[number]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start.
+  * **`start_delay`** `[number]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start.
   * **`position_shift`** `[number]`: the amount of time in seconds to initially cut this sfx. Optional property.
   * **`volume`** `[number]`: the volume of the sfx to be executed. Optional property. Default is 1.
 
 * **`tint_sequence`** `[array]`: tint a sprite.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
 
-* **`blink_sequence`** `[array]`: blink a sprite by tinting it multiple times given an interval.
+* **`blink_sequence`** `[array]`: blink a sprite by tinting it multiple times in a given interval.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`count`** `[number]`: the number of times this sprite will blink. Required property.
    * **`interval`** `[number]`: the blink interval in ms. Required property.
    * **`color`** `[object]`: the RGB color of the blink. Default is white.
@@ -200,7 +200,7 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`colorize_sequence`** `[array]`: colorize a sprite.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`color`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue.
    * **`intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
 
@@ -209,7 +209,7 @@ Value range:\
 
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
    * **`tween`** `[string]`: the easing type of the animation. Please check `x_sequence.tween` section on this page.
    * **`yoyo`** `[boolean]`: if `true`, the property will reach the `shift` value, then return to its initial value.
@@ -220,7 +220,7 @@ Value range:\
 
 * **`flame_filter_sequence`** `[array]`: applies flame filter to sprites.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match. For `object` type explanation, please check `x_sequence.start_delay` section.
+  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it. Optional property. Default is `false`.
   * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
 
