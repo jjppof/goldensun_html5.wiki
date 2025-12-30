@@ -2,7 +2,7 @@ This tutorial will show how to build in GSHTML5 engine the Plasma psynergy battl
 
 ### Creating the spritesheet
 
-You first need to create your spritesheet for plasma lighting images. You can use Texture Packer for this:
+You first need to [create your spritesheet](https://github.com/jjppof/goldensun_html5/wiki/Creating-spritesheets-with-Texture-Packer-or-Free-texture-packer) for plasma lighting images. You can use Texture Packer for this:
 
 #### Image:
 
