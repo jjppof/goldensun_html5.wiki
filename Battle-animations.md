@@ -31,8 +31,8 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 ### Properties
 
-* **`key_name`** `[string]`: battle animation unique key name. Ideally, the same as the ability name.
-* **`sprites`** `[array|string]`: specify the sprites that will be created for this battle animation. The indexes of this array can be used on `sprite_index` property. If a string is passed to this property, it must be one of the following: `"caster"`, `"allies"`, `"targets"`, or `"background"`, by choosing one of these, you'll be able to access these sprites individually when defining animation sequences. But if it's defined as an array, it must be an array of objects that accept the following properties.
+* **`key_name`** `[string]`: battle animation unique key name. The same as the ability name.
+* **`sprites`** `[array|string]`: specify the sprites that will be created for this battle animation. The indices of this array can be used on `sprite_index` property. If a string is passed to this property, it must be one of the following: `"caster"`, `"allies"`, `"targets"`, or `"background"`, by choosing one of these, you'll be able to access these sprites individually when defining animation sequences. But if it's defined as an array, it must be an array of objects that accept the following properties.
   * **`type`** `[string]`: The type of this sprite, it can be a regular sprite if you pass `"sprite"` (like the thunder sprite of Plasma, the stones of Spire, etc), it can be geometric forms if you pass `"circle"`, `"ring"`, or `"rectangle"`. Or it can be a copy of a region of the background image if you pass `"background_copy"`.
   * **`key_name`** `[string]`: sprite key_name. The animation for this sprite will also have this key_name, see `animation_key` property under `play_sequence` property below. It's only valid if `type` property is set to `"sprite"`.
   * **`frames_number`** `[number]`: Your spritesheet for this ability animation will probably have more than one animation, for the one you specified in `key_name`, set the number of frames it has. It's only valid if `type` property is set to `"sprite"`.
@@ -172,6 +172,9 @@ In the bottom text field, you type your battle animation key name to test it (yo
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
    * **`value`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue. -1 values disable it.
    * **`colorize_intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
+
+Value range:\
+<img width="208" height="65" alt="image" src="https://github.com/user-attachments/assets/df7b7b03-6e5f-4f42-9537-a07e4ada7224" />
 
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
