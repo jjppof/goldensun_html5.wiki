@@ -28,6 +28,12 @@ In the bottom text field, you type your battle animation key name to test it (yo
 ### Common properties for all sequences
 
 * **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
+* **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
+* **`start_delay`** `[number|array|object]`: the initial delay in ms for this action to take place. The delay is always relative to the battle animation start. It can optionally be an array of values if you set an array for `sprite_index`, each item in `sprite_index` should have an equivalent item in `start_delay` in the same index, in other words, if using an array for `start_delay`, its length should match with `sprite_index` array. If this property is of `object` type, you can use it to define a range of numbers:
+  * **`starting_value`** `[number]`: the initial number of the range. Required property.
+  * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
+  * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optional property. Default is `false`.
+  * **`amount`** `[number|string]`: the number of elements that will be affected after this object gets expanded in the engine. You can also set string values as `"allies"` or `"targets"` to pass the number of these as the amount. Optional property. Default value is automatically inferred.
 
 ### Properties
 
@@ -74,16 +80,10 @@ In the bottom text field, you type your battle animation key name to test it (yo
     * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
     * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optional property. Default is `false`.
     * **`amount`** `[number|string]`: the number of elements that will be affected after this object gets expanded in the engine. You can also set string values as `"allies"` or `"targets"` to pass the number of these as the amount. Optional property. Default value is automatically inferred.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action to take place. The delay is always relative to the battle animation start. It can optionally be an array of values if you set an array for `sprite_index`, each item in `sprite_index` should have an equivalent item in `start_delay` in the same index, in other words, if using an array for `start_delay`, its length should match with `sprite_index` array. If this property is of `object` type, you can use it to define a range of numbers:
-    * **`starting_value`** `[number]`: the initial number of the range. Required property.
-    * **`cumulator`** `[number]`: the step size that will be accumulated for each element. Required property.
-    * **`reverse`** `[boolean]`: if true, it will reverse the resulting range elements order. Optional property. Default is `false`.
-    * **`amount`** `[number|string]`: the number of elements that will be affected after this object gets expanded in the engine. You can also set string values as `"allies"` or `"targets"` to pass the number of these as the amount. Optional property. Default value is automatically inferred.
   * **`to`** `[string|number|array|object]`: the value you're targeting. The value can be `"targets"`, `"reset"` or an actual value. In the case of "targets" is the corresponding property value of the central target. In the case of using `"targets"`, a `"shift"` property is available to be added to the resulting value. In the case of `"reset"`, it will return to `x` or `y` original value of a fighter, only works for `x_sequence` and `y_sequence`, `shift` and `is_absolute` don't apply for this value. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this project is set as an `object`, the behavior will be just like `start_delay` property, please check it.
   * **`to_expression`** `[string]`: for whatever is the resulting value of `to` property, this property modifies its final value by a given math expression. Use `v` to reference the to value. Example: `"v * 2 / (v ^ 3) + sqrt(v)"`. Optional property.
   * **`shift`** `[number|array|object]`: the value to be added to the resulting value from `to` property. It can be an array of values if you set an array for `sprite_index`. The array length must match. If this project is set as an `object`, the behavior will be just like `start_delay` property, please check it.
   * **`is_absolute`** `[boolean]`: whether the value given in `to` property is an absolute value.
-  * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
   * **`tween`** `[string]`: the easing type of the animation. Available options:
     * `"Linear.None"`
     * `"Quadratic.In"`
@@ -153,12 +153,10 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`set_frame_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`frame_name`** `[string]`: the frame name to be set.
 
 * **`play_sequence`** `[array]`: plays a sprite animation.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`reverse`** `[boolean]`: if true, reverses the animation direction.
   * **`frame_rate`** `[number]`: animation frame rate.
   * **`repeat`** `[boolean]`: if true, the animation will keep repeating.
@@ -174,7 +172,6 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`blend_mode_sequence`** `[array]`: controls a sprite blend mode.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`mode`** `[string]`: the blend mode. It can be `"screen"` or `"normal"`.
 
 * **`sfx_sequence`** `[array]`: plays an sfx during the battle animation.
@@ -185,12 +182,10 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`tint_sequence`** `[array]`: tint a sprite.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
 
 * **`blink_sequence`** `[array]`: blink a sprite by tinting it multiple times in a given interval.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`count`** `[number]`: the number of times this sprite will blink. Required property.
    * **`interval`** `[number]`: the blink interval in ms. Required property.
    * **`color`** `[object]`: the RGB color of the blink. Default is white.
@@ -200,7 +195,6 @@ In the bottom text field, you type your battle animation key name to test it (yo
 
 * **`colorize_sequence`** `[array]`: colorize a sprite.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`color`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue.
    * **`intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
 
@@ -209,7 +203,6 @@ Value range:\
 
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
    * **`duration`** `[number]`: the duration of the pixel displacement in ms.
    * **`tween`** `[string]`: the easing type of the animation. Please check `x_sequence.tween` section on this page.
    * **`yoyo`** `[boolean]`: if `true`, the property will reach the `shift` value, then return to its initial value.
@@ -220,9 +213,7 @@ Value range:\
 
 * **`flame_filter_sequence`** `[array]`: applies flame filter to sprites.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-  * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action takes place. The delay is always relative to the battle animation start. For full information about this property, check `x_sequence.start_delay` section on this page.
   * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it. Optional property. Default is `false`.
-  * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
 
 <img width="218" height="275" alt="image" src="https://github.com/user-attachments/assets/f4923d07-42cf-4790-8e58-dbddaf7e8f43" />
 
