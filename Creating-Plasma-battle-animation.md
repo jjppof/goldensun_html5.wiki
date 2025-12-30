@@ -250,7 +250,9 @@ We can use the colorize filter to change the background to something closer to p
 }]
 ```
 
-Please notice that we need to add it at 1470ms, then remove it at 1650ms. You can check [[Battle animations]] wiki page for more info about this sequence.
+Please notice that we need to add it at 1470ms, then remove it at 1650ms. You can check [[Battle animations]] wiki page for more info about this sequence. But `color` will vary according to below image:
+
+<img width="208" height="65" alt="image" src="https://github.com/user-attachments/assets/f15e7473-f470-42c8-a201-413b144990d3" />
 
 #### Shaking
 
