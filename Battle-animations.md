@@ -170,8 +170,8 @@ In the bottom text field, you type your battle animation key name to test it (yo
 * **`colorize_sequence`** `[array]`: colorize a sprite.
   * **`sprite_index`** `[string|number|array]`: the index of a sprite that you want this action to take place. A sprite index is the position number of a sprite inside the above `sprite` property. This property can also be a string: `"targets"` if you're referring to targets, `"caster"` if the caster, `"background"` if the background sprite. It can also be an array of any type before.
   * **`start_delay`** `[number|array]`: the initial delay in ms to this action takes place. The delay is always relative to the battle animation start. It can be an array of values if you set an array for `sprite_index`. The array length must match.
-   * **`value`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue. -1 values disable it.
-   * **`colorize_intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
+   * **`color`** `[value]`: Value ranging from 0 to 1. This range corresponds to the color spectrum starting with blue.
+   * **`intensity`** `[value]`: Value ranging from 0 to 1. This is the intensity of the colorize.
 
 Value range:\
 <img width="208" height="65" alt="image" src="https://github.com/user-attachments/assets/df7b7b03-6e5f-4f42-9537-a07e4ada7224" />
