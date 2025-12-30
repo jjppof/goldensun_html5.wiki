@@ -187,10 +187,6 @@ Please notice that changes in this editor won't reflect the original JSON recipe
   * **`position_shift`** `[number]`: the amount of time in seconds to initially cut this sfx. Optional property.
   * **`volume`** `[number]`: the volume of the sfx to be executed. Optional property. Default is 1.
 
-* **`tint_sequence`** `[array]`: tint a sprite.
-  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
-   * **`value`** `[array]`: array of 3 values for RGB. Each value ranging from 0 to 1.  -1 values disable it.
-
 * **`blink_sequence`** `[array]`: blink a sprite by tinting it multiple times in a given interval.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
    * **`count`** `[number]`: the number of times this sprite will blink. Required property.
@@ -223,6 +219,12 @@ Value range:\
   * **`remove`** `[boolean]`: If true, will remove the filter instead of applying it. Optional property. Default is `false`.
 
 <img width="218" height="275" alt="image" src="https://github.com/user-attachments/assets/f4923d07-42cf-4790-8e58-dbddaf7e8f43" />
+
+* **`tint_sequence`** `[array]`: tint a sprite with a given solid color. All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
+  * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
+  * **`r`** `[number]`: range 0 to 1. Sets the red component of the color. Required property.
+  * **`g`** `[number]`: range 0 to 1. Sets the green component of the color. Required property.
+  * **`b`** `[number]`: range 0 to 1. Sets the blue component of the color. Required property.
 
 * **`levels_filter_sequence`** `[array]`: control the overall contrast, gamma, and dynamic range of sprites. About [levels](https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-22-color-controls). All properties from `flame_filter_sequence` apply to this one. Properties specific to this sequence:
   * **`min_input`** `[number]`: the black input of the filter. Required property.
