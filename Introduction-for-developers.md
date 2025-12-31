@@ -31,7 +31,7 @@ Here is an overview of the engine (open the image in a new tab):
  - Open your terminal and navigate to this folder:
  - cd `your/path/to/gshtml5`
  - In the terminal, type: `git clone https://github.com/jjppof/goldensun_html5.git .` (please note the dot in the end).
- - In the terminal, type: `npm install`
+ - In the terminal, type: `npm install --legacy-peer-deps`
  - In the terminal, type: `npm start`
  - The browser should open. Please wait.
  - Now change anything you want in the `assets` folder or change the code in the `base` folder.
