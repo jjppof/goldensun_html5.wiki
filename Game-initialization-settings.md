@@ -1,4 +1,4 @@
-Database file for abilities. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/init.json). This json file contains an object that contains some settings to initialize the game. Location: `assets/init.json`. All settings here are required.
+Database file for abilities. See an [example](https://github.com/jjppof/goldensun_html5/blob/master/assets/init.json). This json file contains an object that contains some settings to initialize the game. Location: `assets/init.json`.
 
 ### Properties
 
