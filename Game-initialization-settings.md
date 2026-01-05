@@ -11,6 +11,7 @@ Database file for abilities. See an [example](https://github.com/jjppof/goldensu
 * **`y_tile_position`** `[number]`: the initial y tile position of the hero.
 * **`collision_layer`** `[number]`: the initial map collision layer index number.
 * **`coins`** `[number]`: the initial number of coins the party has.
+* **`max_chars_level`** `[number]`: the max level main chars can reach in the game. Default is 99.
 * **`skip_start_menu`** `[boolean]`: if true, the start menu will be skipped on engine start. Default is false.
 * **`production_mode`** `[boolean]`: set this property to true when your game is ready for other players to play. It will basically disable internal debug engines. Default is false.
 * **`ignore_system_scaling`** `[boolean]`: if true, it will ignore system scaling like browser zoom and/or system DPI scaling. Default is false.
