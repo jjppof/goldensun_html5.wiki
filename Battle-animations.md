@@ -198,6 +198,7 @@ Please notice that changes in this editor won't reflect the original JSON recipe
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
    * **`count`** `[number]`: the number of times this sprite will blink. Required property.
    * **`interval`** `[number]`: the blink interval in ms. Required property.
+   * **`duration`** `[number]`: the duration in ms between blinks. Optional property.
    * **`color`** `[object]`: the RGB color of the blink. Default is white.
      * **`r`** `[number]`: the red component ranging from 0 to 1.
      * **`g`** `[number]`: the green component ranging from 0 to 1.
@@ -209,6 +210,7 @@ Please notice that changes in this editor won't reflect the original JSON recipe
    * **`interval`** `[number]`: one shake duration in ms.
    * **`direction`** `[string]`: the direction of the shake: set `"x"` or `"y"`. Required property.
    * **`intensity`** `[number]`: the shake intensity in px. Required property.
+   * **`random_delta`** `[number]`: a random delta value in px to be added to intensity. Optional property.
 
 * **`texture_displacement_sequence`** `[array]`: shifts texture pixels within its sprite boundaries.
   * **`sprite_index`** `[string|number|array|object]`: the index of a sprite that you want this action to take place. For full information about this property, check `x_sequence.sprite_index` on this page.
