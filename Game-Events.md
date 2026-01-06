@@ -832,6 +832,10 @@ Grants an ability to a char.
 #### Properties
 * **`char_key`** `[string]`: the key name of the char that will receive the ability. Required property.
 * **`ability`** `[string]`: the ability key name. Required property.
+* **`play_animation`** `[boolean]`: if true, it will also play an animation over the hero to get the ability. Optional property. Default value is `false`.
+* **`reset_direction`** `[boolean]`: only valid if `play_animation` is set to true. If this property is set to true, it will reset the hero direction to previous one before the animation. Optional property. Default value is `false`.
+* **`show_learn_msg`** `[boolean]`: only valid if `play_animation` is set to true. If this property is set to true, it will show a small dialog box saying that this char learned the ability. Optional property. Default value is `true`.
+* **`finish_events`** `[array]`: only valid if `play_animation` is set to true. A list of Game Events that will be fired when the animation is finished. Optional property.
 
 ### `"io_anim_play"` event:
 
