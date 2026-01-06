@@ -86,9 +86,9 @@ Many particle properties can assume one of the following value types.
 
 * **`[property]:`** `[object]`: the value will follow this equation: `initial + (value + delta) * control(time)`. `time` is a variable that varies between 0 and particle `lifespan`, `control` is in function of it.
   * **`initial:`** `[number|object]`: it will be added to the calculation every time this parameter is used. If an object, then it can be like [option 2](#option-2) format.
-  * **`value:`** `[number]`: the current base value of the parameter, when this parameter is used an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
+  * **`value:`** `[number]`: the current base value of the parameter, when this parameter is used, an equation is applied to determine the actual value. If an object, then it can be like [option 2](#option-2) format.
   * **`delta:`** `[number]`: it will be added onto the `value` every time the particle is updated. If an object, then it can be like [option 2](#option-2) format.
-  * **`control:`** `[list|string]`: it can be the following strings: `"linear"`, `"reverse"`, `"yoyo"`. It can also be a list of points that will multiply `value` at the specified time point. Each point is an object:
+  * **`control:`** `[list|string]`: it can be the following strings: `"linear"`, `"reverse"`, `"yoyo"`. It can also be a list of points that will multiply `value` at the specified time point. Each point is an object like below. When setting `control`, you must at least set a point for `x = 0.0` and `x = 1.0`, basically the beginning and end points of the particle lifespan.
     * **`x:`** `[number]`: the time point in percentage of lifespan of the particle. 0 is when the particle is just emitted, 1 is the end of lifespan.
     * **`y:`** `[number]`: the factor that will multiply the `value`.
 
