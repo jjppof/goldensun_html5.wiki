@@ -42,6 +42,8 @@ Properties that will define how a particle will behave and look after its emissi
       * **`sufix`** `[string]`: the frame name sufix string.
 * **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
 * **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
+* **`pixelSize`** `[number]`: if particles are pixels, set their size.
+* **`pixelReducingFactor`** `[number]`: only valid if `pixelSize` is set. The size reducing factor throughout the lifespan.
 * **`blendMode`** `[string]`: the particle blend mode. It can be `"SCREEN"` or `"NORMAL"`.
 * **`lifespan`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: the life of this particle in milliseconds.
 * **`delay`** [[`option 1`](#option-1) | [`option 2`](#option-2)]: a delay before this particle becomes active in milliseconds.
