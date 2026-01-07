@@ -121,6 +121,7 @@ Emitter is the source location of the particles. You can also configure how the 
 * **`pixel_is_rect`** `[boolean]`: if true, the pixel will be rendered as a square, otherwise a circle. This property is only valid if `render_type` is set to `"pixel"`. Optional property.
 * **`render_white_core`** `[boolean]`: if true, it will render a white core inside the pixel particle. This property is only valid if `render_type` is set to `"pixel"`. Optional property.
 * **`core_custom_color`** `[string]`: you can set a custom core color in the format `"rgb(r,g,b,a)"` where `r`, `g`, `b` vary between 0 and 255 and `a` between 0 and 1. This property is only valid if `render_white_core` is set to `true`. Optional property.
+* **`core_size_factor`** `[number]`: this value will multiply the pixel size of the particle to determine the size of the core. This property is only valid if `render_white_core` is set to `true`. Optional property.
 * **`particles_display_blend_mode`** `[string]`: the blend mode of the particles, it can be set as `"screen"` or `"normal"`. Optional property. Default is `"normal"`.
 * **`total`** `[number]`: the number of particles that will be emitted. Default is 1.
 * **`repeat`** `[number]`: the emitter will repeat the emission of the number of particles set in `total` by the number of times set in this property spaced out by the interval time set in `frequency`. Default is 1.
