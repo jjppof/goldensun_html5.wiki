@@ -40,7 +40,8 @@ Properties that will define how a particle will behave and look after its emissi
       * **`zeroPad`** `[number]`: the zero pad number to be added to the index.
       * **`prefix`** `[string]`: the frame name prefix string.
       * **`sufix`** `[string]`: the frame name sufix string.
-* **`play`** `[list]`: the list of animations that will be played. Default is to play all of them.
+* **`play`** `[list]`: the list of animations that will be played. Default is to randomly play all of them.
+* **`playOnKill`** `[string]`: set an animation name that will be played on particle kill.
 * **`frame`** `[list]`: the list of frame names that can be set for a particle from the image you set in `image` property.
 * **`pixelSize`** `[number]`: if particles are pixels, set their size.
 * **`pixelReducingFactor`** `[number]`: only valid if `pixelSize` is set. The size reducing factor throughout the lifespan.
