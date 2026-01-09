@@ -34,6 +34,7 @@ Properties that will define how a particle will behave and look after its emissi
   * **`[animation key name]`** `[object]`: use this property to setup a particular animation of a particle. Set the animation key name as this object key.
     * **`frameRate`** `[number]`: the animation frame rate.
     * **`loop`** `[boolean]`: if the animation will loop or not.
+    * **`yoyo`** `[boolean]`: if true, the animation will loop in a direct and reverse way.
     * **`frames`** `[object]`: object that will config how the frame names should be interpreted by the engine.
       * **`start`** `[number]`: the initial frame index.
       * **`stop`** `[number]`: the final frame index.
