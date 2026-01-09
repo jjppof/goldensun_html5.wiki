@@ -79,6 +79,7 @@ Please notice that changes in this editor won't reflect the original JSON recipe
 ### Common properties for all sequences
 
 * **`ignore_if_dodge`** `[boolean]`: if true, this animation sequence will be ignored if the target dodged the attack. Optional property. Default is `false`.
+* **`ignore_if_no_effect`** `[boolean]`: if true, this animation sequence will be ignored if the temporary or permanent status effects are not applied. Optional property. Default is `false`.
 * **`per_target_key`** `[string]`: only valid if in the sprite definition section, a sprite with `per_target` true property was set. This implies that a `per_target_key` was also set. Set this property to the desired `per_target_key` key name in order to identify the correct group of sprites to manipulate. If this `per_target_key` is set, it's not necessary to set `sprite_index`.
 * **`start_delay`** `[number|array|object]`: the initial delay in ms for this action to take place. The delay is always relative to the battle animation start. It can optionally be an array of values if you set an array for `sprite_index`, each item in `sprite_index` should have an equivalent item in `start_delay` in the same index, in other words, if using an array for `start_delay`, its length should match with `sprite_index` array. If this property is of `object` type, you can use it to define a range of numbers:
   * **`starting_value`** `[number]`: the initial number of the range. Required property.
