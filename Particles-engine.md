@@ -116,6 +116,8 @@ Emitter is the source location of the particles. You can also configure how the 
 * **`position`** `[string]`: only valid for battle. Required property if it's for battle. It can be `"behind"` if the sprite is behind caster and target groups. `"between"` if the sprite is between the groups. Or `"over"` if the sprite is over the two groups.
 * **`zone_key`** `[string]`: the zone id that this emitter will use to emit the particles. The zone anchor point will be placed on top of `x` and `y` properties. If no zone is passed, the emission will start from emitter position point.
 * **`random_in_zone`** `[boolean]`: if a zone is set, this will emit the particles from random locations within the zone.
+* **`bring_to_top`** `[boolean]`: if true, will move emitter to the top position on the group it's created.
+* **`send_to_back`** `[boolean]`: if true, will move emitter to the bottom position on the group it's created.
 * **`render_type`** `[string]`: the type of particle this emitter will emit. Set `"pixel"` for "bullet" particle types of a solid color. Set `"sprite"` if the particles will come from a sprite. Required property.
 * **`emitter_data_key`** `[string]`: the key name of the data object defined in particle `"data"` property that will tell which particle describer specification this emitter will use. Required property.
 * **`show_trails`** `[boolean]`: if the particles will render trails while they move. Optional property. Default is `false`.
