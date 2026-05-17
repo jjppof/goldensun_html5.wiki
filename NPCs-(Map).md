@@ -32,6 +32,7 @@ These are the properties that can be set when creating an NPC in Tiled. NPC prop
 * **`interaction_pattern`** `[string]`: this is the pattern on how the hero will interact with this NPC. It can be `"cross"`, `"tik_tak_toe"`, `"simple_interaction"` or `"no_interaction"`. `"cross"` means that the hero and NPC will only assume cardinal directions on interaction. `"tik_tak_toe"` means that the hero and NPC will assume cardinal and ordinal directions on interaction. `"simple_interaction"` means that the hero can interact, but won't change direction, this is useful when directions don't matter for this NPC. If `"no_interaction"`, the hero won't be able to interact with this NPC.
 * **`enable_footsteps`** `[boolean]`: if true, the NPC will be able to let footprints in the ground in maps that allows it. Default is `false`;
 * **`ignore_physics`** `[boolean]`: if true, the NPC won't have a collision body.
+* **`allow_physics_in_world_map`** `[boolean]`: If true, this NPC will have a body when in World Map mode. An NPC needs a body to move.
 * **`ignore_world_map_scale`** `[boolean]`: if true, this NPC in world map won't have its scale changed.
 * **`walk_speed`** `[number]`: the NPC walk speed.
 * **`dash_speed`** `[number]`: the NPC dash speed.
